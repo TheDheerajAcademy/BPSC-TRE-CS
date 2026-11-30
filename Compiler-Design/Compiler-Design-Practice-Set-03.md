@@ -26,9 +26,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Translation associated with grammar productions**
+> **Correct Answer: B. Translation associated with grammar productions**
 
-**Explanation:** Syntax-Directed Translation associates semantic actions with grammar productions. These actions help perform tasks such as constructing syntax trees, generating intermediate code and evaluating expressions.
+> **Explanation:** Syntax-Directed Translation associates semantic actions with grammar productions. These actions help perform tasks such as constructing syntax trees, generating intermediate code and evaluating expressions.
 
 </details>
 
