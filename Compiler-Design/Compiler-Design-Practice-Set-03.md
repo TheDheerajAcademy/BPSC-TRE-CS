@@ -556,28 +556,6 @@ E. None of the above
 
 ---
 
-## Topics Covered
-
-1. Syntax-Directed Translation (SDT)
-2. Syntax-Directed Definitions (SDD)
-3. Synthesized and Inherited Attributes
-4. S-attributed and L-attributed Definitions
-5. Intermediate Code Generation
-6. Postfix Notation
-7. Parse Trees and Syntax Trees
-8. Three Address Code
-9. Quadruples and Triples
-10. Boolean Expression Translation
-11. Backpatching
-12. Array References
-13. Procedure Calls
-14. Runtime Storage Organization
-15. Activation Records
-16. Code Generation and Optimization
-17. DAG Representation
-
----
-
 **THE DHEERAJ ACADEMY**
 
 *Computer Science | Teaching Exams | Career Preparation*
