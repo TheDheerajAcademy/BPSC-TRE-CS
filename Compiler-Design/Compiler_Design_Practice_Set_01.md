@@ -96,9 +96,9 @@ D. Source file
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Identifier**
+> **Correct Answer: A. Identifier**
 
-**Explanation:** Tokens are lexical units. Common token categories include identifiers, keywords, operators, literals, and separators.
+> **Explanation:** Tokens are lexical units. Common token categories include identifiers, keywords, operators, literals, and separators.
 </details>
 
 ### Q7. Which tool is commonly used to generate lexical analyzers?
@@ -111,9 +111,9 @@ D. LOADER
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. LEX**
+> **Correct Answer: B. LEX**
 
-**Explanation:** LEX is a lexical-analyzer generator. It produces a scanner from regular-expression-based token specifications. YACC is commonly used to generate parsers.
+> **Explanation:** LEX is a lexical-analyzer generator. It produces a scanner from regular-expression-based token specifications. YACC is commonly used to generate parsers.
 </details>
 
 ### Q8. Which formalism is most commonly used to specify tokens in lexical analysis?
@@ -126,9 +126,9 @@ D. Pushdown automaton
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Regular expressions**
+> **Correct Answer: B. Regular expressions**
 
-**Explanation:** Token patterns are generally described using regular expressions and recognized using finite automata.
+> **Explanation:** Token patterns are generally described using regular expressions and recognized using finite automata.
 </details>
 
 ### Q9. Which automaton is commonly used to implement a lexical analyzer?
@@ -141,9 +141,9 @@ D. Turing machine only
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Finite automaton**
+> **Correct Answer: A. Finite automaton**
 
-**Explanation:** Lexical analyzers commonly use deterministic finite automata (DFA) to recognize token patterns efficiently.
+> **Explanation:** Lexical analyzers commonly use deterministic finite automata (DFA) to recognize token patterns efficiently.
 </details>
 
 ### Q10. What does a parser primarily verify?
@@ -156,9 +156,9 @@ D. Whether the program is stored on disk
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Whether the program follows grammatical rules**
+> **Correct Answer: A. Whether the program follows grammatical rules**
 
-**Explanation:** A parser checks the syntactic structure of the token stream against the grammar of the programming language.
+> **Explanation:** A parser checks the syntactic structure of the token stream against the grammar of the programming language.
 </details>
 
 ### Q11. A grammar is called ambiguous if:
@@ -171,9 +171,9 @@ D. It contains only one production
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: C. At least one string has more than one parse tree**
+> **Correct Answer: C. At least one string has more than one parse tree**
 
-**Explanation:** A context-free grammar is ambiguous if at least one string in its language has more than one distinct parse tree (equivalently, more than one leftmost or rightmost derivation).
+> **Explanation:** A context-free grammar is ambiguous if at least one string in its language has more than one distinct parse tree (equivalently, more than one leftmost or rightmost derivation).
 </details>
 
 ### Q12. Which parsing technique is a top-down parsing technique?
@@ -186,9 +186,9 @@ D. Operator-precedence parsing
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: C. Predictive parsing**
+> **Correct Answer: C. Predictive parsing**
 
-**Explanation:** Predictive parsing is a top-down technique. It constructs the parse tree from the start symbol toward the input string, often using an LL(1) parsing table.
+> **Explanation:** Predictive parsing is a top-down technique. It constructs the parse tree from the start symbol toward the input string, often using an LL(1) parsing table.
 </details>
 
 ### Q13. Which of the following is a bottom-up parsing technique?
@@ -201,9 +201,9 @@ D. Shift-reduce parsing
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: D. Shift-reduce parsing**
+> **Correct Answer: D. Shift-reduce parsing**
 
-**Explanation:** Shift-reduce parsing is bottom-up. It attempts to reduce the input string to the start symbol by identifying handles and applying grammar productions in reverse.
+> **Explanation:** Shift-reduce parsing is bottom-up. It attempts to reduce the input string to the start symbol by identifying handles and applying grammar productions in reverse.
 </details>
 
 ### Q14. In an LR parser, what does the letter 'L' represent?
@@ -216,9 +216,9 @@ D. Language recognition
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Left-to-right scanning of input**
+> **Correct Answer: A. Left-to-right scanning of input**
 
-**Explanation:** In LR parsing, **L** means scanning the input from left to right, while **R** means constructing a rightmost derivation in reverse.
+> **Explanation:** In LR parsing, **L** means scanning the input from left to right, while **R** means constructing a rightmost derivation in reverse.
 </details>
 
 ### Q15. Which parser is generally the most powerful among the following?
@@ -231,9 +231,9 @@ D. Canonical LR(1)
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: D. Canonical LR(1)**
+> **Correct Answer: D. Canonical LR(1)**
 
-**Explanation:** Canonical LR(1) parsers can handle a larger class of grammars than SLR(1) and LALR(1). They generally require larger parsing tables.
+> **Explanation:** Canonical LR(1) parsers can handle a larger class of grammars than SLR(1) and LALR(1). They generally require larger parsing tables.
 </details>
 
 ### Q16. What is the main purpose of eliminating left recursion?
@@ -246,9 +246,9 @@ D. To convert a DFA into an NFA
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. To make a grammar suitable for top-down parsing**
+> **Correct Answer: A. To make a grammar suitable for top-down parsing**
 
-**Explanation:** Immediate left recursion can cause a recursive-descent or predictive parser to recurse indefinitely. Eliminating left recursion helps make a grammar suitable for top-down parsing.
+> **Explanation:** Immediate left recursion can cause a recursive-descent or predictive parser to recurse indefinitely. Eliminating left recursion helps make a grammar suitable for top-down parsing.
 </details>
 
 ### Q17. Which of the following is the FIRST set of a grammar symbol concerned with?
@@ -261,9 +261,9 @@ D. Symbols that follow the start symbol only
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Terminals that can begin strings derived from that symbol**
+> **Correct Answer: B. Terminals that can begin strings derived from that symbol**
 
-**Explanation:** FIRST(X) contains the terminals that can appear as the first symbol of a string derived from X. It also contains ε if X can derive the empty string.
+> **Explanation:** FIRST(X) contains the terminals that can appear as the first symbol of a string derived from X. It also contains ε if X can derive the empty string.
 </details>
 
 ### Q18. The FOLLOW set of a non-terminal contains:
@@ -276,9 +276,9 @@ D. Only the empty string
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Terminals that can appear immediately after that non-terminal in some sentential form**
+> **Correct Answer: A. Terminals that can appear immediately after that non-terminal in some sentential form**
 
-**Explanation:** FOLLOW(A) contains terminals that may occur immediately to the right of non-terminal A in a sentential form. The end marker `$` belongs to FOLLOW of the start symbol.
+> **Explanation:** FOLLOW(A) contains terminals that may occur immediately to the right of non-terminal A in a sentential form. The end marker `$` belongs to FOLLOW of the start symbol.
 </details>
 
 ### Q19. Which intermediate representation uses instructions with at most three addresses?
@@ -291,9 +291,9 @@ D. Regular expression
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Three-address code**
+> **Correct Answer: B. Three-address code**
 
-**Explanation:** Three-address code (TAC) is an intermediate representation in which an instruction generally contains at most three addresses, such as `t1 = a + b`.
+> **Explanation:** Three-address code (TAC) is an intermediate representation in which an instruction generally contains at most three addresses, such as `t1 = a + b`.
 </details>
 
 ### Q20. Which of the following is an example of a quadruple representation?
@@ -306,9 +306,9 @@ D. (address, opcode) only
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. (operator, argument1, argument2, result)**
+> **Correct Answer: A. (operator, argument1, argument2, result)**
 
-**Explanation:** A quadruple contains four fields: operator, first argument, second argument, and result. For example, `t1 = a + b` can be represented as `(+, a, b, t1)`.
+> **Explanation:** A quadruple contains four fields: operator, first argument, second argument, and result. For example, `t1 = a + b` can be represented as `(+, a, b, t1)`.
 </details>
 
 ### Q21. Which optimization removes computations whose results are never used?
@@ -321,9 +321,9 @@ D. Strength reduction
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Dead-code elimination**
+> **Correct Answer: B. Dead-code elimination**
 
-**Explanation:** Dead-code elimination removes statements or computations that do not affect the program's observable result.
+> **Explanation:** Dead-code elimination removes statements or computations that do not affect the program's observable result.
 </details>
 
 ### Q22. Replacing `x = 5 * 2` with `x = 10` is an example of:
@@ -336,9 +336,9 @@ D. Register allocation
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Constant folding**
+> **Correct Answer: A. Constant folding**
 
-**Explanation:** Constant folding evaluates expressions involving constants at compile time, reducing work during program execution.
+> **Explanation:** Constant folding evaluates expressions involving constants at compile time, reducing work during program execution.
 </details>
 
 ### Q23. If the same expression is calculated more than once, and its operands have not changed, which optimization can avoid repeated calculation?
@@ -351,9 +351,9 @@ D. Code motion only
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Common subexpression elimination**
+> **Correct Answer: B. Common subexpression elimination**
 
-**Explanation:** Common subexpression elimination identifies repeated expressions and reuses an earlier computed value when the operands have not changed.
+> **Explanation:** Common subexpression elimination identifies repeated expressions and reuses an earlier computed value when the operands have not changed.
 </details>
 
 ### Q24. Which compiler phase is responsible for translating intermediate code into target instructions?
@@ -366,9 +366,9 @@ D. Preprocessing
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: C. Code generation**
+> **Correct Answer: C. Code generation**
 
-**Explanation:** The code generator translates the intermediate representation into target-machine code or assembly, considering instruction selection and register use.
+> **Explanation:** The code generator translates the intermediate representation into target-machine code or assembly, considering instruction selection and register use.
 </details>
 
 ### Q25. What is the main purpose of register allocation?
@@ -381,9 +381,9 @@ D. To remove comments from source code
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. To assign variables and temporary values to CPU registers**
+> **Correct Answer: A. To assign variables and temporary values to CPU registers**
 
-**Explanation:** Register allocation decides which program values should be kept in the limited set of CPU registers, reducing slower memory accesses.
+> **Explanation:** Register allocation decides which program values should be kept in the limited set of CPU registers, reducing slower memory accesses.
 </details>
 
 ### Q26. Which of the following is generally machine-independent?
@@ -396,9 +396,9 @@ D. Machine-specific instruction scheduling
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. Intermediate code optimization**
+> **Correct Answer: A. Intermediate code optimization**
 
-**Explanation:** Many optimizations performed on an intermediate representation are machine-independent. Register assignment, target instruction selection, and machine-specific scheduling depend on the target architecture.
+> **Explanation:** Many optimizations performed on an intermediate representation are machine-independent. Register assignment, target instruction selection, and machine-specific scheduling depend on the target architecture.
 </details>
 
 ### Q27. Which phase detects an undeclared variable used in an expression?
@@ -411,9 +411,9 @@ D. Linking
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. Semantic analysis**
+> **Correct Answer: B. Semantic analysis**
 
-**Explanation:** The semantic analyzer uses symbol-table information to check declarations and scope. An undeclared variable is generally reported as a semantic error.
+> **Explanation:** The semantic analyzer uses symbol-table information to check declarations and scope. An undeclared variable is generally reported as a semantic error.
 </details>
 
 ### Q28. What is the purpose of a linker?
@@ -426,9 +426,9 @@ D. To perform lexical analysis
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: A. To combine object files and resolve external references**
+> **Correct Answer: A. To combine object files and resolve external references**
 
-**Explanation:** A linker combines object files and libraries, resolves references between separately compiled modules, and produces an executable or another linked output.
+> **Explanation:** A linker combines object files and libraries, resolves references between separately compiled modules, and produces an executable or another linked output.
 </details>
 
 ### Q29. Which of the following is true about an interpreter?
@@ -441,9 +441,9 @@ D. It only performs syntax analysis
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. It translates and executes program instructions without necessarily producing a separate target program**
+> **Correct Answer: B. It translates and executes program instructions without necessarily producing a separate target program**
 
-**Explanation:** An interpreter typically executes source or intermediate instructions directly, often statement by statement or through a virtual machine. Unlike a traditional ahead-of-time compiler, it need not produce a separate native executable.
+> **Explanation:** An interpreter typically executes source or intermediate instructions directly, often statement by statement or through a virtual machine. Unlike a traditional ahead-of-time compiler, it need not produce a separate native executable.
 </details>
 
 ### Q30. Which statement best describes the role of an assembler?
@@ -456,9 +456,9 @@ D. It generates regular expressions from tokens
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. It converts assembly language into machine code**
+> **Correct Answer: B. It converts assembly language into machine code**
 
-**Explanation:** An assembler translates assembly-language instructions into machine-code instructions and typically produces an object file.
+> **Explanation:** An assembler translates assembly-language instructions into machine-code instructions and typically produces an object file.
 </details>
 
 ---
