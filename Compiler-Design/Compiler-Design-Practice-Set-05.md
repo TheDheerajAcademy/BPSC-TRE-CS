@@ -26,9 +26,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B.**
+> **Correct Answer: B.**
 
-**Explanation:** The general sequence is lexical analysis, syntax analysis, semantic analysis, intermediate code generation, code optimization and target code generation. Symbol-table management and error handling support multiple phases.
+> **Explanation:** The general sequence is lexical analysis, syntax analysis, semantic analysis, intermediate code generation, code optimization and target code generation. Symbol-table management and error handling support multiple phases.
 
 </details>
 
@@ -43,9 +43,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Parse Tree**
+> **Correct Answer: C. Parse Tree**
 
-**Explanation:** A lexical analyzer generates tokens from the source program. A parse tree is constructed by the syntax analyzer (parser), not the lexical analyzer.
+> **Explanation:** A lexical analyzer generates tokens from the source program. A parse tree is constructed by the syntax analyzer (parser), not the lexical analyzer.
 
 </details>
 
@@ -60,12 +60,12 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. a***
+> **Correct Answer: B. a***
 
-**Explanation:**
-- a* represents zero or more occurrences of a.
-- a+ represents one or more occurrences.
-- a? represents zero or one occurrence.
+> **Explanation:**
+> - a* represents zero or more occurrences of a.
+> - a+ represents one or more occurrences.
+> - a? represents zero or one occurrence.
 
 </details>
 
@@ -80,9 +80,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A.**
+> **Correct Answer: A.**
 
-**Explanation:** A deterministic finite automaton has exactly one defined transition for each state and input symbol. It may have multiple final states, but only one transition is allowed for a given state-symbol pair.
+> **Explanation:** A deterministic finite automaton has exactly one defined transition for each state and input symbol. It may have multiple final states, but only one transition is allowed for a given state-symbol pair.
 
 </details>
 
@@ -97,9 +97,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Regular expressions specify token patterns, finite automata recognize those patterns, and lexical analyzers implement the token-recognition process.
+> **Explanation:** Regular expressions specify token patterns, finite automata recognize those patterns, and lexical analyzers implement the token-recognition process.
 
 </details>
 
@@ -114,9 +114,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Missing semicolon**
+> **Correct Answer: B. Missing semicolon**
 
-**Explanation:** A missing semicolon violates the grammatical rules of a language when the semicolon is required. Undeclared variables and type mismatches are generally semantic errors.
+> **Explanation:** A missing semicolon violates the grammatical rules of a language when the semicolon is required. Undeclared variables and type mismatches are generally semantic errors.
 
 </details>
 
@@ -131,11 +131,11 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. A → AB | a**
+> **Correct Answer: B. A → AB | a**
 
-**Explanation:** Immediate left recursion occurs when a non-terminal appears as the leftmost symbol on its own right-hand side.
+> **Explanation:** Immediate left recursion occurs when a non-terminal appears as the leftmost symbol on its own right-hand side.
 
-A → AB contains A as the leftmost symbol on the right-hand side.
+> A → AB contains A as the leftmost symbol on the right-hand side.
 
 </details>
 
@@ -150,18 +150,18 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. To remove common prefixes from productions**
+> **Correct Answer: B. To remove common prefixes from productions**
 
-**Explanation:** Left factoring removes common prefixes from grammar productions so that a predictive parser can delay its choice until sufficient input has been seen.
+> **Explanation:** Left factoring removes common prefixes from grammar productions so that a predictive parser can delay its choice until sufficient input has been seen.
 
-Example:
+> Example:
 
-A → ab | ac
+> A → ab | ac
 
-Becomes:
+> Becomes:
 
-A → aA'  
-A' → b | c
+> A → aA'  
+> A' → b | c
 
 </details>
 
@@ -176,12 +176,12 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** LL(1) means:
-- First L: Scan input from left to right.
-- Second L: Construct a leftmost derivation.
-- 1: Use one lookahead symbol.
+> **Explanation:** LL(1) means:
+> - First L: Scan input from left to right.
+> - Second L: Construct a leftmost derivation.
+> - 1: Use one lookahead symbol.
 
 </details>
 
@@ -196,9 +196,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Shift-Reduce Parsing**
+> **Correct Answer: B. Shift-Reduce Parsing**
 
-**Explanation:** Shift-reduce parsing is a bottom-up parsing technique. It uses two major operations: shift (move input onto the stack) and reduce (replace a handle with its corresponding non-terminal).
+> **Explanation:** Shift-reduce parsing is a bottom-up parsing technique. It uses two major operations: shift (move input onto the stack) and reduce (replace a handle with its corresponding non-terminal).
 
 </details>
 
@@ -213,9 +213,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** LR parsing scans input from left to right and constructs a rightmost derivation in reverse. It is a bottom-up parsing technique.
+> **Explanation:** LR parsing scans input from left to right and constructs a rightmost derivation in reverse. It is a bottom-up parsing technique.
 
 </details>
 
@@ -230,9 +230,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** SLR parsing uses the canonical collection of LR(0) items and FOLLOW sets to determine reduction entries in the parsing table.
+> **Explanation:** SLR parsing uses the canonical collection of LR(0) items and FOLLOW sets to determine reduction entries in the parsing table.
 
 </details>
 
@@ -247,9 +247,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Canonical LR(1)**
+> **Correct Answer: C. Canonical LR(1)**
 
-**Explanation:** Canonical LR(1) generally has more states than SLR(1) and LALR(1). It maintains individual lookahead symbols in LR(1) items, resulting in larger parsing tables.
+> **Explanation:** Canonical LR(1) generally has more states than SLR(1) and LALR(1). It maintains individual lookahead symbols in LR(1) items, resulting in larger parsing tables.
 
 </details>
 
@@ -264,9 +264,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** LALR(1) combines canonical LR(1) states with identical LR(0) cores. It retains lookahead information while reducing the number of states.
+> **Explanation:** LALR(1) combines canonical LR(1) states with identical LR(0) cores. It retains lookahead information while reducing the number of states.
 
 </details>
 
@@ -281,9 +281,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Both are possible in LR parsing**
+> **Correct Answer: C. Both are possible in LR parsing**
 
-**Explanation:** Shift-reduce conflict occurs when the parser cannot decide whether to shift or reduce. Reduce-reduce conflict occurs when it cannot choose between two possible reductions.
+> **Explanation:** Shift-reduce conflict occurs when the parser cannot decide whether to shift or reduce. Reduce-reduce conflict occurs when it cannot choose between two possible reductions.
 
 </details>
 
@@ -300,15 +300,15 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. 20**
+> **Correct Answer: B. 20**
 
-**Explanation:**
+> **Explanation:**
 
-Step 1: 2 + 3 = 5
+> Step 1: 2 + 3 = 5
 
-Step 2: 5 × 4 = 20
+> Step 2: 5 × 4 = 20
 
-Therefore, the result is 20.
+> Therefore, the result is 20.
 
 </details>
 
@@ -323,9 +323,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A parse tree represents the grammatical structure of an input string. Its internal nodes generally represent non-terminals, while leaves represent terminals or ε.
+> **Explanation:** A parse tree represents the grammatical structure of an input string. Its internal nodes generally represent non-terminals, while leaves represent terminals or ε.
 
 </details>
 
@@ -340,9 +340,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A parse tree represents the complete grammatical derivation, whereas an abstract syntax tree removes unnecessary grammar-related nodes and keeps the essential program structure.
+> **Explanation:** A parse tree represents the complete grammatical derivation, whereas an abstract syntax tree removes unnecessary grammar-related nodes and keeps the essential program structure.
 
 </details>
 
@@ -357,9 +357,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Three-address code is an intermediate representation. It uses temporary variables to divide complex expressions into simpler instructions.
+> **Explanation:** Three-address code is an intermediate representation. It uses temporary variables to divide complex expressions into simpler instructions.
 
 </details>
 
@@ -376,22 +376,22 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. 2**
+> **Correct Answer: B. 2**
 
-**Explanation:**
+> **Explanation:**
 
-The intermediate code is:
+> The intermediate code is:
 
-`t1 = b * c`
+> `t1 = b * c`
 
-`x = a + t1`
+> `x = a + t1`
 
-Quadruples:
+> Quadruples:
 
-1. (*, b, c, t1)
-2. (+, a, t1, x)
+> 1. (*, b, c, t1)
+> 2. (+, a, t1, x)
 
-Therefore, two quadruples are required.
+> Therefore, two quadruples are required.
 
 </details>
 
@@ -406,9 +406,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A syntax-directed definition consists of grammar productions, attributes associated with grammar symbols and semantic rules that define attribute computations.
+> **Explanation:** A syntax-directed definition consists of grammar productions, attributes associated with grammar symbols and semantic rules that define attribute computations.
 
 </details>
 
@@ -423,9 +423,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Inherited attributes receive information from the parent or appropriate sibling nodes. They are useful for passing contextual information such as declared types and scope information.
+> **Explanation:** Inherited attributes receive information from the parent or appropriate sibling nodes. They are useful for passing contextual information such as declared types and scope information.
 
 </details>
 
@@ -440,9 +440,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Backpatching**
+> **Correct Answer: A. Backpatching**
 
-**Explanation:** Backpatching maintains lists of incomplete jump instructions and fills their target addresses when the required labels become known.
+> **Explanation:** Backpatching maintains lists of incomplete jump instructions and fills their target addresses when the required labels become known.
 
 </details>
 
@@ -457,9 +457,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three techniques improve code without depending on a particular machine architecture.
+> **Explanation:** All three techniques improve code without depending on a particular machine architecture.
 
 </details>
 
@@ -474,9 +474,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Avoid repeated computation of the same expression**
+> **Correct Answer: A. Avoid repeated computation of the same expression**
 
-**Explanation:** Common subexpression elimination detects expressions that have already been computed and reuses their results when the operands have not changed.
+> **Explanation:** Common subexpression elimination detects expressions that have already been computed and reuses their results when the operands have not changed.
 
 </details>
 
@@ -491,9 +491,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A basic block is a maximal sequence of consecutive statements with one entry point and one exit point. Control enters at the beginning and leaves at the end without branching inside the block.
+> **Explanation:** A basic block is a maximal sequence of consecutive statements with one entry point and one exit point. Control enters at the beginning and leaves at the end without branching inside the block.
 
 </details>
 
@@ -508,9 +508,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Heap**
+> **Correct Answer: A. Heap**
 
-**Explanation:** Heap memory is used for dynamic allocation during program execution. It supports objects and data structures whose lifetimes or sizes are not determined solely at compile time.
+> **Explanation:** Heap memory is used for dynamic allocation during program execution. It supports objects and data structures whose lifetimes or sizes are not determined solely at compile time.
 
 </details>
 
@@ -525,9 +525,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** An activation record stores information required for a procedure call, such as parameters, local variables, return addresses, saved registers and temporary values.
+> **Explanation:** An activation record stores information required for a procedure call, such as parameters, local variables, return addresses, saved registers and temporary values.
 
 </details>
 
@@ -542,9 +542,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Code generation includes selecting target instructions, allocating registers and producing target-machine code from intermediate representation.
+> **Explanation:** Code generation includes selecting target instructions, allocating registers and producing target-machine code from intermediate representation.
 
 </details>
 
@@ -559,56 +559,11 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three statements are correct. Modern compiler designs commonly use intermediate representations, perform syntax analysis and apply optimization before generating target code.
+> **Explanation:** All three statements are correct. Modern compiler designs commonly use intermediate representations, perform syntax analysis and apply optimization before generating target code.
 
 </details>
-
----
-
-## Answer Key – Practice Set 05
-
-| Question | Answer | Question | Answer |
-|:---:|:---:|:---:|:---:|
-| 1 | B | 16 | B |
-| 2 | C | 17 | D |
-| 3 | B | 18 | D |
-| 4 | A | 19 | D |
-| 5 | D | 20 | B |
-| 6 | B | 21 | D |
-| 7 | B | 22 | D |
-| 8 | B | 23 | A |
-| 9 | D | 24 | D |
-| 10 | B | 25 | A |
-| 11 | D | 26 | D |
-| 12 | D | 27 | A |
-| 13 | C | 28 | D |
-| 14 | D | 29 | D |
-| 15 | C | 30 | D |
-
----
-
-## Topics Covered
-
-1. Compiler Phases
-2. Lexical Analysis and Regular Expressions
-3. DFA and Token Recognition
-4. Syntax Analysis
-5. Left Recursion and Left Factoring
-6. LL(1) Parsing
-7. LR(0), SLR(1), CLR(1) and LALR(1)
-8. Parsing Conflicts
-9. Parse Trees and Abstract Syntax Trees
-10. Postfix Notation
-11. Syntax-Directed Definitions
-12. Synthesized and Inherited Attributes
-13. Three Address Code and Quadruples
-14. Backpatching
-15. Code Optimization
-16. Basic Blocks
-17. Runtime Environment
-18. Code Generation
 
 ---
 
