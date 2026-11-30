@@ -483,8 +483,4 @@ D. It generates regular expressions from tokens
 | Linker | Combines object files and resolves references |
 | Loader | Loads an executable into memory |
 
----
-
-**Practice tip:** Try all 30 questions first. Open the answer section only after selecting your own answer. Focus on understanding the explanation rather than memorising the option.
-
 </div>
