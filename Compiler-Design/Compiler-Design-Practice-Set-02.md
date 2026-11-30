@@ -27,9 +27,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Converting character sequences into tokens**
+> **Correct Answer: C. Converting character sequences into tokens**
 
-**Explanation:** The lexical analyzer is the first phase of a compiler. It reads the source program character by character and groups them into meaningful units called tokens, such as keywords, identifiers, operators and constants.
+> **Explanation:** The lexical analyzer is the first phase of a compiler. It reads the source program character by character and groups them into meaningful units called tokens, such as keywords, identifiers, operators and constants.
 
 </details>
 
@@ -46,9 +46,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. LEX**
+> **Correct Answer: B. LEX**
 
-**Explanation:** LEX is a tool used to generate lexical analyzers. It takes regular expression-based token specifications as input and generates a scanner, traditionally in C.
+> **Explanation:** LEX is a tool used to generate lexical analyzers. It takes regular expression-based token specifications as input and generates a scanner, traditionally in C.
 
 </details>
 
@@ -65,9 +65,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: E. None of the above**
+> **Correct Answer: E. None of the above**
 
-**Explanation:** Lexical analysis, syntax analysis and semantic analysis are all standard phases of a compiler. Therefore, none of the listed options A, B or C is incorrect as a compiler phase.
+> **Explanation:** Lexical analysis, syntax analysis and semantic analysis are all standard phases of a compiler. Therefore, none of the listed options A, B or C is incorrect as a compiler phase.
 
 </details>
 
@@ -84,9 +84,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Stack**
+> **Correct Answer: A. Stack**
 
-**Explanation:** Stack is a fundamental data structure used in parsing, especially in bottom-up parsing techniques such as LR parsing. It stores grammar symbols and parser states.
+> **Explanation:** Stack is a fundamental data structure used in parsing, especially in bottom-up parsing techniques such as LR parsing. It stores grammar symbols and parser states.
 
 </details>
 
@@ -103,9 +103,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Three Address Code**
+> **Correct Answer: A. Three Address Code**
 
-**Explanation:** Three Address Code (TAC) is a commonly used intermediate representation. It represents operations using a maximum of three addresses: two operands and one result.
+> **Explanation:** Three Address Code (TAC) is a commonly used intermediate representation. It represents operations using a maximum of three addresses: two operands and one result.
 
 </details>
 
@@ -122,9 +122,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Syntax Analysis**
+> **Correct Answer: B. Syntax Analysis**
 
-**Explanation:** Syntax analysis, also known as parsing, checks whether the sequence of tokens follows the grammatical rules of the programming language.
+> **Explanation:** Syntax analysis, also known as parsing, checks whether the sequence of tokens follows the grammatical rules of the programming language.
 
 </details>
 
@@ -141,9 +141,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. LR Parsing**
+> **Correct Answer: C. LR Parsing**
 
-**Explanation:** LR parsing is a bottom-up parsing technique. It constructs the parse tree from leaves to root by repeatedly performing shift and reduce operations.
+> **Explanation:** LR parsing is a bottom-up parsing technique. It constructs the parse tree from leaves to root by repeatedly performing shift and reduce operations.
 
 </details>
 
@@ -160,11 +160,11 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Left-to-right scanning of input**
+> **Correct Answer: B. Left-to-right scanning of input**
 
-**Explanation:** In LR parsing:
-- L means scanning the input from Left to right.
-- R means constructing a Rightmost derivation in reverse.
+> **Explanation:** In LR parsing:
+> - L means scanning the input from Left to right.
+> - R means constructing a Rightmost derivation in reverse.
 
 </details>
 
@@ -181,18 +181,18 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Elimination of left recursion**
+> **Correct Answer: C. Elimination of left recursion**
 
-**Explanation:** Left recursion is eliminated through grammar transformation. For example:
+> **Explanation:** Left recursion is eliminated through grammar transformation. For example:
 
-A → Aα | β
+> A → Aα | β
 
-Can be transformed into:
+> Can be transformed into:
 
-A → βA'  
-A' → αA' | ε
+> A → βA'  
+> A' → αA' | ε
 
-This transformation is useful for making grammars suitable for predictive parsing.
+> This transformation is useful for making grammars suitable for predictive parsing.
 
 </details>
 
@@ -209,11 +209,11 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Operator precedence, associativity and suitable grammar rules help determine the correct interpretation of expressions.
+> **Explanation:** Operator precedence, associativity and suitable grammar rules help determine the correct interpretation of expressions.
 
-For example, multiplication has higher precedence than addition, while associativity determines grouping when operators have equal precedence.
+> For example, multiplication has higher precedence than addition, while associativity determines grouping when operators have equal precedence.
 
 </details>
 
@@ -230,9 +230,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** LL(1), recursive descent and predictive parsing are top-down parsing techniques. They begin parsing from the start symbol and attempt to derive the input string.
+> **Explanation:** LL(1), recursive descent and predictive parsing are top-down parsing techniques. They begin parsing from the start symbol and attempt to derive > the input string.
 
 </details>
 
@@ -249,9 +249,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Store information about identifiers**
+> **Correct Answer: A. Store information about identifiers**
 
-**Explanation:** A symbol table stores information about identifiers, including their names, data types, scope, memory locations and other relevant attributes.
+> **Explanation:** A symbol table stores information about identifiers, including their names, data types, scope, memory locations and other relevant attributes.
 
 </details>
 
@@ -268,11 +268,11 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Invalid character in an identifier**
+> **Correct Answer: B. Invalid character in an identifier**
 
-**Explanation:** Lexical errors occur when the input cannot be grouped into valid tokens. An invalid character in an identifier can cause a lexical error.
+> **Explanation:** Lexical errors occur when the input cannot be grouped into valid tokens. An invalid character in an identifier can cause a lexical error.
 
-Missing semicolons and unmatched parentheses are generally syntax errors.
+> Missing semicolons and unmatched parentheses are generally syntax errors.
 
 </details>
 
@@ -289,9 +289,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Semantic Analysis**
+> **Correct Answer: C. Semantic Analysis**
 
-**Explanation:** Semantic analysis checks the meaning of a program. It performs type checking, scope checking, declaration checking and other semantic validations.
+> **Explanation:** Semantic analysis checks the meaning of a program. It performs type checking, scope checking, declaration checking and other semantic validations.
 
 </details>
 
@@ -308,13 +308,13 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three are code optimization techniques.
+> **Explanation:** All three are code optimization techniques.
 
-- Constant folding evaluates constant expressions at compile time.
-- Dead code elimination removes code that does not affect program output.
-- Common subexpression elimination avoids repeated evaluation of the same expression.
+> - Constant folding evaluates constant expressions at compile time.
+> - Dead code elimination removes code that does not affect program output.
+> - Common subexpression elimination avoids repeated evaluation of the same expression.
 
 </details>
 
@@ -331,13 +331,13 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. 22**
+> **Correct Answer: A. 22**
 
-**Explanation:** Constant folding evaluates expressions containing constant values during compilation.
+> **Explanation:** Constant folding evaluates expressions containing constant values during compilation.
 
-5 × 4 + 2 = 20 + 2 = 22.
+> 5 × 4 + 2 = 20 + 2 = 22.
 
-Therefore, the expression can be replaced with the constant value 22.
+> Therefore, the expression can be replaced with the constant value 22.
 
 </details>
 
@@ -354,9 +354,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Parser generation**
+> **Correct Answer: B. Parser generation**
 
-**Explanation:** YACC stands for Yet Another Compiler Compiler. It generates parsers from context-free grammar specifications. It is commonly used with LEX.
+> **Explanation:** YACC stands for Yet Another Compiler Compiler. It generates parsers from context-free grammar specifications. It is commonly used with LEX.
 
 </details>
 
@@ -373,9 +373,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. A grammar satisfying LL(1) conditions**
+> **Correct Answer: C. A grammar satisfying LL(1) conditions**
 
-**Explanation:** An LL(1) grammar can be parsed using one lookahead symbol without backtracking. Its parsing table must have no multiple entries for any cell.
+> **Explanation:** An LL(1) grammar can be parsed using one lookahead symbol without backtracking. Its parsing table must have no multiple entries for any cell.
 
 </details>
 
@@ -392,9 +392,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. The hierarchical structure of a program**
+> **Correct Answer: A. The hierarchical structure of a program**
 
-**Explanation:** An Abstract Syntax Tree (AST) represents the hierarchical syntactic structure of a program. It removes unnecessary grammatical details while preserving essential program constructs.
+> **Explanation:** An Abstract Syntax Tree (AST) represents the hierarchical syntactic structure of a program. It removes unnecessary grammatical details while preserving essential program constructs.
 
 </details>
 
@@ -411,15 +411,15 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. It contains at most three addresses**
+> **Correct Answer: A. It contains at most three addresses**
 
-**Explanation:** Three Address Code generally contains at most three addresses: two operands and one result.
+> **Explanation:** Three Address Code generally contains at most three addresses: two operands and one result.
 
-Example:
+> Example:
 
-t1 = a + b
+> t1 = a + b
 
-Here, t1, a and b are the three addresses.
+> Here, t1, a and b are the three addresses.
 
 </details>
 
@@ -436,9 +436,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Recursive Descent Parsing**
+> **Correct Answer: C. Recursive Descent Parsing**
 
-**Explanation:** Recursive descent parsing is a top-down parsing technique. LR and SLR are bottom-up parsing techniques.
+> **Explanation:** Recursive descent parsing is a top-down parsing technique. LR and SLR are bottom-up parsing techniques.
 
 </details>
 
@@ -455,9 +455,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Assign variables to CPU registers**
+> **Correct Answer: A. Assign variables to CPU registers**
 
-**Explanation:** Register allocation assigns program variables and temporary values to available CPU registers to improve execution efficiency and reduce memory access.
+> **Explanation:** Register allocation assigns program variables and temporary values to available CPU registers to improve execution efficiency and reduce memory access.
 
 </details>
 
@@ -474,9 +474,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A basic block is a maximal sequence of consecutive statements with one entry point and one exit point. Control enters at the beginning and leaves at the end without branching inside the block.
+> **Explanation:** A basic block is a maximal sequence of consecutive statements with one entry point and one exit point. Control enters at the beginning and leaves at the end without branching inside the block.
 
 </details>
 
@@ -493,9 +493,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Control Flow Graph**
+> **Correct Answer: A. Control Flow Graph**
 
-**Explanation:** A Control Flow Graph (CFG) represents the flow of control between basic blocks. Each node represents a basic block, and directed edges represent possible control transfers.
+> **Explanation:** A Control Flow Graph (CFG) represents the flow of control between basic blocks. Each node represents a basic block, and directed edges represent possible control transfers.
 
 </details>
 
@@ -512,9 +512,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Constant folding, dead code elimination and common subexpression elimination are generally machine-independent optimizations because they do not depend on a particular processor architecture.
+> **Explanation:** Constant folding, dead code elimination and common subexpression elimination are generally machine-independent optimizations because they do not depend on a particular processor architecture.
 
 </details>
 
@@ -531,9 +531,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. A substring matching the right-hand side of a production that represents the next reduction**
+> **Correct Answer: A. A substring matching the right-hand side of a production that represents the next reduction**
 
-**Explanation:** A handle is a substring of a right-sentential form that matches the right-hand side of a production and whose reduction represents one step in the reverse of a rightmost derivation.
+> **Explanation:** A handle is a substring of a right-sentential form that matches the right-hand side of a production and whose reduction represents one step in the reverse of a rightmost derivation.
 
 </details>
 
@@ -550,9 +550,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Semantic analysis checks the meaning and consistency of program constructs. Type mismatches, undeclared identifiers and incompatible function arguments are common semantic errors.
+> **Explanation:** Semantic analysis checks the meaning and consistency of program constructs. Type mismatches, undeclared identifiers and incompatible function arguments are common semantic errors.
 
 </details>
 
@@ -569,9 +569,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three statements are correct. A compiler translates source code into target code, generally before execution, and may optimize the generated code.
+> **Explanation:** All three statements are correct. A compiler translates source code into target code, generally before execution, and may optimize the generated code.
 
 </details>
 
@@ -588,9 +588,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. It executes program instructions by interpreting them**
+> **Correct Answer: A. It executes program instructions by interpreting them**
 
-**Explanation:** An interpreter executes a program by interpreting its instructions or intermediate representation. It does not necessarily generate a separate machine-code executable before execution.
+> **Explanation:** An interpreter executes a program by interpreting its instructions or intermediate representation. It does not necessarily generate a separate machine-code executable before execution.
 
 </details>
 
@@ -607,42 +607,21 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three statements are correct.
+> **Explanation:** All three statements are correct.
 
-- Lexical analysis converts characters into tokens.
-- Syntax analysis checks grammatical structure.
-- Semantic analysis checks meaning.
-- Code generation produces target code.
+> - Lexical analysis converts characters into tokens.
+> - Syntax analysis checks grammatical structure.
+> - Semantic analysis checks meaning.
+> - Code generation produces target code.
 
-These are important stages in the compilation process.
+> These are important stages in the compilation process.
 
 </details>
 
 ---
 
-## Answer Key – Practice Set 02
-
-| Q. No. | Answer | Q. No. | Answer |
-|:---:|:---:|:---:|:---:|
-| 1 | C | 16 | A |
-| 2 | B | 17 | B |
-| 3 | E | 18 | C |
-| 4 | A | 19 | A |
-| 5 | A | 20 | A |
-| 6 | B | 21 | C |
-| 7 | C | 22 | A |
-| 8 | B | 23 | D |
-| 9 | C | 24 | A |
-| 10 | D | 25 | D |
-| 11 | D | 26 | A |
-| 12 | A | 27 | D |
-| 13 | B | 28 | D |
-| 14 | C | 29 | A |
-| 15 | D | 30 | D |
-
----
 
 ## Important Topics Covered
 
