@@ -21,9 +21,9 @@ D. To manage the computer's memory
 <details>
 <summary><strong>Click to reveal answer and explanation</strong></summary>
 
-**Correct Answer: B. To translate a source program into an equivalent target program**
+> **Correct Answer: B. To translate a source program into an equivalent target program**
 
-**Explanation:** A compiler translates a program written in a source language (such as C) into an equivalent program in a target language (such as assembly or machine code).
+> **Explanation:** A compiler translates a program written in a source language (such as C) into an equivalent program in a target language (such as assembly or machine code).
 </details>
 
 ### Q2. Which phase of a compiler is responsible for breaking the source code into tokens?
