@@ -26,9 +26,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Lexical Analysis**
+> **Correct Answer: B. Lexical Analysis**
 
-**Explanation:** The lexical analyzer removes unnecessary whitespace and comments (except where they are significant) and converts the source program into tokens.
+> **Explanation:** The lexical analyzer removes unnecessary whitespace and comments (except where they are significant) and converts the source program into tokens.
 
 </details>
 
@@ -43,9 +43,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Regular Expressions**
+> **Correct Answer: A. Regular Expressions**
 
-**Explanation:** Regular expressions are used to describe token patterns such as identifiers, keywords, operators and numeric constants. Finite automata are commonly used to recognize these patterns.
+> **Explanation:** Regular expressions are used to describe token patterns such as identifiers, keywords, operators and numeric constants. Finite automata are commonly used to recognize these patterns.
 
 </details>
 
@@ -60,9 +60,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. DFA**
+> **Correct Answer: A. DFA**
 
-**Explanation:** A Deterministic Finite Automaton (DFA) is commonly used in lexical analysis to recognize tokens. Regular expressions can be converted into NFA and then DFA.
+> **Explanation:** A Deterministic Finite Automaton (DFA) is commonly used in lexical analysis to recognize tokens. Regular expressions can be converted into NFA and then DFA.
 
 </details>
 
@@ -77,9 +77,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. L = {aⁿbⁿ | n ≥ 0}**
+> **Correct Answer: C. L = {aⁿbⁿ | n ≥ 0}**
 
-**Explanation:** The language requires equal numbers of a's followed by b's. A finite automaton cannot count an arbitrary number of a's and verify the same number of b's. Therefore, it is not regular, although it is context-free.
+> **Explanation:** The language requires equal numbers of a's followed by b's. A finite automaton cannot count an arbitrary number of a's and verify the same number of b's. Therefore, it is not regular, although it is context-free.
 
 </details>
 
@@ -94,9 +94,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Predictive parsing, shift-reduce parsing and LR parsing use stack-based mechanisms. Their stack operations and parsing strategies differ.
+> **Explanation:** Predictive parsing, shift-reduce parsing and LR parsing use stack-based mechanisms. Their stack operations and parsing strategies differ.
 
 </details>
 
@@ -111,9 +111,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Terminals that can appear first in strings derived from A**
+> **Correct Answer: A. Terminals that can appear first in strings derived from A**
 
-**Explanation:** FIRST(A) contains terminals that can begin strings derived from grammar symbol A. If A can derive ε, then ε is also included in FIRST(A).
+> **Explanation:** FIRST(A) contains terminals that can begin strings derived from grammar symbol A. If A can derive ε, then ε is also included in FIRST(A).
 
 </details>
 
@@ -128,9 +128,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. $**
+> **Correct Answer: B. $**
 
-**Explanation:** The end-marker $ is included in FOLLOW of the start symbol because it represents the end of the input string.
+> **Explanation:** The end-marker $ is included in FOLLOW of the start symbol because it represents the end of the input string.
 
 </details>
 
@@ -145,9 +145,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Grammar with a conflict-free predictive parsing table**
+> **Correct Answer: C. Grammar with a conflict-free predictive parsing table**
 
-**Explanation:** An LL(1) grammar must have a predictive parsing table with no multiple entries in any cell. It uses one lookahead symbol and does not require backtracking.
+> **Explanation:** An LL(1) grammar must have a predictive parsing table with no multiple entries in any cell. It uses one lookahead symbol and does not require backtracking.
 
 </details>
 
@@ -162,9 +162,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. LR(1)**
+> **Correct Answer: C. LR(1)**
 
-**Explanation:** LR(1) is a bottom-up parsing technique. It scans input from left to right and constructs a rightmost derivation in reverse.
+> **Explanation:** LR(1) is a bottom-up parsing technique. It scans input from left to right and constructs a rightmost derivation in reverse.
 
 </details>
 
@@ -179,9 +179,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Canonical LR(1)**
+> **Correct Answer: C. Canonical LR(1)**
 
-**Explanation:** Canonical LR(1) can recognize a larger class of grammars than SLR(1) and LL(1). It uses one-symbol lookahead in its LR items.
+> **Explanation:** Canonical LR(1) can recognize a larger class of grammars than SLR(1) and LL(1). It uses one-symbol lookahead in its LR items.
 
 </details>
 
@@ -196,9 +196,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** LR(0) items are productions containing a dot. The dot indicates the parser's progress in recognizing the production. Collections of LR(0) items form states of the LR automaton.
+> **Explanation:** LR(0) items are productions containing a dot. The dot indicates the parser's progress in recognizing the production. Collections of LR(0) items form states of the LR automaton.
 
 </details>
 
@@ -213,9 +213,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** SLR uses LR(0) items and FOLLOW sets to determine reduction entries. CLR uses LR(1) items with individual lookahead symbols and generally produces more states.
+> **Explanation:** SLR uses LR(0) items and FOLLOW sets to determine reduction entries. CLR uses LR(1) items with individual lookahead symbols and generally produces more states.
 
 </details>
 
@@ -230,9 +230,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Merging LR(1) states with identical LR(0) cores**
+> **Correct Answer: A. Merging LR(1) states with identical LR(0) cores**
 
-**Explanation:** LALR parsers are constructed by merging canonical LR(1) states that have identical LR(0) cores. This reduces the number of states while retaining lookahead information.
+> **Explanation:** LALR parsers are constructed by merging canonical LR(1) states that have identical LR(0) cores. This reduces the number of states while retaining lookahead information.
 
 </details>
 
@@ -247,9 +247,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Both A and B**
+> **Correct Answer: C. Both A and B**
 
-**Explanation:** Two major parsing conflicts are shift-reduce and reduce-reduce conflicts. They occur when the parser cannot make a unique action decision.
+> **Explanation:** Two major parsing conflicts are shift-reduce and reduce-reduce conflicts. They occur when the parser cannot make a unique action decision.
 
 </details>
 
@@ -264,9 +264,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. YACC**
+> **Correct Answer: B. YACC**
 
-**Explanation:** Traditional YACC generates an LALR(1) parser from a grammar specification. LEX is used to generate lexical analyzers.
+> **Explanation:** Traditional YACC generates an LALR(1) parser from a grammar specification. LEX is used to generate lexical analyzers.
 
 </details>
 
@@ -281,9 +281,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Syntax-directed translation associates semantic actions with grammar productions. It can be used for syntax-tree construction, type checking and intermediate-code generation.
+> **Explanation:** Syntax-directed translation associates semantic actions with grammar productions. It can be used for syntax-tree construction, type checking and intermediate-code generation.
 
 </details>
 
@@ -298,9 +298,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Synthesized Attribute**
+> **Correct Answer: B. Synthesized Attribute**
 
-**Explanation:** Synthesized attributes are computed using information from child nodes and pass information upward in the syntax tree.
+> **Explanation:** Synthesized attributes are computed using information from child nodes and pass information upward in the syntax tree.
 
 </details>
 
@@ -315,9 +315,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. It uses only synthesized attributes**
+> **Correct Answer: A. It uses only synthesized attributes**
 
-**Explanation:** S-attributed definitions use only synthesized attributes. They can be evaluated naturally during bottom-up parsing.
+> **Explanation:** S-attributed definitions use only synthesized attributes. They can be evaluated naturally during bottom-up parsing.
 
 </details>
 
@@ -332,15 +332,15 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. AB*C+**
+> **Correct Answer: C. AB*C+**
 
-**Explanation:** Multiplication has higher precedence than addition.
+> **Explanation:** Multiplication has higher precedence than addition.
 
-First: A * B
+> First: A * B
 
-Then: (A * B) + C
+> Then: (A * B) + C
 
-Postfix: AB*C+
+> Postfix: AB*C+
 
 </details>
 
@@ -355,16 +355,16 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: E. None of the above**
+> **Correct Answer: E. None of the above**
 
-**Explanation:** A quadruple contains four fields:
+> **Explanation:** A quadruple contains four fields:
 
-1. Operator
-2. Argument 1
-3. Argument 2
-4. Result
+> 1. Operator
+> 2. Argument 1
+> 3. Argument 2
+> 4. Result
 
-All options A, B and C are valid fields.
+> All options A, B and C are valid fields.
 
 </details>
 
@@ -379,9 +379,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Filling incomplete jump targets**
+> **Correct Answer: A. Filling incomplete jump targets**
 
-**Explanation:** Backpatching is used during intermediate code generation to fill in target addresses of jump instructions that are not known when the instructions are first generated.
+> **Explanation:** Backpatching is used during intermediate code generation to fill in target addresses of jump instructions that are not known when the instructions are first generated.
 
 </details>
 
@@ -396,9 +396,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. DAG**
+> **Correct Answer: A. DAG**
 
-**Explanation:** A Directed Acyclic Graph (DAG) represents expressions and dependencies in a basic block. It helps identify common subexpressions and supports local optimization.
+> **Explanation:** A Directed Acyclic Graph (DAG) represents expressions and dependencies in a basic block. It helps identify common subexpressions and supports local optimization.
 
 </details>
 
@@ -413,9 +413,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Constant folding, common subexpression elimination and dead code elimination are machine-independent optimization techniques.
+> **Explanation:** Constant folding, common subexpression elimination and dead code elimination are machine-independent optimization techniques.
 
 </details>
 
@@ -430,9 +430,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Peephole optimization examines a small window of target instructions and replaces inefficient or redundant instruction sequences with more efficient ones.
+> **Explanation:** Peephole optimization examines a small window of target instructions and replaces inefficient or redundant instruction sequences with more efficient ones.
 
 </details>
 
@@ -447,9 +447,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: A. Control Flow Graph**
+> **Correct Answer: A. Control Flow Graph**
 
-**Explanation:** A Control Flow Graph (CFG) represents the possible flow of control between basic blocks. Nodes represent basic blocks and directed edges represent control transfers.
+> **Explanation:** A Control Flow Graph (CFG) represents the possible flow of control between basic blocks. Nodes represent basic blocks and directed edges represent control transfers.
 
 </details>
 
@@ -464,9 +464,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** An activation record may contain return addresses, parameters, local variables, temporary values and saved registers.
+> **Explanation:** An activation record may contain return addresses, parameters, local variables, temporary values and saved registers.
 
 </details>
 
@@ -481,9 +481,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Stack Allocation**
+> **Correct Answer: B. Stack Allocation**
 
-**Explanation:** Stack allocation creates a separate activation record for each active function call. Therefore, recursive calls can maintain separate local variables and return addresses.
+> **Explanation:** Stack allocation creates a separate activation record for each active function call. Therefore, recursive calls can maintain separate local variables and return addresses.
 
 </details>
 
@@ -498,9 +498,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** Register allocation assigns frequently used values to available CPU registers, reducing memory access and improving program execution efficiency.
+> **Explanation:** Register allocation assigns frequently used values to available CPU registers, reducing memory access and improving program execution efficiency.
 
 </details>
 
@@ -515,9 +515,9 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** A compiler performs multiple phases, including lexical analysis, syntax analysis, semantic analysis, optimization and code generation.
+> **Explanation:** A compiler performs multiple phases, including lexical analysis, syntax analysis, semantic analysis, optimization and code generation.
 
 </details>
 
@@ -532,60 +532,18 @@ E. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+> **Correct Answer: D. More than one of the above**
 
-**Explanation:** All three statements are correct. These are important compiler phases:
+> **Explanation:** All three statements are correct. These are important compiler phases:
 
-- Lexical Analysis: Token generation.
-- Syntax Analysis: Grammatical checking.
-- Semantic Analysis: Meaning and type checking.
+> - Lexical Analysis: Token generation.
+> - Syntax Analysis: Grammatical checking.
+> - Semantic Analysis: Meaning and type checking.
 
 </details>
 
 ---
 
-## Answer Key – Practice Set 04
-
-| Question | Answer | Question | Answer |
-|:---:|:---:|:---:|:---:|
-| 1 | B | 16 | D |
-| 2 | A | 17 | B |
-| 3 | A | 18 | A |
-| 4 | C | 19 | C |
-| 5 | D | 20 | E |
-| 6 | A | 21 | A |
-| 7 | B | 22 | A |
-| 8 | C | 23 | D |
-| 9 | C | 24 | D |
-| 10 | C | 25 | A |
-| 11 | D | 26 | D |
-| 12 | D | 27 | B |
-| 13 | A | 28 | D |
-| 14 | C | 29 | D |
-| 15 | B | 30 | D |
-
----
-
-## Topics Covered
-
-1. Lexical Analysis and Regular Expressions
-2. DFA and Token Recognition
-3. Top-Down and Bottom-Up Parsing
-4. FIRST and FOLLOW
-5. LL(1) Parsing
-6. LR(0), SLR(1), CLR(1) and LALR(1)
-7. Shift-Reduce and Reduce-Reduce Conflicts
-8. Syntax-Directed Translation
-9. Synthesized and Inherited Attributes
-10. Postfix Notation
-11. Three Address Code and Quadruples
-12. Backpatching
-13. DAG and Code Optimization
-14. Control Flow Graph
-15. Runtime Environment and Activation Records
-16. Register Allocation
-
----
 
 **THE DHEERAJ ACADEMY**
 
