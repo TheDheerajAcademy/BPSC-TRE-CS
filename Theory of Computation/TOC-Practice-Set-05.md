@@ -99,10 +99,10 @@ A DFA with n states can be minimized to a DFA containing at most n states. Minim
 
 ### Q5. Which of the following is a regular expression for all binary strings ending with 01?
 
-A. (0+1)*01  
-B. 01(0+1)*  
-C. (01)*  
-D. 0*1*  
+A. (0+1)* 01  
+B. 01 (0+1) *  
+C. (01) *  
+D. 0* 1*  
 E. More than one of the above  
 F. None of the above  
 
