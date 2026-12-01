@@ -1,3 +1,4 @@
+
 # BPSC TRE 4.0 – Operating System
 ## Practice Set 01 | 20 MCQs
 ### PGT Computer Science | Easy to Moderate
@@ -15,6 +16,8 @@
 - Questions are based on the BPSC TRE examination pattern.
 - Both "More than one of the above" and "None of the above" options are included.
 
+> Note: These are PYQ-pattern practice questions, not claimed verbatim previous-year questions.
+
 ---
 
 ## Question 1
@@ -22,10 +25,15 @@
 Which of the following best describes an Operating System?
 
 A. A system software that manages computer hardware and software resources.
+
 B. An application software used for documentation.
+
 C. A programming language.
+
 D. A hardware component.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -46,10 +54,15 @@ An Operating System (OS) is system software that acts as an interface between th
 A process is defined as:
 
 A. A program stored on a hard disk.
+
 B. A program in execution.
+
 C. A collection of files.
+
 D. A part of the operating system kernel.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -70,10 +83,15 @@ A process is a program currently in execution. It includes program code, data, s
 Which data structure is used by the Operating System to store information about a process?
 
 A. Page Table
+
 B. File Allocation Table
+
 C. Process Control Block (PCB)
+
 D. Interrupt Vector Table
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -101,10 +119,15 @@ The Process Control Block (PCB) stores important process information such as:
 What is a context switch?
 
 A. Switching from one file to another.
+
 B. Switching the CPU from one process or thread to another.
+
 C. Changing the operating system.
+
 D. Changing the computer's hardware.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -127,10 +150,15 @@ The OS saves the current execution state and restores the next process's state.
 Which CPU scheduling algorithm may cause the convoy effect?
 
 A. Round Robin
+
 B. Shortest Job First
+
 C. First Come First Served
+
 D. Priority Scheduling
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -151,10 +179,15 @@ FCFS can cause the convoy effect when a long process occupies the CPU first, for
 Which CPU scheduling algorithm gives the minimum average waiting time when burst times are known?
 
 A. FCFS
+
 B. Shortest Job First (SJF)
+
 C. Round Robin
+
 D. FIFO
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -177,10 +210,15 @@ Under standard assumptions and when burst times are known, it gives the minimum 
 Which scheduling algorithm is commonly used in time-sharing systems?
 
 A. FCFS
+
 B. Shortest Job First
+
 C. Round Robin
+
 D. Non-preemptive Priority
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -203,10 +241,15 @@ If a process is not completed within that time, it goes to the end of the ready 
 Which synchronization tool is commonly used to control access to shared resources?
 
 A. Compiler
+
 B. Semaphore
+
 C. Loader
+
 D. Dispatcher
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -232,10 +275,15 @@ Its common operations are:
 Which of the following are necessary conditions for deadlock?
 
 A. Mutual Exclusion
+
 B. Hold and Wait
+
 C. No Preemption and Circular Wait
+
 D. All of the above
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -263,10 +311,15 @@ Options A, B and C collectively represent these conditions. Therefore, More than
 In paging, physical memory is divided into fixed-size blocks called:
 
 A. Pages
+
 B. Segments
+
 C. Frames
+
 D. Partitions
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -289,10 +342,15 @@ A page is mapped to a frame.
 A page fault occurs when:
 
 A. The CPU generates an arithmetic error.
+
 B. A required page is not present in main memory.
+
 C. The hard disk becomes full.
+
 D. The process terminates.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -315,10 +373,15 @@ The OS handles the fault and may load the page from secondary storage.
 Thrashing in an Operating System occurs when:
 
 A. CPU utilization becomes permanently 100%.
+
 B. The system spends excessive time swapping pages.
+
 C. The system executes too many instructions.
+
 D. The hard disk is formatted.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -339,10 +402,15 @@ Thrashing occurs when excessive page faults cause the system to spend more time 
 Virtual memory allows:
 
 A. Execution of processes larger than available physical memory.
+
 B. Elimination of secondary storage.
+
 C. Removal of the CPU.
+
 D. Execution without RAM.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -365,10 +433,15 @@ It allows programs to execute even when their entire contents cannot fit in RAM 
 Which page replacement algorithm may suffer from Belady's anomaly?
 
 A. LRU
+
 B. Optimal
+
 C. FIFO
+
 D. None of the above.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -391,10 +464,15 @@ FIFO (First In First Out) may exhibit Belady's anomaly, where increasing the num
 Which page replacement algorithm replaces the page that has not been used for the longest time in the past?
 
 A. FIFO
+
 B. LRU
+
 C. Optimal
+
 D. Random
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -417,10 +495,15 @@ It uses past reference history to make the decision.
 The critical section problem is related to:
 
 A. Memory allocation
+
 B. Process synchronization
+
 C. Disk formatting
+
 D. File compression
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -443,10 +526,15 @@ Proper synchronization prevents race conditions.
 Which part of an Operating System manages core system operations?
 
 A. Shell
+
 B. Kernel
+
 C. Compiler
+
 D. Text Editor
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -474,10 +562,15 @@ It manages essential functions such as:
 A system call provides an interface between:
 
 A. User programs and the Operating System kernel.
+
 B. Two application programs.
+
 C. CPU and RAM only.
+
 D. Compiler and linker.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -498,10 +591,15 @@ System calls allow user-level programs to request services from the OS kernel, s
 Starvation in CPU scheduling means:
 
 A. A process waits indefinitely for CPU resources.
+
 B. All processes execute simultaneously.
+
 C. The CPU stops permanently.
+
 D. The system shuts down automatically.
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -524,10 +622,15 @@ Priority scheduling can cause starvation of low-priority processes.
 Which disk scheduling algorithm selects the request closest to the current disk head position?
 
 A. FCFS
+
 B. SCAN
+
 C. SSTF
+
 D. C-SCAN
+
 E. More than one of the above.
+
 F. None of the above.
 
 <details>
@@ -565,3 +668,9 @@ It can reduce average seek time but may cause starvation of distant requests.
 **The Dheeraj Academy**
 
 *Learn Computer Science | Prepare for Teaching Exams | Build Your Career*
+
+**Next Practice Sets:**
+- Set 02 – Operating System
+- Set 03 – Operating System
+- Set 04 – Operating System
+- Set 05 – Operating System
