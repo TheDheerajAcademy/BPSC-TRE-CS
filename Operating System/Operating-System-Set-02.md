@@ -350,8 +350,6 @@ D. None of the above
 
 E. More than one of the above
 
-F. None of the above
-
 <details>
 <summary><strong>Show Answer & Explanation</strong></summary>
 
