@@ -91,9 +91,9 @@ It is particularly useful for finding a regular expression equivalent to a given
 Which of the following regular expressions represents all strings over {0,1} containing at least one 1?
 
 A. 0*  
-B. 0*10*  
-C. (0+1)*1(0+1)*  
-D. 1*0*  
+B. 0* 1 0*  
+C. (0+1)* 1(0+1)*  
+D. 1* 0*  
 E. More than one of the above  
 F. None of the above
 
