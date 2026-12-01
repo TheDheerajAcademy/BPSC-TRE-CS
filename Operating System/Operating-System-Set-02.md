@@ -479,11 +479,9 @@ B. The final result depends on the order of execution
 
 C. Lack of proper synchronization
 
-D. All of the above
+D. More than one of the above
 
-E. More than one of the above
-
-F. None of the above
+E. None of the above
 
 <details>
 <summary><strong>Show Answer & Explanation</strong></summary>
