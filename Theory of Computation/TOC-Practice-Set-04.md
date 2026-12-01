@@ -1,0 +1,680 @@
+
+# BPSC TRE 4.0 – PGT Computer Science
+## Theory of Computation – Practice Set 04
+
+**The Dheeraj Academy**
+
+| Details | Information |
+|---|---|
+| Subject | Theory of Computation |
+| Practice Set | 04 |
+| Total Questions | 20 |
+| Total Marks | 20 |
+| Difficulty | Easy to Moderate |
+| Exam | BPSC TRE 4.0 PGT Computer Science |
+
+---
+
+## Instructions
+
+1. Attempt all 20 multiple-choice questions.
+2. Each question carries 1 mark.
+3. Select the most appropriate option.
+4. Click on **Show Answer & Explanation** to reveal the correct answer.
+5. Both "More than one of the above" and "None of the above" are included.
+6. Try to solve all questions before checking the answers.
+
+---
+
+## Question 01
+
+According to Arden's Theorem, if P and Q are regular expressions and ε is not present in P, then the solution of the equation:
+
+R = Q + RP
+
+is:
+
+A. R = PQ*  
+B. R = QP*  
+C. R = P*Q  
+D. R = Q*P  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: B. R = QP***
+
+**Explanation:**
+
+Arden's Theorem states:
+
+If R = Q + RP, then R = QP*, provided ε is not in L(P).
+
+Similarly, if R = Q + PR, then R = P*Q.
+
+It is commonly used to convert finite automata into regular expressions.
+
+</details>
+
+---
+
+## Question 02
+
+What is the main purpose of Arden's Theorem?
+
+A. To convert CFG into PDA  
+B. To convert finite automata into regular expressions  
+C. To minimize a Turing Machine  
+D. To convert PDA into DFA  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: B. To convert finite automata into regular expressions**
+
+**Explanation:**
+
+Arden's Theorem provides an algebraic method to solve regular expression equations.
+
+It is particularly useful for finding a regular expression equivalent to a given finite automaton.
+
+</details>
+
+---
+
+## Question 03
+
+Which of the following regular expressions represents all strings over {0,1} containing at least one 1?
+
+A. 0*  
+B. 0*10*  
+C. (0+1)*1(0+1)*  
+D. 1*0*  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: C. (0+1)*1(0+1)***
+
+**Explanation:**
+
+The expression (0+1)* allows any combination of 0s and 1s before the required 1.
+
+The second (0+1)* allows any combination after that 1.
+
+Therefore, at least one 1 must occur in every accepted string.
+
+Examples: 1, 01, 10, 101, 00100.
+
+</details>
+
+---
+
+## Question 04
+
+How many equivalence classes are formed in the Myhill-Nerode theorem for a regular language?
+
+A. Always one  
+B. Always two  
+C. Equal to the number of states in its minimal DFA  
+D. Always infinite  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: C. Equal to the number of states in its minimal DFA**
+
+**Explanation:**
+
+The Myhill-Nerode theorem states that a language is regular if and only if it has a finite number of equivalence classes under its Nerode equivalence relation.
+
+The number of equivalence classes is exactly equal to the number of states in the minimal DFA.
+
+</details>
+
+---
+
+## Question 05
+
+In DFA minimization, two states are equivalent if:
+
+A. Both are unreachable.  
+B. They accept exactly the same set of future input strings.  
+C. Both have different transitions.  
+D. Both must be final states.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: B. They accept exactly the same set of future input strings.**
+
+**Explanation:**
+
+Two states p and q are equivalent if, for every possible input string w, starting from either state results in the same acceptance decision.
+
+Mathematically:
+
+δ*(p,w) ∈ F if and only if δ*(q,w) ∈ F.
+
+Equivalent states can be merged during DFA minimization.
+
+</details>
+
+---
+
+## Question 06
+
+Which of the following is the correct statement about unreachable states in a DFA?
+
+A. They must always be final states.  
+B. They can be removed without changing the accepted language.  
+C. They must be merged with the initial state.  
+D. They make the language non-regular.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: B. They can be removed without changing the accepted language.**
+
+**Explanation:**
+
+An unreachable state cannot be reached from the initial state for any input string.
+
+Therefore, it cannot affect the acceptance of any input.
+
+Removing unreachable states is an important first step in DFA minimization.
+
+</details>
+
+---
+
+## Question 07
+
+Which of the following strings is generated by the grammar?
+
+S → aSb | ε
+
+A. ab  
+B. aabb  
+C. aaabbb  
+D. All of the above  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above**
+
+**Explanation:**
+
+The grammar generates equal numbers of a's followed by b's.
+
+Derivations:
+
+S ⇒ ε
+
+S ⇒ aSb ⇒ ab
+
+S ⇒ aSb ⇒ aaSbb ⇒ aabb
+
+S ⇒ aSb ⇒ aaSbb ⇒ aaaSbbb ⇒ aaabbb
+
+Therefore, all three strings are generated.
+
+</details>
+
+---
+
+## Question 08
+
+Which of the following is the leftmost derivation of the string "aabb" using the grammar:
+
+S → AB  
+A → aA | a  
+B → bB | b
+
+A. S ⇒ AB ⇒ aAB ⇒ aaB ⇒ aabB ⇒ aabb  
+B. S ⇒ AB ⇒ AbB ⇒ Abb  
+C. S ⇒ aS ⇒ aaS  
+D. S ⇒ AB ⇒ bAB ⇒ aabb  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: A**
+
+**Explanation:**
+
+In a leftmost derivation, the leftmost non-terminal is replaced first.
+
+Step-by-step:
+
+S ⇒ AB
+
+⇒ aAB
+
+⇒ aaB
+
+⇒ aabB
+
+⇒ aabb
+
+Therefore, option A is correct.
+
+</details>
+
+---
+
+## Question 09
+
+Which of the following statements about ambiguity in CFG is correct?
+
+A. A grammar is ambiguous if at least one string has two distinct parse trees.  
+B. Every grammar is ambiguous.  
+C. Ambiguity means that a grammar generates no strings.  
+D. An ambiguous grammar must be regular.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: A. A grammar is ambiguous if at least one string has two distinct parse trees.**
+
+**Explanation:**
+
+A CFG is ambiguous if there exists at least one string in its language that has:
+
+- Two different parse trees, or equivalently
+- Two different leftmost derivations, or
+- Two different rightmost derivations.
+
+Ambiguity is an important topic in compiler design and syntax analysis.
+
+</details>
+
+---
+
+## Question 10
+
+Which of the following is the correct relationship between a parse tree and a syntax tree?
+
+A. Both are always identical.  
+B. A syntax tree is generally a simplified representation of a parse tree.  
+C. A parse tree contains no grammar symbols.  
+D. A syntax tree contains every production rule explicitly.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: B. A syntax tree is generally a simplified representation of a parse tree.**
+
+**Explanation:**
+
+A parse tree represents the complete grammatical derivation of an input string.
+
+An abstract syntax tree (AST) removes unnecessary grammar details and focuses on the essential program structure.
+
+ASTs are widely used in compiler design.
+
+</details>
+
+---
+
+## Question 11
+
+Which of the following is a valid transition in a Pushdown Automaton?
+
+A. Reading an input symbol and modifying the stack  
+B. Reading an input symbol without using any stack operation  
+C. Making an ε-transition while modifying the stack  
+D. All of the above  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above**
+
+**Explanation:**
+
+A PDA transition may:
+
+- Consume an input symbol and modify the stack.
+- Consume an input symbol without changing the stack.
+- Perform an ε-transition without consuming input and modify the stack.
+
+The transition function depends on the current state, input symbol (or ε) and top stack symbol.
+
+</details>
+
+---
+
+## Question 12
+
+Which of the following methods can be used for acceptance by a Pushdown Automaton?
+
+A. Acceptance by final state  
+B. Acceptance by empty stack  
+C. Both A and B  
+D. Neither A nor B  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: C. Both A and B**
+
+**Explanation:**
+
+A PDA can accept input using two common methods:
+
+1. Acceptance by final state: The input is consumed and the PDA enters a final state.
+2. Acceptance by empty stack: The input is consumed and the stack becomes empty.
+
+For nondeterministic PDAs, these two acceptance methods are equivalent in expressive power.
+
+</details>
+
+---
+
+## Question 13
+
+Which of the following is true about a Turing Machine transition?
+
+A. It can write a symbol on the tape.  
+B. It can change the current state.  
+C. It can move the head left or right in the standard model.  
+D. All of the above.  
+E. More than one of the above.  
+F. None of the above.
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above.**
+
+**Explanation:**
+
+A Turing Machine transition specifies:
+
+1. The symbol to be written.
+2. The next state.
+3. The direction in which the tape head moves.
+
+A transition is generally represented as:
+
+δ(q, a) = (p, b, R)
+
+Here:
+- q = Current state
+- a = Current tape symbol
+- p = Next state
+- b = Symbol to write
+- R = Move right
+
+</details>
+
+---
+
+## Question 14
+
+Which of the following is true about a Universal Turing Machine?
+
+A. It simulates other Turing Machines.  
+B. It can execute encoded descriptions of Turing Machines.  
+C. It is a theoretical model of a general-purpose computer.  
+D. All of the above.  
+E. More than one of the above.  
+F. None of the above.
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above.**
+
+**Explanation:**
+
+A Universal Turing Machine (UTM) can simulate any other Turing Machine when provided with its encoded description and input.
+
+It is an important theoretical foundation of general-purpose computing.
+
+</details>
+
+---
+
+## Question 15
+
+Which of the following problems is undecidable?
+
+A. Membership problem for DFA  
+B. Equivalence problem for DFA  
+C. Emptiness problem for DFA  
+D. Halting Problem for Turing Machines  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. Halting Problem for Turing Machines**
+
+**Explanation:**
+
+The Halting Problem asks whether a given Turing Machine will eventually halt on a particular input.
+
+It is undecidable.
+
+The following DFA problems are decidable:
+
+- Membership
+- Equivalence
+- Emptiness
+
+</details>
+
+---
+
+## Question 16
+
+Which of the following statements regarding decidable languages is correct?
+
+A. Every regular language is decidable.  
+B. Every context-free language is decidable.  
+C. Every decidable language is recursively enumerable.  
+D. All of the above.  
+E. More than one of the above.  
+F. None of the above.
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above.**
+
+**Explanation:**
+
+All three statements are correct.
+
+- Regular languages are decidable.
+- Context-free languages are decidable.
+- Every decidable language is recursively enumerable.
+
+The class of decidable languages is a subset of recursively enumerable languages.
+
+</details>
+
+---
+
+## Question 17
+
+Which of the following languages is closed under complement?
+
+A. Regular languages  
+B. Decidable languages  
+C. Context-free languages (in general)  
+D. Both A and B  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. Both A and B**
+
+**Explanation:**
+
+Regular languages are closed under complement.
+
+Decidable languages are also closed under complement because a decider can be modified to interchange acceptance and rejection.
+
+However, context-free languages are not closed under complement in general.
+
+</details>
+
+---
+
+## Question 18
+
+Which of the following is the correct statement about the complement of a regular language?
+
+A. It is always regular.  
+B. It is always context-free but not regular.  
+C. It is always undecidable.  
+D. It is always finite.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: A. It is always regular.**
+
+**Explanation:**
+
+Regular languages are closed under complement.
+
+If L is regular over alphabet Σ, then:
+
+L' = Σ* − L
+
+is also regular.
+
+For a complete DFA, the complement can be obtained by interchanging final and non-final states.
+
+</details>
+
+---
+
+## Question 19
+
+Which of the following statements about the intersection of two context-free languages is correct?
+
+A. It is always context-free.  
+B. It is always regular.  
+C. It is not necessarily context-free.  
+D. It is always undecidable.  
+E. More than one of the above  
+F. None of the above
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: C. It is not necessarily context-free.**
+
+**Explanation:**
+
+Context-free languages are not closed under intersection.
+
+For example, consider:
+
+L1 = {aⁱbⁱcʲ | i,j ≥ 0}
+
+L2 = {aⁱbʲcʲ | i,j ≥ 0}
+
+Both are context-free.
+
+Their intersection is:
+
+L1 ∩ L2 = {aⁿbⁿcⁿ | n ≥ 0}
+
+This language is not context-free.
+
+Therefore, the intersection of two CFLs is not necessarily a CFL.
+
+</details>
+
+---
+
+## Question 20
+
+Which of the following statements about regular expressions is correct?
+
+A. Every regular expression represents a regular language.  
+B. Every regular language can be represented by a regular expression.  
+C. Regular expressions and finite automata have equivalent expressive power.  
+D. All of the above.  
+E. More than one of the above.  
+F. None of the above.
+
+<details>
+<summary><strong>Show Answer & Explanation</strong></summary>
+
+**Correct Answer: D. All of the above.**
+
+**Explanation:**
+
+Regular expressions and finite automata are equivalent in expressive power.
+
+Every regular expression represents a regular language.
+
+Every regular language can be represented by a regular expression.
+
+This equivalence is known as the equivalence of regular expressions and finite automata.
+
+</details>
+
+---
+
+## Topics Covered
+
+1. Arden's Theorem
+2. Regular Expression Construction
+3. Myhill-Nerode Theorem
+4. DFA Minimization
+5. Unreachable States
+6. CFG Derivations
+7. Ambiguous Grammar
+8. Parse Tree and Syntax Tree
+9. PDA Transitions
+10. PDA Acceptance Methods
+11. Turing Machine Transitions
+12. Universal Turing Machine
+13. Decidability and Undecidability
+14. Closure Properties
+
+---
+
+**The Dheeraj Academy**
+
+*Learn. Practice. Improve. Succeed.*
+
+**BPSC TRE 4.0 – PGT Computer Science**
