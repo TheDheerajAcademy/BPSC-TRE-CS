@@ -588,7 +588,7 @@ Which of the following languages is regular?
 
 A. {aⁿbⁿ | n ≥ 0}  
 B. {ww | w ∈ {0,1}*}  
-C. (ab)*  
+C. (ab)*   
 D. {0ⁿ1ⁿ | n ≥ 1}  
 E. More than one of the above  
 F. None of the above  
