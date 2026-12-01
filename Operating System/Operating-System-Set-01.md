@@ -669,8 +669,3 @@ It can reduce average seek time but may cause starvation of distant requests.
 
 *Learn Computer Science | Prepare for Teaching Exams | Build Your Career*
 
-**Next Practice Sets:**
-- Set 02 – Operating System
-- Set 03 – Operating System
-- Set 04 – Operating System
-- Set 05 – Operating System
