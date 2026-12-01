@@ -15,8 +15,6 @@
 - Click on **Show Answer & Explanation** to reveal the answer.
 - Options E and F are More than one of the above and None of the above.
 
-> Note: These are PYQ-pattern practice questions, not claimed verbatim previous-year questions.
-
 ---
 
 ## Question 1
