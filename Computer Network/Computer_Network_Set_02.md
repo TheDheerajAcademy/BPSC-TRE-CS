@@ -1,6 +1,6 @@
 
 # BPSC TRE 4.0 – COMPUTER NETWORK
-## Practice Test – Set 01 (Easy to Moderate)
+## Practice Test – Set 02
 
 **Exam:** BPSC TRE 4.0  
 **Post:** PGT Computer Science  
