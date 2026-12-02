@@ -5,9 +5,7 @@
 **Exam:** BPSC TRE 4.0  
 **Post:** PGT Computer Science  
 **Subject:** Computer Network  
-**Total Questions:** 20  
-**Difficulty:** Easy to Moderate  
-**Question Type:** MCQ  
+**Total Questions:** 20 
 
 ---
 
