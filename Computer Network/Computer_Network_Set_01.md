@@ -1,4 +1,4 @@
-# BPSC TRE 4.0 -- Computer Network Practice Test \| Set 01
+# BPSC TRE 4.0 -- Computer Network Practice Test
 
 **Level:** Easy to Moderate\
 **Target:** PGT Computer Science\
@@ -2258,11 +2258,3 @@ result in lower overhead than TCP.
 ```
 
 ------------------------------------------------------------------------
-
-## Set 01 -- Completion
-
-Review the explanations for the concepts you missed. Important areas
-covered include OSI and TCP/IP models, network devices, IPv4 addressing,
-common protocols, topology, subnet masks and transmission modes.
-
-**Next:** Set 02 -- Computer Network (Easy to Moderate).
