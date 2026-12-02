@@ -1,55 +1,40 @@
 
 # BPSC TRE 4.0 – COMPUTER NETWORK
-## Practice Test – Set 02
+## Practice Test – Set 02 
 
-**Exam:** BPSC TRE 4.0  
-**Post:** PGT Computer Science  
-**Subject:** Computer Network  
 **Total Questions:** 20  
-**Difficulty:** Easy to Moderate  
-**Question Type:** MCQ  
-
----
-
-### Instructions
-
-1. Attempt all 20 questions.
-2. Each question contains six options.
-3. Options include **More than one of the above** and **None of the above**.
-4. Select your answer mentally and click **Show Answer & Explanation**.
-5. Read the explanation carefully to understand the concept.
+**Target:** PGT Computer Science  
+**Difficulty:** Easy to Moderate
 
 ---
 
 ## Question 01
 
-Which layer of the OSI model is responsible for end-to-end communication and reliable data delivery?
+Which OSI layer is responsible for encryption, decryption and data compression?
 
-A. Physical Layer  
-B. Data Link Layer  
-C. Network Layer  
-D. Transport Layer  
+A. Network Layer  
+B. Transport Layer  
+C. Presentation Layer  
+D. Session Layer  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: D. Transport Layer**
+**Correct Answer: C. Presentation Layer**
 
 **Explanation:**
 
-The Transport Layer is responsible for end-to-end or process-to-process communication.
+The Presentation Layer is the sixth layer of the OSI model.
 
-Its major functions include:
+Its major functions are:
 
-- Segmentation and reassembly.
-- Flow control.
-- Error control.
-- Reliable data transmission.
-- Port addressing.
+- Data translation.
+- Data encryption and decryption.
+- Data compression and decompression.
 
-TCP is a connection-oriented transport-layer protocol.
+It ensures that data is presented in a format understandable by the receiving system.
 
 </details>
 
@@ -57,28 +42,32 @@ TCP is a connection-oriented transport-layer protocol.
 
 ## Question 02
 
-Which of the following devices primarily operates at the Network Layer of the OSI model?
+Which of the following protocols is used to transfer files between computers?
 
-A. Hub  
-B. Switch  
-C. Router  
-D. Repeater  
+A. FTP  
+B. SMTP  
+C. SNMP  
+D. ARP  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Router**
+**Correct Answer: A. FTP**
 
 **Explanation:**
 
-A router primarily operates at Layer 3 (Network Layer) of the OSI model.
+FTP stands for File Transfer Protocol.
 
-- Router forwards packets between different networks.
-- It uses logical IP addresses.
-- A switch generally operates at the Data Link Layer.
-- A hub and repeater operate at the Physical Layer.
+It is used to transfer files between a client and a server.
+
+Default ports:
+
+- TCP port 20 – Traditional FTP data connection.
+- TCP port 21 – FTP control connection.
+
+FTP does not encrypt data by default.
 
 </details>
 
@@ -86,10 +75,10 @@ A router primarily operates at Layer 3 (Network Layer) of the OSI model.
 
 ## Question 03
 
-What is the default port number of HTTP?
+Which of the following is the default port number of HTTPS?
 
-A. 20  
-B. 21  
+A. 21  
+B. 25  
 C. 80  
 D. 443  
 E. More than one of the above  
@@ -98,17 +87,20 @@ F. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. 80**
+**Correct Answer: D. 443**
 
 **Explanation:**
 
-HTTP stands for Hypertext Transfer Protocol.
+HTTPS stands for Hypertext Transfer Protocol Secure.
 
-- HTTP uses TCP port 80 by default.
-- HTTPS uses TCP port 443 by default.
-- FTP commonly uses ports 20 and 21.
+It uses TLS to provide encrypted communication.
 
-HTTPS provides encrypted communication using TLS.
+Important port numbers:
+
+- HTTP – 80
+- HTTPS – 443
+- FTP – 20 and 21
+- SMTP – 25 (commonly used for mail relay)
 
 </details>
 
@@ -116,33 +108,34 @@ HTTPS provides encrypted communication using TLS.
 
 ## Question 04
 
-Which of the following protocols is connection-oriented?
+Which of the following protocols is used to automatically obtain an IP address?
 
-A. UDP  
-B. IP  
-C. TCP  
-D. ICMP  
+A. DNS  
+B. DHCP  
+C. HTTP  
+D. FTP  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. TCP**
+**Correct Answer: B. DHCP**
 
 **Explanation:**
 
-TCP (Transmission Control Protocol) is a connection-oriented protocol.
+DHCP stands for Dynamic Host Configuration Protocol.
 
-Its important features are:
+It automatically assigns IP configuration to network devices.
 
-- Reliable data delivery.
-- Connection establishment.
-- Error detection and recovery.
-- Flow control.
-- Ordered data delivery.
+The DHCP process is commonly called DORA:
 
-UDP is connectionless and does not guarantee delivery.
+1. Discover
+2. Offer
+3. Request
+4. Acknowledge
+
+DHCP uses UDP ports 67 and 68.
 
 </details>
 
@@ -150,10 +143,10 @@ UDP is connectionless and does not guarantee delivery.
 
 ## Question 05
 
-How many bits are present in an IPv4 address?
+Which of the following is a valid IPv6 address length?
 
-A. 16 bits  
-B. 32 bits  
+A. 32 bits  
+B. 48 bits  
 C. 64 bits  
 D. 128 bits  
 E. More than one of the above  
@@ -162,19 +155,19 @@ F. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. 32 bits**
+**Correct Answer: D. 128 bits**
 
 **Explanation:**
 
-An IPv4 address contains 32 bits.
-
-It is divided into four octets, with each octet containing 8 bits.
-
-Example:
-
-`192.168.1.1`
-
 IPv6 addresses contain 128 bits.
+
+IPv4 contains 32 bits.
+
+IPv6 was developed to provide a much larger address space than IPv4.
+
+Example of an IPv6 address:
+
+`2001:db8::1`
 
 </details>
 
@@ -182,7 +175,7 @@ IPv6 addresses contain 128 bits.
 
 ## Question 06
 
-Which of the following are private IPv4 address ranges?
+Which of the following are valid private IPv4 address ranges?
 
 A. 10.0.0.0/8  
 B. 172.16.0.0/12  
@@ -198,13 +191,13 @@ F. None of the above
 
 **Explanation:**
 
-The three private IPv4 address ranges are:
+RFC 1918 defines three private IPv4 address blocks:
 
-1. 10.0.0.0 – 10.255.255.255
-2. 172.16.0.0 – 172.31.255.255
-3. 192.168.0.0 – 192.168.255.255
+- 10.0.0.0/8
+- 172.16.0.0/12
+- 192.168.0.0/16
 
-These addresses are used in private networks and are not directly routable over the public Internet.
+These addresses are commonly used in home, office and institutional networks.
 
 </details>
 
@@ -212,204 +205,11 @@ These addresses are used in private networks and are not directly routable over 
 
 ## Question 07
 
-Which protocol is used to translate a domain name into an IP address?
-
-A. FTP  
-B. DNS  
-C. SMTP  
-D. DHCP  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: B. DNS**
-
-**Explanation:**
-
-DNS stands for Domain Name System.
-
-It translates human-readable domain names into IP addresses.
-
-Example:
-
-`www.google.com` → IP address
-
-DNS generally uses port 53 and supports both UDP and TCP.
-
-</details>
-
----
-
-## Question 08
-
-Which layer of the TCP/IP model is responsible for routing packets across networks?
-
-A. Application Layer  
-B. Transport Layer  
-C. Internet Layer  
-D. Network Access Layer  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: C. Internet Layer**
-
-**Explanation:**
-
-The Internet Layer is responsible for logical addressing and routing packets between networks.
-
-Important protocols include:
-
-- IP
-- ICMP
-- IGMP
-
-IP is the principal protocol responsible for packet addressing and forwarding.
-
-</details>
-
----
-
-## Question 09
-
-What is the main function of ARP in an IPv4 network?
-
-A. Convert MAC address into a domain name  
-B. Find the MAC address corresponding to an IPv4 address  
-C. Assign an IP address automatically  
-D. Encrypt network packets  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: B. Find the MAC address corresponding to an IPv4 address**
-
-**Explanation:**
-
-ARP stands for Address Resolution Protocol.
-
-It is used to discover the MAC address associated with a known IPv4 address on a local network.
-
-ARP maintains an IP-to-MAC address mapping.
-
-</details>
-
----
-
-## Question 10
-
-Which network topology connects all devices to a central connecting device?
-
-A. Bus Topology  
-B. Ring Topology  
-C. Star Topology  
-D. Mesh Topology  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: C. Star Topology**
-
-**Explanation:**
-
-In Star Topology, all devices are connected to a central device such as a hub or switch.
-
-Advantages:
-
-- Easy installation.
-- Easy troubleshooting.
-- Failure of one individual link does not normally affect other devices.
-
-Disadvantage:
-
-Failure of the central device can bring down the entire network.
-
-</details>
-
----
-
-## Question 11
-
-Which protocol is commonly used to send emails?
-
-A. POP3  
-B. IMAP  
-C. SMTP  
-D. SNMP  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: C. SMTP**
-
-**Explanation:**
-
-SMTP stands for Simple Mail Transfer Protocol.
-
-It is used for sending and relaying emails.
-
-Important email protocols:
-
-- SMTP – Sending emails.
-- POP3 – Retrieving emails.
-- IMAP – Accessing and synchronizing emails across devices.
-
-</details>
-
----
-
-## Question 12
-
-What is the primary purpose of DHCP?
-
-A. Resolve domain names  
-B. Assign IP configuration automatically  
-C. Transfer web pages  
-D. Detect transmission errors only  
-E. More than one of the above  
-F. None of the above  
-
-<details>
-<summary>🔍 Show Answer & Explanation</summary>
-
-**Correct Answer: B. Assign IP configuration automatically**
-
-**Explanation:**
-
-DHCP stands for Dynamic Host Configuration Protocol.
-
-It automatically assigns network configuration to devices.
-
-It can provide:
-
-- IP address.
-- Subnet mask.
-- Default gateway.
-- DNS server address.
-
-DHCP uses UDP ports 67 and 68.
-
-</details>
-
----
-
-## Question 13
-
-Which protocol is used for secure remote login?
-
-A. Telnet  
-B. FTP  
-C. SSH  
+Which of the following protocols is used for network management?
+
+A. SNMP  
+B. SMTP  
+C. FTP  
 D. HTTP  
 E. More than one of the above  
 F. None of the above  
@@ -417,17 +217,212 @@ F. None of the above
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. SSH**
+**Correct Answer: A. SNMP**
 
 **Explanation:**
 
-SSH stands for Secure Shell.
+SNMP stands for Simple Network Management Protocol.
 
-It provides secure and encrypted remote access to computers.
+It is used to monitor and manage network devices such as:
 
-- SSH uses TCP port 22 by default.
-- Telnet uses TCP port 23.
-- Telnet does not provide encryption by default.
+- Routers.
+- Switches.
+- Servers.
+- Network printers.
+
+SNMP commonly uses UDP port 161 for requests and port 162 for traps.
+
+</details>
+
+---
+
+## Question 08
+
+Which OSI layer is responsible for logical addressing and routing?
+
+A. Physical Layer  
+B. Data Link Layer  
+C. Network Layer  
+D. Session Layer  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: C. Network Layer**
+
+**Explanation:**
+
+The Network Layer is Layer 3 of the OSI model.
+
+Its major functions include:
+
+- Logical addressing.
+- Routing.
+- Packet forwarding.
+- Path determination.
+
+IP is the primary network-layer protocol.
+
+</details>
+
+---
+
+## Question 09
+
+Which of the following is a connectionless transport-layer protocol?
+
+A. TCP  
+B. UDP  
+C. HTTP  
+D. FTP  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: B. UDP**
+
+**Explanation:**
+
+UDP stands for User Datagram Protocol.
+
+Characteristics:
+
+- Connectionless communication.
+- No connection establishment.
+- No guaranteed delivery.
+- No guaranteed ordering.
+- Low protocol overhead.
+
+It is useful in real-time applications such as online gaming and live streaming.
+
+</details>
+
+---
+
+## Question 10
+
+Which device is used to regenerate weak signals in a network?
+
+A. Router  
+B. Gateway  
+C. Repeater  
+D. Firewall  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: C. Repeater**
+
+**Explanation:**
+
+A repeater operates at the Physical Layer of the OSI model.
+
+Its main function is to regenerate or reconstruct signals to extend the transmission distance.
+
+It does not perform packet routing or filtering.
+
+</details>
+
+---
+
+## Question 11
+
+Which of the following protocols is used to retrieve emails from a mail server?
+
+A. SMTP  
+B. POP3  
+C. IMAP  
+D. Both B and C  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: D. Both B and C**
+
+**Explanation:**
+
+POP3 and IMAP are used for email retrieval and access.
+
+**POP3:**
+- Downloads emails from the mail server.
+- Traditionally may remove downloaded messages from the server, depending on configuration.
+
+**IMAP:**
+- Synchronizes emails across multiple devices.
+- Keeps messages on the server by default.
+
+SMTP is used for sending and relaying emails.
+
+</details>
+
+---
+
+## Question 12
+
+What is the size of the TCP header without options?
+
+A. 8 bytes  
+B. 12 bytes  
+C. 20 bytes  
+D. 32 bytes  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: C. 20 bytes**
+
+**Explanation:**
+
+The minimum TCP header size is 20 bytes.
+
+The TCP header can increase up to 60 bytes when options are included.
+
+Important comparison:
+
+- TCP minimum header – 20 bytes.
+- UDP header – 8 bytes.
+
+</details>
+
+---
+
+## Question 13
+
+Which of the following is the correct order of the TCP three-way handshake?
+
+A. SYN → ACK → FIN  
+B. SYN → SYN-ACK → ACK  
+C. ACK → SYN → FIN  
+D. FIN → ACK → SYN  
+E. More than one of the above  
+F. None of the above  
+
+<details>
+<summary>🔍 Show Answer & Explanation</summary>
+
+**Correct Answer: B. SYN → SYN-ACK → ACK**
+
+**Explanation:**
+
+TCP uses a three-way handshake to establish a connection.
+
+Steps:
+
+1. Client sends SYN.
+2. Server responds with SYN-ACK.
+3. Client sends ACK.
+
+After these steps, the TCP connection is established.
 
 </details>
 
@@ -435,33 +430,29 @@ It provides secure and encrypted remote access to computers.
 
 ## Question 14
 
-What is the subnet mask for a /24 IPv4 network?
+Which of the following is the loopback IPv4 address?
 
-A. 255.255.0.0  
-B. 255.255.255.0  
-C. 255.255.255.128  
-D. 255.255.255.252  
+A. 192.168.1.1  
+B. 10.0.0.1  
+C. 127.0.0.1  
+D. 172.16.0.1  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. 255.255.255.0**
+**Correct Answer: C. 127.0.0.1**
 
 **Explanation:**
 
-A /24 network means that the first 24 bits are used for the network portion.
+127.0.0.1 is the commonly used IPv4 loopback address.
 
-Binary representation:
+It refers to the local computer itself.
 
-`11111111.11111111.11111111.00000000`
+The entire IPv4 block 127.0.0.0/8 is reserved for loopback purposes.
 
-Decimal representation:
-
-`255.255.255.0`
-
-A /24 network contains 256 total IPv4 addresses.
+It is useful for testing network software without communicating with an external network.
 
 </details>
 
@@ -469,12 +460,12 @@ A /24 network contains 256 total IPv4 addresses.
 
 ## Question 15
 
-Which protocol is responsible for error reporting and diagnostic messages in IP networks?
+Which protocol is commonly used by the ping command?
 
-A. ARP  
+A. FTP  
 B. ICMP  
-C. TCP  
-D. SMTP  
+C. SMTP  
+D. DHCP  
 E. More than one of the above  
 F. None of the above  
 
@@ -487,13 +478,12 @@ F. None of the above
 
 ICMP stands for Internet Control Message Protocol.
 
-Its functions include:
+The ping command commonly uses:
 
-- Reporting network errors.
-- Providing diagnostic information.
-- Supporting network troubleshooting.
+- ICMP Echo Request.
+- ICMP Echo Reply.
 
-The ping command commonly uses ICMP Echo Request and Echo Reply messages.
+It helps test network reachability and measure round-trip time.
 
 </details>
 
@@ -501,29 +491,35 @@ The ping command commonly uses ICMP Echo Request and Echo Reply messages.
 
 ## Question 16
 
-Which transmission mode allows communication in both directions, but not at the same time?
+How many layers are present in the OSI reference model?
 
-A. Simplex  
-B. Half-Duplex  
-C. Full-Duplex  
-D. Multiplex  
+A. 4  
+B. 5  
+C. 6  
+D. 7  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. Half-Duplex**
+**Correct Answer: D. 7**
 
 **Explanation:**
 
-There are three major transmission modes:
+The OSI model consists of seven layers.
 
-1. Simplex – Communication in one direction only.
-2. Half-Duplex – Communication in both directions, but not simultaneously.
-3. Full-Duplex – Communication in both directions simultaneously.
+From top to bottom:
 
-Example of Half-Duplex: Walkie-Talkie.
+1. Application
+2. Presentation
+3. Session
+4. Transport
+5. Network
+6. Data Link
+7. Physical
+
+Remember: OSI = Open Systems Interconnection.
 
 </details>
 
@@ -531,29 +527,31 @@ Example of Half-Duplex: Walkie-Talkie.
 
 ## Question 17
 
-Which of the following are Transport Layer protocols in the TCP/IP model?
+Which of the following are guided transmission media?
 
-A. TCP  
-B. UDP  
-C. Both TCP and UDP  
-D. IP  
+A. Twisted Pair Cable  
+B. Coaxial Cable  
+C. Optical Fiber  
+D. All of the above  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Both TCP and UDP**
+**Correct Answer: D. All of the above**
 
 **Explanation:**
 
-TCP and UDP are both Transport Layer protocols.
+Guided media transmit signals through a physical path.
 
-TCP provides reliable and connection-oriented communication.
+Examples:
 
-UDP provides connectionless communication with lower protocol overhead.
+- Twisted Pair Cable.
+- Coaxial Cable.
+- Optical Fiber.
 
-IP belongs to the Internet Layer.
+Unguided media include radio waves, microwaves and infrared transmission.
 
 </details>
 
@@ -561,29 +559,31 @@ IP belongs to the Internet Layer.
 
 ## Question 18
 
-What is the length of a standard Ethernet MAC address?
+Which switching technique divides data into smaller units called packets?
 
-A. 32 bits  
-B. 48 bits  
-C. 64 bits  
-D. 128 bits  
+A. Circuit Switching  
+B. Packet Switching  
+C. Message Switching  
+D. Frequency Switching  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: B. 48 bits**
+**Correct Answer: B. Packet Switching**
 
 **Explanation:**
 
-A standard Ethernet MAC address contains 48 bits (6 bytes).
+Packet switching divides data into smaller units called packets.
 
-Example:
+Each packet is transmitted through the network.
 
-`00:1A:2B:3C:4D:5E`
+Advantages:
 
-MAC addresses are generally represented in hexadecimal notation.
+- Efficient use of network resources.
+- Multiple users can share network links.
+- Suitable for computer networks and the Internet.
 
 </details>
 
@@ -591,31 +591,33 @@ MAC addresses are generally represented in hexadecimal notation.
 
 ## Question 19
 
-Which switching technique establishes a dedicated path before data transfer?
+Which of the following is the correct subnet mask for a /16 network?
 
-A. Packet Switching  
-B. Message Switching  
-C. Circuit Switching  
-D. Datagram Switching  
+A. 255.0.0.0  
+B. 255.255.0.0  
+C. 255.255.255.0  
+D. 255.255.255.252  
 E. More than one of the above  
 F. None of the above  
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. Circuit Switching**
+**Correct Answer: B. 255.255.0.0**
 
 **Explanation:**
 
-Circuit Switching establishes a dedicated communication path between sender and receiver before data transmission.
+A /16 prefix means that the first 16 bits are network bits.
 
-Characteristics:
+Binary representation:
 
-- Dedicated communication path.
-- Connection establishment required.
-- Resources may remain reserved during communication.
+`11111111.11111111.00000000.00000000`
 
-Traditional telephone networks are a classic example.
+Decimal representation:
+
+`255.255.0.0`
+
+A /16 network contains 65,536 total IPv4 addresses.
 
 </details>
 
@@ -623,35 +625,33 @@ Traditional telephone networks are a classic example.
 
 ## Question 20
 
-Which of the following statements about UDP is correct?
+Which of the following statements about a firewall are correct?
 
-A. It guarantees delivery of every packet.  
-B. It provides connection-oriented communication.  
-C. It generally has lower protocol overhead than TCP.  
-D. It guarantees in-order delivery.  
+A. It can filter incoming network traffic.  
+B. It can filter outgoing network traffic.  
+C. It can help protect a network against unauthorized access.  
+D. All of the above.  
 E. More than one of the above.  
-F. None of the above.  
+F. None of the above.
 
 <details>
 <summary>🔍 Show Answer & Explanation</summary>
 
-**Correct Answer: C. It generally has lower protocol overhead than TCP.**
+**Correct Answer: D. All of the above**
 
 **Explanation:**
 
-UDP stands for User Datagram Protocol.
+A firewall is a network security system that monitors and controls network traffic according to defined security rules.
 
-Important characteristics:
+Its functions include:
 
-- Connectionless protocol.
-- No delivery guarantee.
-- No guaranteed ordering.
-- No built-in retransmission mechanism.
-- Smaller header than TCP (8 bytes compared with TCP's minimum 20 bytes).
+- Filtering incoming traffic.
+- Filtering outgoing traffic.
+- Blocking unauthorized connections.
+- Enforcing network security policies.
 
-UDP is commonly used in DNS queries, online gaming, live streaming and real-time communication.
+Firewalls can be implemented in hardware, software or both.
 
 </details>
 
 ---
-
