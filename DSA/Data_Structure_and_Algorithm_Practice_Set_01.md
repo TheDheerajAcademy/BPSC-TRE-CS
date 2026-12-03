@@ -1,6 +1,6 @@
 
 # BPSC TRE 4.0 – Data Structure and Algorithm
-## Practice Set – 01 (Easy to Moderate)
+## Practice Set – 01 
 
 **Total Questions:** 20  
 **Difficulty Level:** Easy to Moderate  
