@@ -1,420 +1,421 @@
 
-# 📘 BPSC TRE 4.0 – PGT Computer Science
-## Data Structure and Algorithm – Practice Set 01
+# BPSC TRE 4.0 – Data Structure and Algorithm
+## Practice Set – 01 (Easy to Moderate)
 
-**Difficulty:** Easy to Moderate  
 **Total Questions:** 20  
-**Topic:** Data Structure and Algorithm
+**Difficulty Level:** Easy to Moderate  
+**Subject:** Data Structure and Algorithm
+
+### Instructions
+1. Each question carries one mark.
+2. Select the correct option.
+3. The correct answer and explanation will be displayed after selecting an option.
+4. Each question has six options.
+5. "More than one of the above" and "None of the above" are included.
 
 ---
 
-### Q1. Which of the following data structures follows the LIFO principle?
+### Q1. Which data structure follows the LIFO (Last In, First Out) principle?
 
-A. Queue  
-B. Stack  
-C. Linked List  
-D. Tree  
+- A) Queue
+- B) Stack
+- C) Linked List
+- D) Tree
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Stack**
+**Correct Answer: B) Stack**
 
-**Explanation:**  
-Stack follows the LIFO (Last In, First Out) principle. The element inserted last is removed first. The two main operations are PUSH and POP.
+**Explanation:** A stack follows the LIFO principle, meaning the last element inserted is the first element removed. The main operations are PUSH (insertion) and POP (deletion).
 
 </details>
 
 ---
 
-### Q2. Which of the following operations is performed at the beginning of a stack?
+### Q2. Which of the following data structures follows the FIFO (First In, First Out) principle?
 
-A. Enqueue  
-B. Dequeue  
-C. Push  
-D. Traverse  
+- A) Stack
+- B) Queue
+- C) Graph
+- D) Binary Tree
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. Push**
+**Correct Answer: B) Queue**
 
-**Explanation:**  
-PUSH is used to insert an element into a stack, while POP removes the topmost element.
+**Explanation:** A queue follows the FIFO principle. The element inserted first is removed first. Insertion takes place at the rear, while deletion takes place at the front.
 
 </details>
 
 ---
 
-### Q3. Which data structure follows the FIFO principle?
+### Q3. What is the time complexity of accessing an element at a specific index in an array?
 
-A. Stack  
-B. Queue  
-C. Binary Tree  
-D. Graph  
+- A) O(1)
+- B) O(n)
+- C) O(log n)
+- D) O(n²)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Queue**
+**Correct Answer: A) O(1)**
 
-**Explanation:**  
-Queue follows FIFO (First In, First Out). The element inserted first is removed first. Insertion takes place at the rear, and deletion takes place at the front.
+**Explanation:** Arrays provide direct access to elements using their index. Therefore, accessing an element takes constant time, O(1).
 
 </details>
 
 ---
 
-### Q4. What is the time complexity of accessing an element in an array using its index?
+### Q4. Which of the following is a linear data structure?
 
-A. O(n)  
-B. O(log n)  
-C. O(1)  
-D. O(n²)  
+- A) Graph
+- B) Tree
+- C) Stack
+- D) Both A and B
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. O(1)**
+**Correct Answer: C) Stack**
 
-**Explanation:**  
-Arrays support direct access through indexing. Therefore, accessing an element using its index takes constant time, O(1).
+**Explanation:** A stack is a linear data structure because its elements are arranged sequentially. Trees and graphs are non-linear data structures.
 
 </details>
 
 ---
 
-### Q5. Which of the following is a linear data structure?
+### Q5. Which operation is performed to insert an element into a stack?
 
-A. Stack  
-B. Queue  
-C. Linked List  
-D. All of the above  
+- A) Enqueue
+- B) Dequeue
+- C) Push
+- D) Pop
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: D. All of the above**
+**Correct Answer: C) Push**
 
-**Explanation:**  
-Stack, Queue, and Linked List are linear data structures because their elements are arranged sequentially.
+**Explanation:** PUSH is used to insert an element into a stack, whereas POP is used to remove the topmost element.
 
 </details>
 
 ---
 
-### Q6. In a singly linked list, each node contains:
+### Q6. Which of the following is the correct time complexity of binary search in a sorted array?
 
-A. Only data  
-B. Data and a pointer to the next node  
-C. Two pointers only  
-D. Data and two pointers  
+- A) O(n)
+- B) O(log n)
+- C) O(n²)
+- D) O(1)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Data and a pointer to the next node**
+**Correct Answer: B) O(log n)**
 
-**Explanation:**  
-A singly linked list node consists of two parts: data and a pointer that stores the address of the next node.
+**Explanation:** Binary search repeatedly divides the search interval into two halves. Therefore, its time complexity is O(log n). The array must be sorted.
 
 </details>
 
 ---
 
-### Q7. Which of the following searching algorithms requires sorted data for its standard implementation?
+### Q7. Which data structure is generally used in the implementation of recursion?
 
-A. Linear Search  
-B. Binary Search  
-C. Sequential Search  
-D. None of the above  
+- A) Queue
+- B) Stack
+- C) Graph
+- D) Heap
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Binary Search**
+**Correct Answer: B) Stack**
 
-**Explanation:**  
-Binary Search works on sorted data. It repeatedly divides the search interval into two halves, giving a time complexity of O(log n).
+**Explanation:** Recursion uses the system call stack to store function calls, local variables, and return addresses. Each recursive call creates a new stack frame.
 
 </details>
 
 ---
 
-### Q8. What is the worst-case time complexity of Linear Search?
+### Q8. What is the worst-case time complexity of linear search in an array of n elements?
 
-A. O(1)  
-B. O(log n)  
-C. O(n)  
-D. O(n log n)  
+- A) O(1)
+- B) O(log n)
+- C) O(n)
+- D) O(n log n)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. O(n)**
+**Correct Answer: C) O(n)**
 
-**Explanation:**  
-In the worst case, Linear Search checks every element before finding the target or concluding that it is absent.
+**Explanation:** In the worst case, linear search checks every element before finding the target or determining that it is absent. Hence, its time complexity is O(n).
 
 </details>
 
 ---
 
-### Q9. Which sorting algorithm generally performs well on small datasets and nearly sorted arrays?
+### Q9. Which of the following sorting algorithms generally has O(n²) worst-case time complexity?
 
-A. Insertion Sort  
-B. Selection Sort  
-C. Heap Sort  
-D. Quick Sort  
+- A) Bubble Sort
+- B) Selection Sort
+- C) Insertion Sort
+- D) All of the above
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: A. Insertion Sort**
+**Correct Answer: D) All of the above**
 
-**Explanation:**  
-Insertion Sort is efficient for small and nearly sorted datasets. Its best-case time complexity is O(n), while its worst-case complexity is O(n²).
+**Explanation:** Bubble Sort, Selection Sort, and Insertion Sort all have O(n²) worst-case time complexity.
 
 </details>
 
 ---
 
-### Q10. What is the worst-case time complexity of Bubble Sort?
+### Q10. Which of the following is an example of a non-linear data structure?
 
-A. O(n)  
-B. O(log n)  
-C. O(n²)  
-D. O(n log n)  
+- A) Array
+- B) Stack
+- C) Queue
+- D) Tree
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. O(n²)**
+**Correct Answer: D) Tree**
 
-**Explanation:**  
-Bubble Sort repeatedly compares adjacent elements and swaps them if they are in the wrong order. Its worst-case time complexity is O(n²).
+**Explanation:** A tree is a non-linear data structure because its elements are organised hierarchically through parent-child relationships.
 
 </details>
 
 ---
 
-### Q11. Which traversal technique visits the root node first in a binary tree?
+### Q11. What is the maximum number of children a node can have in a binary tree?
 
-A. Inorder  
-B. Preorder  
-C. Postorder  
-D. Level Order  
+- A) 1
+- B) 2
+- C) 3
+- D) 4
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Preorder**
+**Correct Answer: B) 2**
 
-**Explanation:**  
-Preorder traversal follows the sequence:
-
-Root → Left Subtree → Right Subtree.
-
-Inorder: Left → Root → Right.  
-Postorder: Left → Right → Root.
+**Explanation:** In a binary tree, each node can have at most two children, commonly called the left child and right child.
 
 </details>
 
 ---
 
-### Q12. Which data structure is commonly used to implement recursion?
+### Q12. Which traversal technique visits the root node before its left and right subtrees?
 
-A. Queue  
-B. Stack  
-C. Graph  
-D. Array only  
+- A) Inorder
+- B) Postorder
+- C) Preorder
+- D) Level Order
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Stack**
+**Correct Answer: C) Preorder**
 
-**Explanation:**  
-Recursion uses the call stack to store function calls, local variables, and return addresses. Each recursive call creates a new stack frame.
+**Explanation:** Preorder traversal follows the sequence Root → Left → Right (NLR).
 
 </details>
 
 ---
 
-### Q13. What is the maximum number of nodes at level L of a binary tree, considering the root is at level 0?
+### Q13. Which data structure is used in Breadth-First Search (BFS)?
 
-A. 2L  
-B. 2L + 1  
-C. 2^L  
-D. L²  
+- A) Stack
+- B) Queue
+- C) Heap
+- D) Array only
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. 2^L**
+**Correct Answer: B) Queue**
 
-**Explanation:**  
-In a binary tree, the maximum number of nodes at level L is 2^L.
-
-For example:
-- Level 0 = 1 node
-- Level 1 = 2 nodes
-- Level 2 = 4 nodes
-- Level 3 = 8 nodes
+**Explanation:** BFS uses a queue to visit vertices level by level. It explores all adjacent vertices before moving to the next level.
 
 </details>
 
 ---
 
-### Q14. Which of the following is a non-linear data structure?
+### Q14. Which data structure is commonly used in Depth-First Search (DFS)?
 
-A. Array  
-B. Stack  
-C. Queue  
-D. Tree  
+- A) Queue
+- B) Stack
+- C) Priority Queue
+- D) Circular Queue
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: D. Tree**
+**Correct Answer: B) Stack**
 
-**Explanation:**  
-A tree is a non-linear hierarchical data structure in which nodes are connected through edges.
+**Explanation:** DFS uses a stack to explore a path as deeply as possible before backtracking. It can also be implemented using recursion.
 
 </details>
 
 ---
 
-### Q15. Which data structure is commonly used in Breadth First Search (BFS)?
+### Q15. What is the time complexity of inserting a node at the beginning of a singly linked list?
 
-A. Stack  
-B. Queue  
-C. Priority Queue  
-D. Linked List only  
+- A) O(1)
+- B) O(n)
+- C) O(log n)
+- D) O(n²)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: B. Queue**
+**Correct Answer: A) O(1)**
 
-**Explanation:**  
-BFS uses a queue to visit vertices level by level. It first visits the neighbouring vertices before moving to the next level.
+**Explanation:** Insertion at the beginning requires updating the new node's next pointer and the head pointer. No traversal is required, so the time complexity is O(1).
 
 </details>
 
 ---
 
-### Q16. What is the average-case time complexity of Quick Sort?
+### Q16. Which of the following sorting algorithms is stable in its standard implementation?
 
-A. O(n)  
-B. O(n²)  
-C. O(n log n)  
-D. O(log n)  
+- A) Merge Sort
+- B) Bubble Sort
+- C) Insertion Sort
+- D) All of the above
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. O(n log n)**
+**Correct Answer: D) All of the above**
 
-**Explanation:**  
-Quick Sort uses the divide-and-conquer approach. Its average-case time complexity is O(n log n), while its worst-case complexity is O(n²).
+**Explanation:** Merge Sort, Bubble Sort, and Insertion Sort are stable in their standard implementations. A stable sorting algorithm preserves the relative order of equal elements.
 
 </details>
 
 ---
 
-### Q17. Which of the following statements about a circular queue is correct?
+### Q17. What is the average-case time complexity of Quick Sort?
 
-A. The last position is connected logically to the first position.  
-B. It follows LIFO.  
-C. It does not support deletion.  
-D. None of the above.  
+- A) O(n)
+- B) O(n²)
+- C) O(n log n)
+- D) O(log n)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: A. The last position is connected logically to the first position.**
+**Correct Answer: C) O(n log n)**
 
-**Explanation:**  
-A circular queue connects the last position back to the first position. This allows efficient reuse of vacant spaces in the queue.
+**Explanation:** Quick Sort generally divides the array into partitions around a pivot. Its average-case time complexity is O(n log n), while its worst-case complexity is O(n²).
 
 </details>
 
 ---
 
-### Q18. Which of the following algorithms uses the divide-and-conquer technique?
+### Q18. Which of the following is a self-balancing binary search tree?
 
-A. Merge Sort  
-B. Quick Sort  
-C. Binary Search  
-D. More than one of the above  
+- A) AVL Tree
+- B) Red-Black Tree
+- C) Both A and B
+- D) Binary Heap
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: D. More than one of the above**
+**Correct Answer: C) Both A and B**
 
-**Explanation:**  
-Merge Sort, Quick Sort, and Binary Search all use the divide-and-conquer approach.
-
-- Merge Sort divides the array and merges sorted subarrays.
-- Quick Sort partitions the array around a pivot.
-- Binary Search repeatedly divides the search space into halves.
+**Explanation:** AVL Trees and Red-Black Trees are self-balancing binary search trees. They maintain balance to ensure efficient searching, insertion, and deletion.
 
 </details>
 
 ---
 
-### Q19. Which of the following is true about a Binary Search Tree (BST)?
+### Q19. What is the time complexity of inserting an element into a binary search tree in the average case?
 
-A. The left subtree contains smaller values than the root.  
-B. The right subtree contains larger values than the root.  
-C. Both A and B  
-D. None of the above  
+- A) O(1)
+- B) O(log n)
+- C) O(n²)
+- D) O(n log n)
+- E) More than one of the above
+- F) None of the above
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: C. Both A and B**
+**Correct Answer: B) O(log n)**
 
-**Explanation:**  
-In a standard Binary Search Tree, values in the left subtree are smaller than the root, while values in the right subtree are larger. This property applies recursively to every node.
+**Explanation:** In an average, reasonably balanced Binary Search Tree (BST), insertion takes O(log n) time. In the worst case, an unbalanced BST may require O(n) time.
 
 </details>
 
 ---
 
-### Q20. Which of the following statements about data structures is correct?
+### Q20. Which of the following statements about a circular queue is correct?
 
-A. Array elements are stored in contiguous memory locations in the standard array representation.  
-B. A stack follows FIFO.  
-C. A queue follows LIFO.  
-D. None of the above.  
+- A) The last position is connected to the first position.
+- B) It helps utilise unused spaces in a linear queue.
+- C) It follows the FIFO principle.
+- D) All of the above.
+- E) More than one of the above.
+- F) None of the above.
 
 <details>
-<summary>✅ Show Answer & Explanation</summary>
+<summary>Show Answer & Explanation</summary>
 
-**Correct Answer: A. Array elements are stored in contiguous memory locations in the standard array representation.**
+**Correct Answer: D) All of the above**
 
-**Explanation:**  
-Array elements are stored in contiguous memory locations. A stack follows LIFO, whereas a queue follows FIFO.
+**Explanation:** A circular queue connects its last position to its first position logically. It follows FIFO and allows efficient reuse of available spaces.
 
 </details>
 
 ---
-
-
-**Important Topics Covered:**
-- Arrays and Linked Lists
-- Stack and Queue
-- Searching Algorithms
-- Sorting Algorithms
-- Binary Trees and BST
-- Tree Traversal
-- Graph Traversal (BFS)
-- Time Complexity
-- Divide and Conquer
-
 
 ### The Dheeraj Academy
-*Learn • Practise • Succeed*
+*Learn • Practice • Succeed*
+
+**Preparation Series:** BPSC TRE 4.0 – PGT Computer Science
