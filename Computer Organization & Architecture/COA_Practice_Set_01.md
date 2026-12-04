@@ -1,389 +1,1201 @@
-# BPSC TRE 4.0 – Computer Organisation and Architecture
 
-## Practice Set 01 | 20 MCQs
+# BPSC TRE 4.0 – PGT Computer Science
+# Computer Organisation and Architecture (COA)
+## Practice Set – 01 | 20 MCQs
 
-**Difficulty:** Easy to Moderate
-**Subject:** Computer Science
+**Difficulty Level:** Easy to Moderate  
+**Total Questions:** 20  
 **Topic:** Computer Organisation and Architecture
 
+**Instructions:**
+1. Attempt all 20 questions.
+2. Select an option to check whether your answer is correct.
+3. The correct answer and explanation will appear after clicking an option.
+4. Each question has six options.
+5. Option E: More than one of the above.
+6. Option F: None of the above.
+
 ---
 
-### Q1. Which of the following is known as the brain of a computer?
-
-- A) RAM
-- B) CPU
-- C) Hard Disk
-- D) Monitor
+## Q1. Which of the following is known as the brain of a computer?
 
 <details>
-<summary>Show Answer & Explanation\</summary>
+<summary>A. RAM</summary>
 
-**Correct Answer: B) CPU**
+❌ Incorrect.
 
-**Explanation:** The Central Processing Unit (CPU) is called the brain of a computer because it executes instructions, performs arithmetic and logical operations, and controls other components.
+**Correct Answer: B. CPU**
 
-\</details>
+**Explanation:** The Central Processing Unit (CPU) is called the brain of the computer because it executes instructions and controls the operations of other components.
+</details>
 
----
+<details>
+<summary>B. CPU</summary>
 
-### Q2. Which register holds the address of the next instruction to be executed?
+✅ Correct!
 
-- A) Instruction Register (IR)
-- B) Memory Address Register (MAR)
-- C) Program Counter (PC)
-- D) Memory Data Register (MDR)
+**Explanation:** The CPU is known as the brain of a computer. It performs arithmetic, logical and control operations.
+</details>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+<details>
+<summary>C. Hard Disk</summary>
 
-**Correct Answer: C) Program Counter (PC)**
+❌ Incorrect.
 
-**Explanation:** The Program Counter stores the address of the next instruction to be fetched from memory.
+**Correct Answer: B. CPU**
 
-\</details>
+**Explanation:** A hard disk is a secondary storage device used to store data permanently.
+</details>
 
----
+<details>
+<summary>D. Monitor</summary>
 
-### Q3. Which of the following is the fastest storage location in a computer?
+❌ Incorrect.
 
-- A) Hard Disk
-- B) Cache Memory
-- C) CPU Registers
-- D) RAM
+**Correct Answer: B. CPU**
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+**Explanation:** A monitor is an output device used to display information.
+</details>
 
-**Correct Answer: C) CPU Registers**
+<details>
+<summary>E. More than one of the above</summary>
 
-**Explanation:** CPU registers are located inside the processor and provide extremely fast access to data and instructions.
+❌ Incorrect.
 
-\</details>
+**Correct Answer: B. CPU**
 
----
+**Explanation:** Only the CPU is referred to as the brain of the computer.
+</details>
 
-### Q4. Which of the following is a volatile memory?
+<details>
+<summary>F. None of the above</summary>
 
-- A) ROM
-- B) RAM
-- C) Hard Disk
-- D) SSD
+❌ Incorrect.
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+**Correct Answer: B. CPU**
 
-**Correct Answer: B) RAM**
-
-**Explanation:** RAM is volatile memory because its contents are lost when the power supply is switched off.
-
-\</details>
+**Explanation:** CPU is the correct answer.
+</details>
 
 ---
 
-### Q5. What is the primary function of the Control Unit (CU)?
+## Q2. Which of the following is the smallest unit of data in a computer?
 
-- A) Performing arithmetic operations
-- B) Storing permanent data
-- C) Controlling and coordinating computer operations
-- D) Displaying output
+<details>
+<summary>A. Byte</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: C) Controlling and coordinating computer operations**
+**Correct Answer: B. Bit**
 
-**Explanation:** The Control Unit directs processor operations by generating control signals and coordinating different components.
+**Explanation:** A bit is the smallest unit of data in a computer. It represents either 0 or 1.
+</details>
 
-\</details>
+<details>
+<summary>B. Bit</summary>
 
----
+✅ Correct!
 
-### Q6. Which of the following is NOT a basic component of the CPU?
+**Explanation:** A bit (Binary Digit) is the smallest unit of information in digital computing.
+</details>
 
-- A) ALU
-- B) Control Unit
-- C) Registers
-- D) Printer
+<details>
+<summary>C. Nibble</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: D) Printer**
+**Correct Answer: B. Bit**
 
-**Explanation:** ALU, Control Unit, and registers are major CPU components. A printer is an output device.
+**Explanation:** A nibble consists of 4 bits.
+</details>
 
-\</details>
+<details>
+<summary>D. Word</summary>
 
----
+❌ Incorrect.
 
-### Q7. The ALU performs which of the following operations?
+**Correct Answer: B. Bit**
 
-- A) Arithmetic operations
-- B) Logical operations
-- C) Comparison operations
-- D) All of the above
+**Explanation:** A word is a group of bits processed as a unit by a processor.
+</details>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+<details>
+<summary>E. More than one of the above</summary>
 
-**Correct Answer: D) All of the above**
+❌ Incorrect.
 
-**Explanation:** The Arithmetic Logic Unit performs arithmetic operations such as addition and subtraction, logical operations such as AND and OR, and comparison operations.
+**Correct Answer: B. Bit**
+</details>
 
-\</details>
+<details>
+<summary>F. None of the above</summary>
 
----
+❌ Incorrect.
 
-### Q8. Which bus is used to carry the address of a memory location?
-
-- A) Data Bus
-- B) Address Bus
-- C) Control Bus
-- D) Expansion Bus
-
-\<details>
-\<summary>Show Answer & Explanation\</summary>
-
-**Correct Answer: B) Address Bus**
-
-**Explanation:** The address bus carries the address of the memory location or I/O device that the CPU wants to access.
-
-\</details>
+**Correct Answer: B. Bit**
+</details>
 
 ---
 
-### Q9. In a computer system, the data bus is generally:
+## Q3. Which memory is volatile in nature?
 
-- A) Unidirectional
-- B) Bidirectional
-- C) Used only for addresses
-- D) Used only for control signals
+<details>
+<summary>A. ROM</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: B) Bidirectional**
+**Correct Answer: B. RAM**
 
-**Explanation:** The data bus transfers data between the CPU, memory, and I/O devices in both directions.
+**Explanation:** ROM is non-volatile memory. It retains stored information even when power is switched off.
+</details>
 
-\</details>
+<details>
+<summary>B. RAM</summary>
 
----
+✅ Correct!
 
-### Q10. Which of the following is an example of secondary memory?
+**Explanation:** RAM (Random Access Memory) is volatile memory. It loses its stored data when the power supply is switched off.
+</details>
 
-- A) Cache
-- B) Register
-- C) RAM
-- D) Hard Disk
+<details>
+<summary>C. Hard Disk</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: D) Hard Disk**
+**Correct Answer: B. RAM**
 
-**Explanation:** A hard disk is secondary storage used for long-term data storage. It retains data even when the power is switched off.
+**Explanation:** A hard disk is non-volatile secondary storage.
+</details>
 
-\</details>
+<details>
+<summary>D. SSD</summary>
 
----
+❌ Incorrect.
 
-### Q11. What is the full form of BIOS?
+**Correct Answer: B. RAM**
 
-- A) Basic Input Output System
-- B) Binary Input Operating System
-- C) Basic Internal Operating Service
-- D) Binary Integrated Output System
+**Explanation:** SSD retains data even without power, making it non-volatile.
+</details>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+<details>
+<summary>E. More than one of the above</summary>
 
-**Correct Answer: A) Basic Input Output System**
+❌ Incorrect.
 
-**Explanation:** BIOS is firmware that initializes hardware and performs essential startup operations before handing control to the boot process.
+**Correct Answer: B. RAM**
 
-\</details>
+**Explanation:** Among the given options, RAM is volatile.
+</details>
 
----
+<details>
+<summary>F. None of the above</summary>
 
-### Q12. Which of the following memory technologies is commonly used in cache memory?
+❌ Incorrect.
 
-- A) SRAM
-- B) DRAM
-- C) EEPROM
-- D) Magnetic Memory
-
-\<details>
-\<summary>Show Answer & Explanation\</summary>
-
-**Correct Answer: A) SRAM**
-
-**Explanation:** Static RAM (SRAM) is commonly used in cache memory because it is faster than DRAM and does not require periodic refreshing.
-
-\</details>
+**Correct Answer: B. RAM**
+</details>
 
 ---
 
-### Q13. What is the main purpose of cache memory?
+## Q4. Which of the following is responsible for performing arithmetic and logical operations?
 
-- A) To increase hard disk capacity
-- B) To reduce average memory access time
-- C) To store data permanently
-- D) To replace the CPU
+<details>
+<summary>A. Control Unit</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: B) To reduce average memory access time**
+**Correct Answer: B. ALU**
 
-**Explanation:** Cache stores frequently or recently accessed data and instructions so that the CPU can access them faster than accessing main memory.
+**Explanation:** The Control Unit directs and coordinates CPU operations. It does not primarily perform arithmetic and logical calculations.
+</details>
 
-\</details>
+<details>
+<summary>B. ALU</summary>
+
+✅ Correct!
+
+**Explanation:** The Arithmetic Logic Unit (ALU) performs arithmetic operations such as addition and subtraction and logical operations such as AND, OR and NOT.
+</details>
+
+<details>
+<summary>C. Register Unit</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. ALU**
+
+**Explanation:** Registers provide high-speed temporary storage inside the CPU.
+</details>
+
+<details>
+<summary>D. Cache Memory</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. ALU**
+
+**Explanation:** Cache memory stores frequently accessed data and instructions.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. ALU**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. ALU**
+</details>
 
 ---
 
-### Q14. Which addressing mode uses the operand directly in the instruction?
+## Q5. Which of the following is the fastest memory in a computer system?
 
-- A) Direct Addressing
-- B) Indirect Addressing
-- C) Immediate Addressing
-- D) Indexed Addressing
+<details>
+<summary>A. Main Memory</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: C) Immediate Addressing**
+**Correct Answer: C. CPU Registers**
+
+**Explanation:** Main memory (RAM) is slower than CPU registers.
+</details>
+
+<details>
+<summary>B. Cache Memory</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. CPU Registers**
+
+**Explanation:** Cache memory is very fast, but CPU registers are generally faster.
+</details>
+
+<details>
+<summary>C. CPU Registers</summary>
+
+✅ Correct!
+
+**Explanation:** Registers are small, high-speed storage locations inside the CPU. They provide the fastest access to data required by the processor.
+</details>
+
+<details>
+<summary>D. Hard Disk</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. CPU Registers**
+
+**Explanation:** Hard disks are much slower than registers and cache memory.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. CPU Registers**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. CPU Registers**
+</details>
+
+---
+
+## Q6. What is the full form of BIOS?
+
+<details>
+<summary>A. Basic Internal Operating System</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Basic Input/Output System**
+</details>
+
+<details>
+<summary>B. Basic Input/Output System</summary>
+
+✅ Correct!
+
+**Explanation:** BIOS stands for Basic Input/Output System. Traditionally, it initializes hardware and helps start the booting process of a computer.
+</details>
+
+<details>
+<summary>C. Binary Input Operating System</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Basic Input/Output System**
+</details>
+
+<details>
+<summary>D. Basic Integrated Operating Software</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Basic Input/Output System**
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Basic Input/Output System**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Basic Input/Output System**
+</details>
+
+---
+
+## Q7. Which of the following is a secondary storage device?
+
+<details>
+<summary>A. RAM</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Hard Disk**
+
+**Explanation:** RAM is primary memory and is used for temporary storage.
+</details>
+
+<details>
+<summary>B. Cache Memory</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Hard Disk**
+
+**Explanation:** Cache memory is a high-speed memory used by the CPU.
+</details>
+
+<details>
+<summary>C. Hard Disk</summary>
+
+✅ Correct!
+
+**Explanation:** A hard disk is a secondary storage device used for permanent storage of data and programs.
+</details>
+
+<details>
+<summary>D. CPU Register</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Hard Disk**
+
+**Explanation:** CPU registers are internal high-speed storage locations.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Hard Disk**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Hard Disk**
+</details>
+
+---
+
+## Q8. Which addressing mode uses the operand directly in the instruction?
+
+<details>
+<summary>A. Direct Addressing Mode</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Immediate Addressing Mode**
+
+**Explanation:** In direct addressing, the instruction contains the memory address of the operand.
+</details>
+
+<details>
+<summary>B. Immediate Addressing Mode</summary>
+
+✅ Correct!
 
 **Explanation:** In immediate addressing mode, the actual operand value is included directly in the instruction.
 
-Example: `MOV R1, #25`
+Example: `MOV R1, #10`
+</details>
 
-Here, 25 is the immediate operand.
+<details>
+<summary>C. Indirect Addressing Mode</summary>
 
-\</details>
+❌ Incorrect.
 
----
+**Correct Answer: B. Immediate Addressing Mode**
 
-### Q15. What happens when the result of an unsigned 8-bit addition exceeds 255?
+**Explanation:** Indirect addressing uses an address or register that points to the operand's location.
+</details>
 
-- A) Underflow
-- B) Overflow
-- C) Cache Miss
-- D) Deadlock
+<details>
+<summary>D. Indexed Addressing Mode</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: B) Overflow**
+**Correct Answer: B. Immediate Addressing Mode**
+</details>
 
-**Explanation:** An 8-bit unsigned number can represent values from 0 to 255. If the result exceeds 255, it cannot be represented using only 8 bits, resulting in overflow.
+<details>
+<summary>E. More than one of the above</summary>
 
-\</details>
+❌ Incorrect.
 
----
+**Correct Answer: B. Immediate Addressing Mode**
+</details>
 
-### Q16. Which register stores the instruction currently being executed?
+<details>
+<summary>F. None of the above</summary>
 
-- A) Program Counter
-- B) Instruction Register
-- C) Memory Address Register
-- D) Accumulator
+❌ Incorrect.
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
-
-**Correct Answer: B) Instruction Register**
-
-**Explanation:** The Instruction Register (IR) holds the instruction currently being decoded or executed by the CPU.
-
-\</details>
+**Correct Answer: B. Immediate Addressing Mode**
+</details>
 
 ---
 
-### Q17. Which of the following is a characteristic of RISC architecture?
+## Q9. Which register holds the address of the next instruction to be executed?
 
-- A) Large number of complex instructions
-- B) Simple and generally fixed-length instructions
-- C) Only memory-to-memory operations
-- D) No registers
+<details>
+<summary>A. Instruction Register (IR)</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: B) Simple and generally fixed-length instructions**
+**Correct Answer: B. Program Counter (PC)**
 
-**Explanation:** RISC (Reduced Instruction Set Computer) architecture generally uses simple instructions, many registers, and a load/store design.
+**Explanation:** The Instruction Register stores the instruction currently being executed or processed.
+</details>
 
-\</details>
+<details>
+<summary>B. Program Counter (PC)</summary>
+
+✅ Correct!
+
+**Explanation:** The Program Counter holds the address of the next instruction to be fetched from memory.
+</details>
+
+<details>
+<summary>C. Accumulator</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Program Counter (PC)**
+
+**Explanation:** The accumulator stores intermediate arithmetic and logical results.
+</details>
+
+<details>
+<summary>D. Memory Address Register (MAR)</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Program Counter (PC)**
+
+**Explanation:** MAR holds the address of the memory location currently being accessed.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Program Counter (PC)**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Program Counter (PC)**
+</details>
 
 ---
 
-### Q18. Which of the following is associated with Von Neumann architecture?
+## Q10. Which of the following is a universal logic gate?
 
-- A) Separate memory for instructions and data
-- B) Common memory for instructions and data
-- C) No Control Unit
-- D) No Arithmetic Logic Unit
+<details>
+<summary>A. AND Gate</summary>
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+❌ Incorrect.
 
-**Correct Answer: B) Common memory for instructions and data**
+**Correct Answer: C. NAND Gate**
 
-**Explanation:** Von Neumann architecture uses the same memory for storing program instructions and data.
+**Explanation:** An AND gate alone cannot implement all Boolean functions.
+</details>
 
-\</details>
+<details>
+<summary>B. OR Gate</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. NAND Gate**
+
+**Explanation:** An OR gate alone is not a universal gate.
+</details>
+
+<details>
+<summary>C. NAND Gate</summary>
+
+✅ Correct!
+
+**Explanation:** NAND is a universal gate because any Boolean function can be implemented using only NAND gates.
+</details>
+
+<details>
+<summary>D. XOR Gate</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. NAND Gate**
+
+**Explanation:** XOR alone is not functionally complete.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. NAND Gate**
+
+**Explanation:** Among the given options, NAND is the universal gate.
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. NAND Gate**
+</details>
 
 ---
 
-### Q19. Consider the following statements about computer memory:
+## Q11. How many bits are required to represent a hexadecimal digit?
 
-1. RAM is volatile memory.
-2. ROM is generally non-volatile.
-3. Cache memory is faster than main memory.
+<details>
+<summary>A. 2 bits</summary>
 
-Which of the following is correct?
+❌ Incorrect.
 
-- A) Only statement 1
-- B) Only statements 1 and 2
-- C) Only statements 2 and 3
-- D) All of the above
+**Correct Answer: C. 4 bits**
 
-\<details> \<summary>Show Answer & Explanation\</summary>
+**Explanation:** Two bits can represent only four different combinations.
+</details>
 
-**Correct Answer: D) All of the above**
+<details>
+<summary>B. 3 bits</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 4 bits**
+</details>
+
+<details>
+<summary>C. 4 bits</summary>
+
+✅ Correct!
+
+**Explanation:** One hexadecimal digit represents 16 possible values (0–15). Since 2⁴ = 16, four binary bits are required.
+</details>
+
+<details>
+<summary>D. 8 bits</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 4 bits**
+
+**Explanation:** Eight bits represent one byte, equivalent to two hexadecimal digits.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 4 bits**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 4 bits**
+</details>
+
+---
+
+## Q12. Which of the following is used to store frequently accessed data to improve CPU performance?
+
+<details>
+<summary>A. Hard Disk</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Cache Memory**
+
+**Explanation:** A hard disk is a secondary storage device and is not used as the CPU's high-speed cache.
+</details>
+
+<details>
+<summary>B. Cache Memory</summary>
+
+✅ Correct!
+
+**Explanation:** Cache memory stores frequently used data and instructions so that the CPU can access them faster than accessing main memory.
+</details>
+
+<details>
+<summary>C. Optical Disk</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Cache Memory**
+</details>
+
+<details>
+<summary>D. Magnetic Tape</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Cache Memory**
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Cache Memory**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Cache Memory**
+</details>
+
+---
+
+## Q13. What is the result of adding two 1-bit binary numbers 1 and 1 without carry input?
+
+<details>
+<summary>A. Sum = 1, Carry = 0</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Sum = 0, Carry = 1**
+</details>
+
+<details>
+<summary>B. Sum = 0, Carry = 1</summary>
+
+✅ Correct!
 
 **Explanation:**
 
-- Statement 1 is correct: RAM loses its contents when power is removed.
-- Statement 2 is correct: ROM retains its contents without power.
-- Statement 3 is correct: Cache memory generally provides faster access than main memory.
+Binary addition:
 
-Therefore, all three statements are correct.
+1 + 1 = 10
 
-\</details>
+Therefore:
+- Sum = 0
+- Carry = 1
+
+This is the basic operation of a half adder.
+</details>
+
+<details>
+<summary>C. Sum = 1, Carry = 1</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Sum = 0, Carry = 1**
+</details>
+
+<details>
+<summary>D. Sum = 0, Carry = 0</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Sum = 0, Carry = 1**
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Sum = 0, Carry = 1**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Sum = 0, Carry = 1**
+</details>
 
 ---
 
-### Q20. Which of the following statements about computer organisation are correct?
+## Q14. Which of the following is NOT a function of the Control Unit?
 
-1. The ALU performs arithmetic and logical operations.
-2. The Control Unit generates control signals.
-3. The Program Counter stores the address of the next instruction.
+<details>
+<summary>A. Fetching instructions</summary>
 
-- A) Only 1 and 2
-- B) Only 2 and 3
-- C) Only 1 and 3
-- D) More than one of the above
+❌ Incorrect.
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+**Correct Answer: D. Performing arithmetic calculations**
 
-**Correct Answer: D) More than one of the above**
+**Explanation:** The Control Unit coordinates the instruction fetch process.
+</details>
 
-**Explanation:** All three statements are correct. The ALU performs arithmetic and logical operations, the Control Unit coordinates processor activities through control signals, and the Program Counter stores the address of the next instruction.
+<details>
+<summary>B. Decoding instructions</summary>
 
-\</details>
+❌ Incorrect.
+
+**Correct Answer: D. Performing arithmetic calculations**
+
+**Explanation:** Decoding instructions is one of the important functions of the Control Unit.
+</details>
+
+<details>
+<summary>C. Generating control signals</summary>
+
+❌ Incorrect.
+
+**Correct Answer: D. Performing arithmetic calculations**
+
+**Explanation:** The Control Unit generates control signals to coordinate computer operations.
+</details>
+
+<details>
+<summary>D. Performing arithmetic calculations</summary>
+
+✅ Correct!
+
+**Explanation:** Arithmetic calculations are performed by the Arithmetic Logic Unit (ALU), not primarily by the Control Unit.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: D. Performing arithmetic calculations**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: D. Performing arithmetic calculations**
+</details>
+
+---
+
+## Q15. Which of the following represents the binary equivalent of decimal number 10?
+
+<details>
+<summary>A. 1000</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. 1010**
+</details>
+
+<details>
+<summary>B. 1010</summary>
+
+✅ Correct!
+
+**Explanation:**
+
+Decimal 10 in binary:
+
+10 = 8 + 2
+
+Therefore:
+
+(10)₁₀ = (1010)₂
+</details>
+
+<details>
+<summary>C. 1100</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. 1010**
+
+**Explanation:** 1100₂ = 12₁₀.
+</details>
+
+<details>
+<summary>D. 1110</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. 1010**
+
+**Explanation:** 1110₂ = 14₁₀.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. 1010**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. 1010**
+</details>
+
+---
+
+## Q16. Which of the following is a characteristic of RISC architecture?
+
+<details>
+<summary>A. Large number of complex instructions</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Simple and fewer instructions**
+
+**Explanation:** A large and complex instruction set is generally associated with CISC architecture.
+</details>
+
+<details>
+<summary>B. Simple and fewer instructions</summary>
+
+✅ Correct!
+
+**Explanation:** RISC (Reduced Instruction Set Computer) uses a relatively small set of simple instructions designed for efficient execution.
+</details>
+
+<details>
+<summary>C. Instructions always require multiple cycles</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Simple and fewer instructions**
+
+**Explanation:** RISC instructions are designed to execute efficiently, often aiming for one clock cycle per simple instruction.
+</details>
+
+<details>
+<summary>D. No registers are used</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Simple and fewer instructions**
+
+**Explanation:** RISC processors generally use a large set of general-purpose registers.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Simple and fewer instructions**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. Simple and fewer instructions**
+</details>
+
+---
+
+## Q17. What is the main purpose of an interrupt in a computer system?
+
+<details>
+<summary>A. To increase the size of RAM</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. To notify the CPU about an event**
+
+**Explanation:** Interrupts do not increase memory capacity.
+</details>
+
+<details>
+<summary>B. To notify the CPU about an event</summary>
+
+✅ Correct!
+
+**Explanation:** An interrupt is a signal that requests the CPU's attention. It allows the processor to respond to important events without continuously checking for them.
+</details>
+
+<details>
+<summary>C. To permanently store data</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. To notify the CPU about an event**
+</details>
+
+<details>
+<summary>D. To execute only arithmetic operations</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. To notify the CPU about an event**
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. To notify the CPU about an event**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: B. To notify the CPU about an event**
+</details>
+
+---
+
+## Q18. Which technique allows CPU execution to overlap different stages of multiple instructions?
+
+<details>
+<summary>A. Multiprogramming</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Pipelining**
+
+**Explanation:** Multiprogramming allows multiple programs to reside in memory and share CPU time.
+</details>
+
+<details>
+<summary>B. Time Sharing</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Pipelining**
+
+**Explanation:** Time sharing allocates CPU time among multiple users or processes.
+</details>
+
+<details>
+<summary>C. Pipelining</summary>
+
+✅ Correct!
+
+**Explanation:** Instruction pipelining overlaps instruction stages such as fetch, decode and execute to improve CPU throughput.
+</details>
+
+<details>
+<summary>D. Spooling</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Pipelining**
+
+**Explanation:** Spooling stores jobs in a buffer or queue for processing by a device such as a printer.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Pipelining**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. Pipelining**
+</details>
+
+---
+
+## Q19. How many address lines are required to address 1024 memory locations?
+
+<details>
+<summary>A. 8</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 10**
+
+**Explanation:** Eight address lines can address 2⁸ = 256 locations.
+</details>
+
+<details>
+<summary>B. 9</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 10**
+
+**Explanation:** Nine address lines can address 2⁹ = 512 locations.
+</details>
+
+<details>
+<summary>C. 10</summary>
+
+✅ Correct!
+
+**Explanation:**
+
+Number of memory locations = 2ⁿ
+
+Given:
+
+2ⁿ = 1024
+
+Since:
+
+1024 = 2¹⁰
+
+Therefore, n = 10 address lines.
+</details>
+
+<details>
+<summary>D. 12</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 10**
+
+**Explanation:** Twelve address lines can address 4096 locations.
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 10**
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: C. 10**
+</details>
+
+---
+
+## Q20. Which of the following statements about ROM is correct?
+
+1. ROM is non-volatile memory.
+2. ROM generally retains data without a power supply.
+3. ROM is traditionally used to store firmware.
+
+<details>
+<summary>A. Only statement 1 is correct</summary>
+
+❌ Incorrect.
+
+**Correct Answer: E. More than one of the above**
+
+**Explanation:** Statements 1, 2 and 3 are all correct.
+</details>
+
+<details>
+<summary>B. Only statement 2 is correct</summary>
+
+❌ Incorrect.
+
+**Correct Answer: E. More than one of the above**
+</details>
+
+<details>
+<summary>C. Only statement 3 is correct</summary>
+
+❌ Incorrect.
+
+**Correct Answer: E. More than one of the above**
+</details>
+
+<details>
+<summary>D. None of the statements is correct</summary>
+
+❌ Incorrect.
+
+**Correct Answer: E. More than one of the above**
+</details>
+
+<details>
+<summary>E. More than one of the above</summary>
+
+✅ Correct!
+
+**Explanation:**
+
+All three statements are correct.
+
+1. ROM is non-volatile memory.
+2. It retains its contents even when power is switched off.
+3. It is traditionally used for storing firmware and other essential instructions.
+</details>
+
+<details>
+<summary>F. None of the above</summary>
+
+❌ Incorrect.
+
+**Correct Answer: E. More than one of the above**
+
+**Explanation:** All three statements are correct.
+</details>
 
 ---
 
