@@ -2,327 +2,330 @@
 
 ## Practice Set 01 | 20 Multiple Choice Questions
 
-**Subject:** Computer Science
-**Topic:** Computer Organisation and Architecture
+**Difficulty:** Easy to Moderate
 **Total Questions:** 20
 **Maximum Marks:** 20
+**Subject:** Computer Science
 
 ---
 
 ### Instructions
 
 1. Each question carries 1 mark.
-2. Select the correct option.
-3. The correct answer and explanation will appear immediately after selecting an option.
-4. Each question has four options.
-5. Options include **More than one of the above** and **None of the above** wherever appropriate.
+2. Select an option to attempt the question.
+3. Click **Show Answer & Explanation** to reveal the correct answer and explanation.
+4. Each question contains four options.
+5. Both "More than one of the above" and "None of the above" are included in the practice set.
 
 ---
 
-## Question 1. Which of the following is known as the brain of a computer?
+## Q1. Which of the following is responsible for controlling the overall operations of a computer?
 
-A. RAM
-B. CPU
-C. Hard Disk
-D. Monitor
+A. Arithmetic Logic Unit (ALU)
+B. Control Unit (CU)
+C. Main Memory
+D. Secondary Storage
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. CPU**
+**Correct Answer: B. Control Unit (CU)**
 
-**Explanation:** The Central Processing Unit (CPU) is known as the brain of a computer because it executes instructions, performs arithmetic and logical operations, and controls other components.
+**Explanation:** The Control Unit coordinates and controls the activities of different components of a computer. It directs the execution of instructions and manages data flow between the CPU, memory, and input/output devices.
 
 \</details>
 
 ---
 
-## Question 2. Which of the following is a volatile memory?
+## Q2. Which of the following is the smallest unit of data storage in a computer?
 
-A. ROM
-B. Hard Disk
-C. RAM
-D. CD-ROM
+A. Byte
+B. Nibble
+C. Bit
+D. Word
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: C. RAM**
+**Correct Answer: C. Bit**
 
-**Explanation:** RAM (Random Access Memory) is volatile memory because it loses its stored data when the power supply is turned off.
+**Explanation:** A bit (binary digit) is the smallest unit of data in a computer. It can have either 0 or 1 as its value. One byte consists of 8 bits.
 
 \</details>
 
 ---
 
-## Question 3. Which register holds the address of the next instruction to be executed?
+## Q3. Which register is used to temporarily store data being transferred to or from memory?
 
-A. Instruction Register (IR)
-B. Program Counter (PC)
-C. Memory Data Register (MDR)
-D. Accumulator
+A. MAR
+B. MDR
+C. PC
+D. IR
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. Program Counter (PC)**
+**Correct Answer: B. MDR**
 
-**Explanation:** The Program Counter stores the memory address of the next instruction to be fetched and executed by the CPU.
+**Explanation:** Memory Data Register (MDR), also known as Memory Buffer Register (MBR), temporarily holds data being transferred between the CPU and main memory.
 
 \</details>
 
 ---
 
-## Question 4. Which of the following is responsible for performing arithmetic and logical operations?
+## Q4. Which of the following is the correct order of memory hierarchy, from fastest to slowest?
 
-A. Control Unit
-B. ALU
-C. Cache Memory
-D. Register Unit
+A. RAM → Cache → Register → Hard Disk
+B. Register → Cache → RAM → Secondary Storage
+C. Cache → Register → RAM → Hard Disk
+D. Hard Disk → RAM → Cache → Register
+
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: B. Register → Cache → RAM → Secondary Storage**
+
+**Explanation:** The general memory hierarchy from fastest to slowest is:
+
+1. CPU Registers
+2. Cache Memory
+3. Main Memory (RAM)
+4. Secondary Storage
+
+Registers provide the fastest access, whereas secondary storage is comparatively slower.
+
+\</details>
+
+---
+
+## Q5. What is the main purpose of the Program Counter (PC)?
+
+A. To store the current instruction
+B. To store the address of the next instruction
+C. To perform arithmetic operations
+D. To store the result of multiplication
+
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: B. To store the address of the next instruction**
+
+**Explanation:** The Program Counter is a CPU register that holds the address of the next instruction to be fetched from memory.
+
+\</details>
+
+---
+
+## Q6. Which of the following is a characteristic of SRAM?
+
+A. It requires periodic refreshing
+B. It is slower than DRAM
+C. It does not require periodic refreshing
+D. It is used only as secondary storage
+
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: C. It does not require periodic refreshing**
+
+**Explanation:** Static RAM (SRAM) stores data using flip-flop circuits and does not require periodic refreshing as long as power is supplied. It is generally faster and more expensive than DRAM and is commonly used in cache memory.
+
+\</details>
+
+---
+
+## Q7. Which of the following is used to determine whether an arithmetic operation produces a zero result?
+
+A. Carry Flag
+B. Zero Flag
+C. Sign Flag
+D. Overflow Flag
+
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: B. Zero Flag**
+
+**Explanation:** The Zero Flag is a status flag in the processor. It is set when the result of an operation is zero and cleared when the result is non-zero.
+
+\</details>
+
+---
+
+## Q8. What is the main advantage of using cache memory?
+
+A. It increases permanent storage capacity
+B. It reduces average memory access time
+C. It replaces the CPU
+D. It eliminates the need for RAM
+
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: B. It reduces average memory access time**
+
+**Explanation:** Cache memory stores frequently accessed instructions and data close to the CPU. This reduces the time required to access information from slower main memory.
+
+\</details>
+
+---
+
+## Q9. Which of the following is an example of an input/output device?
+
+A. ALU
+B. Register
+C. Keyboard
+D. Control Unit
 
 \<details> \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. ALU**
+**Correct Answer: C. Keyboard**
 
-**Explanation:** The Arithmetic Logic Unit (ALU) performs arithmetic operations such as addition and subtraction and logical operations such as AND, OR, and NOT.
-
-\</details>
-
----
-
-## Question 5. Which of the following memories has the fastest access time?
-
-A. Hard Disk
-B. RAM
-C. Cache Memory
-D. CPU Register
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: D. CPU Register**
-
-**Explanation:** CPU registers are located inside the processor and provide extremely fast access to data. Generally, registers are faster than cache, RAM, and secondary storage.
+**Explanation:** A keyboard is an input device used to enter data and instructions into a computer. ALU, registers, and the Control Unit are internal CPU components.
 
 \</details>
 
 ---
 
-## Question 6. What is the full form of MAR?
+## Q10. What is the result of adding binary numbers 1010 and 0101?
 
-A. Memory Access Register
-B. Memory Address Register
-C. Main Address Register
-D. Memory Allocation Register
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: B. Memory Address Register**
-
-**Explanation:** MAR stands for Memory Address Register. It holds the address of the memory location that the CPU wants to access.
-
-\</details>
-
----
-
-## Question 7. Which of the following is a non-volatile memory?
-
-A. SRAM
-B. DRAM
-C. ROM
-D. Cache Memory
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: C. ROM**
-
-**Explanation:** ROM (Read Only Memory) is non-volatile memory. It retains its stored information even when the power supply is switched off.
-
-\</details>
-
----
-
-## Question 8. Which bus is used to transfer data between the CPU and memory?
-
-A. Address Bus
-B. Data Bus
-C. Control Bus
-D. System Clock
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: B. Data Bus**
-
-**Explanation:** The Data Bus carries actual data between the CPU, memory, and other components. The Address Bus carries addresses, while the Control Bus carries control signals.
-
-\</details>
-
----
-
-## Question 9. What is the main function of the Control Unit (CU)?
-
-A. To perform multiplication
-B. To store permanent data
-C. To control and coordinate computer operations
-D. To display output
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: C. To control and coordinate computer operations**
-
-**Explanation:** The Control Unit directs the execution of instructions and coordinates the activities of different components of the computer system.
-
-\</details>
-
----
-
-## Question 10. Which of the following is an example of secondary storage?
-
-A. Register
-B. Cache
-C. RAM
-D. Hard Disk
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: D. Hard Disk**
-
-**Explanation:** A hard disk is secondary storage used for long-term data storage. Unlike RAM, it retains information even when the computer is turned off.
-
-\</details>
-
----
-
-## Question 11. What is the binary equivalent of decimal number 10?
-
-A. 1000
-B. 1010
+A. 1111
+B. 1011
 C. 1100
-D. 1110
+D. 1001
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. 1010**
+**Correct Answer: A. 1111**
 
 **Explanation:**
 
-Decimal 10 can be represented as:
+Binary addition:
 
-10 = 8 + 2
+```text
+   1010
+ + 0101
+ -------
+   1111
+```
 
-Therefore:
-
-(10)₁₀ = (1010)₂
+Therefore, (1010)₂ + (0101)₂ = (1111)₂.
 
 \</details>
 
 ---
 
-## Question 12. Which of the following is used to store the currently executing instruction?
+## Q11. Which addressing mode uses the operand directly in the instruction?
 
-A. Program Counter
-B. Instruction Register
-C. Memory Address Register
-D. Stack Pointer
+A. Direct Addressing
+B. Indirect Addressing
+C. Immediate Addressing
+D. Indexed Addressing
+
+\<details> \<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: C. Immediate Addressing**
+
+**Explanation:** In immediate addressing mode, the actual operand value is included directly in the instruction.
+
+Example:
+
+```text
+MOV R1, #25
+```
+
+Here, 25 is the immediate operand.
+
+\</details>
+
+---
+
+## Q12. Which of the following is true about DMA (Direct Memory Access)?
+
+A. It transfers data only through the ALU
+B. It allows I/O devices to transfer data directly to or from memory with limited CPU intervention
+C. It permanently stores data in ROM
+D. It increases the size of cache memory
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. Instruction Register**
+**Correct Answer: B. It allows I/O devices to transfer data directly to or from memory with limited CPU intervention**
 
-**Explanation:** The Instruction Register (IR) holds the instruction currently being decoded or executed by the CPU.
+**Explanation:** Direct Memory Access allows devices to transfer blocks of data directly between an I/O device and main memory without requiring the CPU to manage every individual data transfer.
 
 \</details>
 
 ---
 
-## Question 13. Which of the following is the correct sequence of the instruction cycle?
+## Q13. Which of the following architectures is based on the concept of storing instructions and data in the same memory?
 
-A. Execute → Fetch → Decode
-B. Decode → Execute → Fetch
-C. Fetch → Decode → Execute
-D. Fetch → Execute → Decode
+A. Harvard Architecture
+B. Von Neumann Architecture
+C. Distributed Architecture
+D. Parallel Architecture
+
+\<details> \<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: B. Von Neumann Architecture**
+
+**Explanation:** Von Neumann Architecture uses a common memory to store both instructions and data. The same communication pathway is generally used for transferring instructions and data, resulting in the Von Neumann bottleneck.
+
+\</details>
+
+---
+
+## Q14. Which of the following is NOT a valid logic gate?
+
+A. NAND
+B. NOR
+C. XOR
+D. NXR
+
+\<details> \<summary>🔍 Show Answer & Explanation\</summary>
+
+**Correct Answer: D. NXR**
+
+**Explanation:** NAND, NOR, and XOR are standard digital logic gates. NXR is not a standard logic gate name.
+
+\</details>
+
+---
+
+## Q15. How many bits are required to represent 256 different values?
+
+A. 6 bits
+B. 7 bits
+C. 8 bits
+D. 9 bits
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: C. Fetch → Decode → Execute**
+**Correct Answer: C. 8 bits**
 
-**Explanation:** The basic instruction cycle consists of three major stages:
+**Explanation:**
 
-1. Fetch: Retrieve the instruction from memory.
-2. Decode: Interpret the instruction.
-3. Execute: Perform the required operation.
+The number of different values represented by n bits is:
 
-\</details>
+2ⁿ
 
----
+For 256 values:
 
-## Question 14. Which type of architecture uses separate memories for instructions and data?
+2ⁿ = 256 = 2⁸
 
-A. Von Neumann Architecture
-B. Harvard Architecture
-C. RISC Architecture
-D. CISC Architecture
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: B. Harvard Architecture**
-
-**Explanation:** Harvard Architecture uses separate memory units and separate buses for instructions and data. This allows simultaneous instruction fetching and data access.
+Therefore, 8 bits are required.
 
 \</details>
 
 ---
 
-## Question 15. Which of the following is a characteristic of RISC architecture?
+## Q16. Which of the following are examples of secondary storage devices?
 
-A. Large number of complex instructions
-B. Simple and generally fixed-length instructions
-C. Only memory-based operations
-D. No registers
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: B. Simple and generally fixed-length instructions**
-
-**Explanation:** RISC (Reduced Instruction Set Computer) architecture generally uses a smaller set of simple instructions, often with fixed-length instruction formats and a load/store design.
-
-\</details>
-
----
-
-## Question 16. What is the purpose of cache memory?
-
-A. To permanently store files
-B. To increase monitor resolution
-C. To reduce average memory access time
-D. To replace secondary storage
-
-\<details>
-\<summary>🔍 Show Answer & Explanation\</summary>
-
-**Correct Answer: C. To reduce average memory access time**
-
-**Explanation:** Cache memory stores frequently or recently accessed data and instructions so that the CPU can access them faster than accessing main memory every time.
-
-\</details>
-
----
-
-## Question 17. Which of the following are types of ROM?
-
-A. PROM
-B. EPROM
-C. EEPROM
+A. Hard Disk
+B. SSD
+C. Optical Disk
 D. More than one of the above
 
 \<details>
@@ -330,88 +333,105 @@ D. More than one of the above
 
 **Correct Answer: D. More than one of the above**
 
-**Explanation:** PROM, EPROM, and EEPROM are all types of ROM.
-
-- PROM: Programmable Read Only Memory.
-- EPROM: Erasable Programmable Read Only Memory.
-- EEPROM: Electrically Erasable Programmable Read Only Memory.
+**Explanation:** Hard disks, Solid State Drives (SSDs), and optical disks such as CDs and DVDs are all examples of secondary storage devices. They are used for long-term data storage.
 
 \</details>
 
 ---
 
-## Question 18. Which of the following is NOT a function of the CPU?
+## Q17. Which of the following statements about a stack is correct?
 
-A. Processing instructions
-B. Performing arithmetic operations
-C. Controlling system operations
-D. Printing documents directly on paper
+A. It follows FIFO principle
+B. It follows LIFO principle
+C. It follows random access principle
+D. None of the above
 
 \<details> \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: D. Printing documents directly on paper**
+**Correct Answer: B. It follows LIFO principle**
 
-**Explanation:** Printing is performed by a printer, an output device. The CPU processes instructions and controls system operations but does not physically print documents.
+**Explanation:** A stack follows Last In, First Out (LIFO). The element inserted last is removed first. PUSH and POP are the basic stack operations.
 
 \</details>
 
 ---
 
-## Question 19. In a computer system, the number of address lines determines:
+## Q18. Which of the following techniques is used to improve CPU performance by overlapping instruction execution stages?
 
-A. The number of instructions
-B. The maximum number of addressable memory locations
-C. The processor clock speed
-D. The size of the monitor
+A. Pipelining
+B. Spooling
+C. Paging
+D. Fragmentation
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. The maximum number of addressable memory locations**
+**Correct Answer: A. Pipelining**
 
-**Explanation:** If a system has n address lines, it can generate 2ⁿ unique addresses.
-
-For example:
-
-If there are 16 address lines:
-
-2¹⁶ = 65,536 addressable locations.
+**Explanation:** Pipelining improves CPU throughput by overlapping different stages of multiple instructions. For example, while one instruction is being executed, another can be decoded and a third can be fetched.
 
 \</details>
 
 ---
 
-## Question 20. Which of the following statements about Von Neumann Architecture is correct?
+## Q19. Which of the following statements about an Interrupt is correct?
 
-A. It uses separate memories for instructions and data.
-B. It uses a common memory for instructions and data.
-C. It does not use a CPU.
-D. None of the above.
+A. It is a signal that requests CPU attention
+B. It can be generated by hardware devices
+C. It can be generated by software
+D. More than one of the above
 
 \<details>
 \<summary>🔍 Show Answer & Explanation\</summary>
 
-**Correct Answer: B. It uses a common memory for instructions and data.**
+**Correct Answer: D. More than one of the above**
 
-**Explanation:** Von Neumann Architecture uses a single memory space to store both program instructions and data. This design is associated with the Von Neumann bottleneck because instructions and data share the same communication pathway in the basic architecture.
+**Explanation:** An interrupt is a signal or event that requests the CPU to suspend its current execution temporarily and handle a specific event.
+
+Interrupts can be:
+
+- Hardware interrupts: Generated by hardware devices.
+- Software interrupts: Generated through software instructions or events.
 
 \</details>
 
 ---
 
-### Important Topics Covered
+## Q20. Which of the following is NOT a number system commonly used in computer organisation?
 
-- CPU and its components
-- ALU and Control Unit
-- Registers (PC, IR, MAR, MDR)
-- Primary and Secondary Memory
-- RAM and ROM
-- Cache Memory
-- Computer Buses
-- Instruction Cycle
-- Number System
-- Harvard and Von Neumann Architecture
-- RISC Architecture
-- Address Bus and Memory Addressing
+A. Binary
+B. Octal
+C. Decimal
+D. None of the above
 
+\<details>
+\<summary>🔍 Show Answer & Explanation\</summary>
 
+**Correct Answer: D. None of the above**
+
+**Explanation:** Binary (base 2), Octal (base 8), and Decimal (base 10) are all number systems used in computer organisation and digital systems. Therefore, none of options A, B, or C is incorrect.
+
+\</details>
+
+---
+
+## Topics Covered
+
+1. CPU and Control Unit
+2. Memory Hierarchy
+3. CPU Registers
+4. SRAM and DRAM
+5. Status Flags
+6. Cache Memory
+7. Binary Arithmetic
+8. Addressing Modes
+9. Direct Memory Access (DMA)
+10. Von Neumann Architecture
+11. Logic Gates
+12. Number Systems
+13. Stack Organisation
+14. Instruction Pipelining
+15. Interrupts
+16. Secondary Storage
+
+*Keep practising. Consistency is the key to success in BPSC TRE 4.0!*
