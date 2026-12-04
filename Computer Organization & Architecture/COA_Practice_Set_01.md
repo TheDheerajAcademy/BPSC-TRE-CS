@@ -15,8 +15,8 @@
 - C) Hard Disk
 - D) Monitor
 
-\<details>
-\<summary>Show Answer & Explanation\</summary>
+<details>
+<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) CPU**
 
