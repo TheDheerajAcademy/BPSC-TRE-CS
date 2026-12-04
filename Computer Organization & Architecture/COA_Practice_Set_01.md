@@ -1,6 +1,6 @@
 # BPSC TRE 4.0 – Computer Organisation and Architecture
 
-## Practice Set 01 | 20 Important MCQs
+## Practice Set 01 | 20 MCQs
 
 **Difficulty:** Easy to Moderate
 **Subject:** Computer Science
@@ -15,12 +15,12 @@
 - C) Hard Disk
 - D) Monitor
 
-<details>
-<summary>✅ Show Answer & Explanation\</summary>
+\<details>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) CPU**
 
-**Explanation:** The Central Processing Unit (CPU) is known as the brain of the computer because it executes instructions, performs arithmetic and logical operations, and controls other components.
+**Explanation:** The Central Processing Unit (CPU) is called the brain of a computer because it executes instructions, performs arithmetic and logical operations, and controls other components.
 
 \</details>
 
@@ -34,7 +34,7 @@
 - D) Memory Data Register (MDR)
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: C) Program Counter (PC)**
 
@@ -44,7 +44,7 @@
 
 ---
 
-### Q3. Which of the following is the fastest memory in a computer system?
+### Q3. Which of the following is the fastest storage location in a computer?
 
 - A) Hard Disk
 - B) Cache Memory
@@ -52,7 +52,7 @@
 - D) RAM
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: C) CPU Registers**
 
@@ -70,7 +70,7 @@
 - D) SSD
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) RAM**
 
@@ -88,11 +88,11 @@
 - D) Displaying output
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: C) Controlling and coordinating computer operations**
 
-**Explanation:** The Control Unit directs the operations of the processor by generating control signals and coordinating the activities of different components.
+**Explanation:** The Control Unit directs processor operations by generating control signals and coordinating different components.
 
 \</details>
 
@@ -106,7 +106,7 @@
 - D) Printer
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: D) Printer**
 
@@ -124,7 +124,7 @@
 - D) All of the above
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: D) All of the above**
 
@@ -142,7 +142,7 @@
 - D) Expansion Bus
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Address Bus**
 
@@ -160,7 +160,7 @@
 - D) Used only for control signals
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Bidirectional**
 
@@ -178,7 +178,7 @@
 - D) Hard Disk
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: D) Hard Disk**
 
@@ -195,7 +195,8 @@
 - C) Basic Internal Operating Service
 - D) Binary Integrated Output System
 
-\<details> \<summary>✅ Show Answer & Explanation\</summary>
+\<details>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: A) Basic Input Output System**
 
@@ -213,7 +214,7 @@
 - D) Magnetic Memory
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: A) SRAM**
 
@@ -230,7 +231,8 @@
 - C) To store data permanently
 - D) To replace the CPU
 
-\<details> \<summary>✅ Show Answer & Explanation\</summary>
+\<details>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) To reduce average memory access time**
 
@@ -248,7 +250,7 @@
 - D) Indexed Addressing
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: C) Immediate Addressing**
 
@@ -262,7 +264,7 @@ Here, 25 is the immediate operand.
 
 ---
 
-### Q15. What is the result of adding two 8-bit binary numbers using unsigned representation when the result exceeds 255?
+### Q15. What happens when the result of an unsigned 8-bit addition exceeds 255?
 
 - A) Underflow
 - B) Overflow
@@ -270,7 +272,7 @@ Here, 25 is the immediate operand.
 - D) Deadlock
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Overflow**
 
@@ -280,7 +282,7 @@ Here, 25 is the immediate operand.
 
 ---
 
-### Q16. Which of the following is used to store the currently executing instruction?
+### Q16. Which register stores the instruction currently being executed?
 
 - A) Program Counter
 - B) Instruction Register
@@ -288,7 +290,7 @@ Here, 25 is the immediate operand.
 - D) Accumulator
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Instruction Register**
 
@@ -306,29 +308,29 @@ Here, 25 is the immediate operand.
 - D) No registers
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Simple and generally fixed-length instructions**
 
-**Explanation:** RISC (Reduced Instruction Set Computer) architecture generally uses a small set of simple instructions, many registers, and a load/store design.
+**Explanation:** RISC (Reduced Instruction Set Computer) architecture generally uses simple instructions, many registers, and a load/store design.
 
 \</details>
 
 ---
 
-### Q18. Which of the following is associated with the Von Neumann architecture?
+### Q18. Which of the following is associated with Von Neumann architecture?
 
 - A) Separate memory for instructions and data
 - B) Common memory for instructions and data
-- C) No control unit
-- D) No arithmetic logic unit
+- C) No Control Unit
+- D) No Arithmetic Logic Unit
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: B) Common memory for instructions and data**
 
-**Explanation:** Von Neumann architecture uses the same memory and communication path for storing program instructions and data.
+**Explanation:** Von Neumann architecture uses the same memory for storing program instructions and data.
 
 \</details>
 
@@ -347,8 +349,7 @@ Which of the following is correct?
 - C) Only statements 2 and 3
 - D) All of the above
 
-\<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<details> \<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: D) All of the above**
 
@@ -364,7 +365,7 @@ Therefore, all three statements are correct.
 
 ---
 
-### Q20. Which of the following statements about computer organisation is/are correct?
+### Q20. Which of the following statements about computer organisation are correct?
 
 1. The ALU performs arithmetic and logical operations.
 2. The Control Unit generates control signals.
@@ -376,7 +377,7 @@ Therefore, all three statements are correct.
 - D) More than one of the above
 
 \<details>
-\<summary>✅ Show Answer & Explanation\</summary>
+\<summary>Show Answer & Explanation\</summary>
 
 **Correct Answer: D) More than one of the above**
 
