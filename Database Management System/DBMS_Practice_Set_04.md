@@ -267,7 +267,7 @@ F. None of the above
 <details>
 <summary><strong>Show Answer & Explanation</strong></summary>
 
-**Correct Answer: A and B are non-relational models.**
+**Correct Answer: E. More than one of the above **
 
 **Explanation:** Hierarchical and network models are traditional non-relational database models. The relational model organizes data into tables.
 
