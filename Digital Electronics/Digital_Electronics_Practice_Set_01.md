@@ -18,7 +18,6 @@ A. 11001
 B. 10101  
 C. 11100  
 D. 10011  
-
 E. More than one of the above  
 F. None of the above  
 
