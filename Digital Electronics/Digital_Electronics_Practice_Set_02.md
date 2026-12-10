@@ -316,7 +316,7 @@ F. None of the above
 
 **Correct Answer: B. To distribute one input to one of many outputs**
 
-**Explanation:** A demultiplexer (DEMUX) takes a single input and routes it to one of several output lines based on select lines.
+**Explanation:** A demultiplexer (DEMUX) takes a single input and routes it to one of several output lines based on select lines. It is also known as **Data Distributor**.
 
 </details>
 
