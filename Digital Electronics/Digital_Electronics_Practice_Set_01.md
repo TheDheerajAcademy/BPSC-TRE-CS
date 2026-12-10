@@ -46,7 +46,6 @@ A. 43
 B. 45  
 C. 47  
 D. 49  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -75,7 +74,6 @@ A. FE
 B. FF  
 C. F0  
 D. EE  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -104,7 +102,6 @@ A. 01001101
 B. 01001110  
 C. 10110011  
 D. 11001101  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -129,7 +126,6 @@ A. OR gate
 B. XOR gate  
 C. AND gate  
 D. NOR gate  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -161,7 +157,6 @@ A. AND
 B. OR  
 C. XOR  
 D. NAND  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -184,7 +179,6 @@ A. 0
 B. 1  
 C. Undefined  
 D. Depends on the input voltage only  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -214,7 +208,6 @@ A. A' AND B'
 B. A' OR B'  
 C. A OR B  
 D. A' AND B  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -241,7 +234,6 @@ A. A
 B. B  
 C. A + B  
 D. A·B  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -268,7 +260,6 @@ A. 4
 B. 6  
 C. 8  
 D. 16  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -297,7 +288,6 @@ A. To convert decimal numbers into binary
 B. To simplify Boolean expressions  
 C. To store binary data  
 D. To perform arithmetic multiplication  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -320,7 +310,6 @@ A. Three binary bits
 B. Two binary bits  
 C. Four binary bits  
 D. Two decimal digits  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -346,7 +335,6 @@ A. Decoder
 B. Encoder  
 C. Multiplexer  
 D. Demultiplexer  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -369,7 +357,6 @@ A. 2
 B. 3  
 C. 4  
 D. 5  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -396,7 +383,6 @@ A. Multiplexer
 B. Decoder  
 C. Encoder  
 D. Counter  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -419,7 +405,6 @@ A. Half Adder
 B. Full Adder  
 C. Multiplexer  
 D. Flip-Flop  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -442,7 +427,6 @@ A. 1 bit
 B. 2 bits  
 C. 4 bits  
 D. 8 bits  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -465,7 +449,6 @@ A. SR Flip-Flop
 B. JK Flip-Flop  
 C. D Flip-Flop  
 D. T Flip-Flop  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -492,7 +475,6 @@ A. D Flip-Flop
 B. T Flip-Flop  
 C. SR Flip-Flop  
 D. JK Flip-Flop  
-
 E. More than one of the above  
 F. None of the above  
 
@@ -525,7 +507,6 @@ A. 1 and 2 only
 B. 1, 2 and 3 only  
 C. 2, 3 and 4 only  
 D. 1, 2, 3 and 4  
-
 E. More than one of the above  
 F. None of the above  
 
