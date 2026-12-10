@@ -345,7 +345,7 @@ F. None of the above
 
 **Explanation:**
 
-A Multiplexer (MUX) selects one of several input signals using select lines and forwards the selected input to a single output.
+A Multiplexer (MUX) selects one of several input signals using select lines and forwards the selected input to a single output. It is also known as **Data Selector**.
 
 </details>
 
