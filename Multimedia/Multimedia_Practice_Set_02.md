@@ -6,18 +6,6 @@
 **Total Questions:** 20  
 **Topic:** Digital Audio and Audio Compression
 
-### Topics Covered in Set 02
-1. Analog and Digital Audio
-2. Audio Digitization
-3. Sampling and Quantization
-4. Pulse Code Modulation (PCM)
-5. Bit Depth and Bit Rate
-6. Audio File Size Calculation
-7. MIDI
-8. Audio Formats
-9. Audio Compression
-10. Audio Codecs
-
 **Instructions:**
 - Each question has six options.
 - Select the most appropriate answer.
