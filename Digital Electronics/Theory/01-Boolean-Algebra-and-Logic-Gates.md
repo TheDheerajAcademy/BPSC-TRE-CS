@@ -1196,32 +1196,5 @@ Note: AND, OR, NAND and NOR gates can also be designed with more than two inputs
 | Medium | AND-OR and OR-AND | Circuit implementation |
 | Medium | Digital Electronics | Advantages and applications |
 
-**Preparation Strategy:**
-
-Practise truth tables and Boolean simplification alongside the theory. These concepts will also help in:
-
-- Chapter 2: Boolean Expressions
-- Chapter 3: Combinational Circuits
-- Chapter 4: Sequential Circuits
-
----
-
-## End of Chapter 1
-
-**Next Chapter:** Chapter 2 – Boolean Expressions
-
-Topics:
-- Boolean Expressions
-- SOP (Sum of Products)
-- SOP Canonical Form
-- POS (Product of Sums)
-- POS Canonical Form
-- Number of Boolean Functions Possible
-- Complementation
-- Duality
-- Simplification of Boolean Expressions
-- Karnaugh Map (K-Map)
-- Quine-McCluskey Method
-
 ---
 **The Dheeraj Academy | Digital Electronics | BPSC TRE 4.0**
