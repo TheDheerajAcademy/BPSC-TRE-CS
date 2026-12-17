@@ -13,4 +13,4 @@ Basics, Design Procedure, Half Adder, Half Subtractor, Full Adder, Full Subtract
 Basics, NOR Latch, NAND Latch, SR Flip-Flop, JK Flip-Flop, T (Toggle) Flip-Flop, D Flip-Flop, Flip-Flops Conversion, Basics of Counters, Finding Counting Sequence Synchronous Counters, Designing Synchronous Counters, Asynchronous/Ripple Counter, Registers, Serial In-Serial Out (SISO), Serial-In Parallel-Out Shift Register (SIPO), Parallel-In Serial-Out Shift Register (PISO), Parallel-In Parallel-Out Shift Register (PIPO), Ring Counter, Johnson Counter.
 
 ### Chapter-5 (Number System & Representations)
-Basics, Conversion, Signed Number Representation, Signed Magnitude, 1's Complement, 2's Complement, Gray Code, Binary-Coded Decimal Code (BCD), Excess-3 Code.
+Basics, Conversion, Signed Number Representation, Signed Magnitude, 1's Complement, 2's Complement, Gray Code, Binary-Coded Decimal Code (BCD), Excess-3 Code, Alphanumeric character encoding Models.
