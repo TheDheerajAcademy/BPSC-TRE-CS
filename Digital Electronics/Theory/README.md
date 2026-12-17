@@ -14,3 +14,6 @@ Basics, NOR Latch, NAND Latch, SR Flip-Flop, JK Flip-Flop, T (Toggle) Flip-Flop,
 
 ### Chapter-5 (Number System & Representations)
 Basics, Conversion, Signed Number Representation, Signed Magnitude, 1's Complement, 2's Complement, Gray Code, Binary-Coded Decimal Code (BCD), Excess-3 Code, Alphanumeric character encoding Models.
+
+### Chapter-6 (Logic Family)
+Bipolar logic family, Unipolar logic family, Saturated and Unsaturated Bipolar, RTL, DTL, TTL, ECL, PMOS, NMOS, CMOS.
