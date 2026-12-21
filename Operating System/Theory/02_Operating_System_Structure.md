@@ -1,5 +1,4 @@
-
-# **The Dheeraj Academy | Operating System | BPSC TRE 4.0**
+**The Dheeraj Academy | Operating System | BPSC TRE 4.0**
 
 # Chapter 2: Operating System Structure
 
