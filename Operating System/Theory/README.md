@@ -21,7 +21,7 @@ Classical Problem in Concurrency- Producer/Consumer Problem, Reader-Writer Probl
 ### Chapter-7: Deadlock
 System model, Deadlock characterization, Prevention, Avoidance and detection, Recovery from deadlock.
 
-### Chapter-8:
+### Chapter-8: Thread
 Fork Command, Multithreaded Systems, Threads and their management
 
 ### Chapter-9: Memory Management
