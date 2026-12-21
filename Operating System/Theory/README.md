@@ -1,4 +1,4 @@
-# BPSC TRE 4.0 Computer Science - Operating System Syllabus
+## Operating System Syllabus
 
 ### Chapter-1: Introduction
 Operating system, Goal & functions, System Components, Operating System services, Classification of operating systems- Batch, Interactive, Multiprogramming, Multiuser Systems, Time sharing, Multiprocessor Systems, Real Time System.
