@@ -194,6 +194,22 @@ Example:
 [R1] → (P1) → [R2] → (P2) → [R1]
 ```
 
+````markdown
+### Resource Allocation Graph (RAG)
+
+**Example:**
+
+```text
+       ┌──────────┐
+       │          ▼
+     [R1]       (P1)
+       ▲          │
+       │          ▼
+     (P2)       [R2]
+       ▲          │
+       └──────────┘
+````
+
 This graph contains a cycle.
 
 ### Important Rules
