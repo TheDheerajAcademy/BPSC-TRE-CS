@@ -139,10 +139,7 @@ The major criteria are:
 
 CPU Utilization is the percentage of time the CPU remains busy executing processes.
 
-\[
-CPU\ Utilization =
-\frac{CPU\ Busy\ Time}{Total\ Time}\times100
-\]
+**CPU Utilization = (CPU Busy Time / Total Time) × 100**
 
 **Goal:** Maximize CPU Utilization.
 
@@ -150,10 +147,7 @@ CPU\ Utilization =
 
 Throughput is the number of processes completed per unit of time.
 
-\[
-Throughput =
-\frac{Number\ of\ Completed\ Processes}{Total\ Time}
-\]
+**Throughput = Number of Completed Processes / Total Time**
 
 **Goal:** Maximize Throughput.
 
@@ -161,9 +155,7 @@ Throughput =
 
 Turnaround Time is the total time taken by a process from its arrival in the system until its completion.
 
-\[
-Turnaround\ Time = Completion\ Time - Arrival\ Time
-\]
+**Turnaround Time = Completion Time − Arrival Time**
 
 **Goal:** Minimize Turnaround Time.
 
@@ -173,9 +165,7 @@ Waiting Time is the total time a process spends waiting in the Ready Queue.
 
 For a simple single-CPU scheduling problem without additional blocking intervals:
 
-\[
-Waiting\ Time = Turnaround\ Time - Burst\ Time
-\]
+**Waiting Time = Turnaround Time − Burst Time**
 
 **Goal:** Minimize Waiting Time.
 
@@ -183,9 +173,7 @@ Waiting\ Time = Turnaround\ Time - Burst\ Time
 
 Response Time is the time between the arrival of a process and the first time it gets the CPU.
 
-\[
-Response\ Time = First\ Start\ Time - Arrival\ Time
-\]
+**Response Time = First Start Time − Arrival Time**
 
 **Goal:** Minimize Response Time.
 
@@ -301,9 +289,7 @@ P1 → P2 → P3
 
 **Step 4: Calculate Turnaround Time**
 
-\[
-TAT = CT - AT
-\]
+**TAT = CT - AT**
 
 | Process | CT | AT | TAT |
 |---|---:|---:|---:|
@@ -313,9 +299,7 @@ TAT = CT - AT
 
 **Step 5: Calculate Waiting Time**
 
-\[
-WT = TAT - BT
-\]
+**WT = TAT - BT**
 
 | Process | TAT | BT | WT |
 |---|---:|---:|---:|
@@ -325,23 +309,17 @@ WT = TAT - BT
 
 **Step 6: Average Waiting Time**
 
-\[
-Average\ WT = \frac{0+4+6}{3}
-\]
+Average WT = (0 + 4 + 6) / 3
 
-\[
-\boxed{Average\ WT = 3.33}
-\]
+Average WT = 3.33
+
 
 **Step 7: Average Turnaround Time**
 
-\[
-Average\ TAT = \frac{5+7+8}{3}
-\]
+Average TAT = (5 + 7 + 8) / 3
 
-\[
-\boxed{Average\ TAT = 6.67}
-\]
+Average TAT = 6.67
+
 
 ### 5.3 Advantages
 
@@ -421,9 +399,7 @@ P4 → P2 → P3 → P1
 
 **Step 4: Calculate Turnaround Time**
 
-\[
-TAT = CT - AT
-\]
+**TAT = CT − AT**
 
 | Process | CT | AT | TAT |
 |---|---:|---:|---:|
@@ -434,9 +410,7 @@ TAT = CT - AT
 
 **Step 5: Calculate Waiting Time**
 
-\[
-WT = TAT - BT
-\]
+**WT = TAT - BT**
 
 | Process | TAT | BT | WT |
 |---|---:|---:|---:|
@@ -447,23 +421,17 @@ WT = TAT - BT
 
 **Step 6: Average Waiting Time**
 
-\[
-Average\ WT = \frac{7+1+3+0}{4}
-\]
+**Average WT = (7 + 1 + 3 + 0) / 4**
 
-\[
-\boxed{Average\ WT = 2.75}
-\]
+**Average WT = 2.75**
+
 
 **Step 7: Average Turnaround Time**
 
-\[
-Average\ TAT = \frac{13+3+7+1}{4}
-\]
+Average TAT = (13 + 3 + 7 + 1) / 4
 
-\[
-\boxed{Average\ TAT = 6}
-\]
+Average TAT = 6
+
 
 ### 6.4 Advantages
 
@@ -537,9 +505,7 @@ Consider the following processes:
 
 **Step 4: Turnaround Time**
 
-\[
 TAT = CT - AT
-\]
 
 | Process | CT | AT | TAT |
 |---|---:|---:|---:|
@@ -550,9 +516,7 @@ TAT = CT - AT
 
 **Step 5: Waiting Time**
 
-\[
 WT = TAT - BT
-\]
 
 | Process | TAT | BT | WT |
 |---|---:|---:|---:|
@@ -563,23 +527,16 @@ WT = TAT - BT
 
 **Step 6: Average Waiting Time**
 
-\[
-Average\ WT = \frac{7+3+0+1}{4}
-\]
+Average WT = (7 + 3 + 0 + 1) / 4
 
-\[
-\boxed{Average\ WT = 2.75}
-\]
+Average WT = 2.75
+
 
 **Step 7: Average Turnaround Time**
 
-\[
-Average\ TAT = \frac{15+7+2+2}{4}
-\]
+Average TAT = (15 + 7 + 2 + 2) / 4
 
-\[
-\boxed{Average\ TAT = 6.5}
-\]
+Average TAT = 6.5
 
 **Note:** Tie-breaking rules can change the order of execution in scheduling problems. Always follow the rule specified in the question.
 
@@ -730,9 +687,7 @@ Time Quantum = 2 units.
 
 **Step 4: Turnaround Time**
 
-\[
 TAT = CT - AT
-\]
 
 | Process | CT | AT | TAT |
 |---|---:|---:|---:|
@@ -742,9 +697,7 @@ TAT = CT - AT
 
 **Step 5: Waiting Time**
 
-\[
 WT = TAT - BT
-\]
 
 | Process | TAT | BT | WT |
 |---|---:|---:|---:|
@@ -754,23 +707,17 @@ WT = TAT - BT
 
 **Step 6: Average Waiting Time**
 
-\[
-Average\ WT = \frac{6+6+4}{3}
-\]
+Average WT = (6 + 6 + 4) / 3
 
-\[
-\boxed{Average\ WT = 5.33}
-\]
+Average WT = 5.33
+
 
 **Step 7: Average Turnaround Time**
 
-\[
-Average\ TAT = \frac{11+10+6}{3}
-\]
+Average TAT = (11 + 10 + 6) / 3
 
-\[
-\boxed{Average\ TAT = 9}
-\]
+Average TAT = 9
+
 
 ### 9.4 Advantages
 
@@ -805,16 +752,11 @@ It selects the process having the highest Response Ratio.
 
 ### 10.1 Formula
 
-\[
-Response\ Ratio =
-\frac{Waiting\ Time + Burst\ Time}{Burst\ Time}
-\]
+Response Ratio = (Waiting Time + Burst Time) / Burst Time
 
 Or:
 
-\[
-Response\ Ratio = 1 + \frac{Waiting\ Time}{Burst\ Time}
-\]
+Response Ratio = 1 + (Waiting Time / Burst Time)
 
 ### 10.2 Working
 
@@ -836,21 +778,16 @@ Calculate response ratios:
 
 For P1:
 
-\[
-RR = \frac{4+4}{4}=2
-\]
+RR = (4 + 4) / 4 = 2
 
 For P2:
 
-\[
-RR = \frac{2+2}{2}=2
-\]
+RR = (2 + 2) / 2 = 2
 
 For P3:
 
-\[
-RR = \frac{6+3}{3}=3
-\]
+RR = (6 + 3) / 3 = 3
+
 
 Therefore, P3 is selected because it has the highest response ratio.
 
@@ -997,56 +934,35 @@ Multilevel Feedback Queue Scheduling is an advanced scheduling algorithm in whic
 
 ### 14.1 Turnaround Time
 
-\[
 TAT = CT - AT
-\]
 
 ### 14.2 Waiting Time
 
-\[
 WT = TAT - BT
-\]
 
 ### 14.3 Response Time
 
-\[
-RT = First\ Start\ Time - AT
-\]
+RT = First Start Time − AT
 
 ### 14.4 Average Waiting Time
 
-\[
-Average\ WT =
-\frac{\sum Waiting\ Time}{Number\ of\ Processes}
-\]
+Average WT = (Σ Waiting Time) / Number of Processes
 
 ### 14.5 Average Turnaround Time
 
-\[
-Average\ TAT =
-\frac{\sum Turnaround\ Time}{Number\ of\ Processes}
-\]
+Average TAT = (Σ Turnaround Time) / Number of Processes
 
 ### 14.6 CPU Utilization
 
-\[
-CPU\ Utilization =
-\frac{CPU\ Busy\ Time}{Total\ Time}\times100
-\]
+CPU Utilization = (CPU Busy Time / Total Time) × 100
 
 ### 14.7 Throughput
 
-\[
-Throughput =
-\frac{Number\ of\ Completed\ Processes}{Total\ Time}
-\]
+Throughput = Number of Completed Processes / Total Time
 
 ### 14.8 HRRN Response Ratio
 
-\[
-Response\ Ratio =
-\frac{Waiting\ Time + Burst\ Time}{Burst\ Time}
-\]
+Response Ratio = (Waiting Time + Burst Time) / Burst Time
 
 ---
 
