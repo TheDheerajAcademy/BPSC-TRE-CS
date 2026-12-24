@@ -770,10 +770,6 @@ Both conditions must be satisfied before temporarily considering the allocation.
 | Rollback | Return to a previous state. |
 
 
-## Conclusion
-
-Deadlock is an important operating system concept involving resource allocation and process synchronization. Understanding the four necessary conditions, Resource Allocation Graph, Banker's Algorithm, detection and recovery methods is essential for solving conceptual and numerical questions.
-
 ---
 
 **The Dheeraj Academy | Learn Concepts. Build Confidence. Achieve Success.** 
