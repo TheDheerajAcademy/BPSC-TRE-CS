@@ -716,19 +716,13 @@ A process is an independent program in execution, whereas a thread is the smalle
 
 ### 16.1 Degree of Multiprogramming
 
-\[
-Degree\ of\ Multiprogramming =
-\frac{\text{Number of Processes in Main Memory}}{1}
-\]
+**Degree of Multiprogramming = Number of Processes in Main Memory**
 
 In simple terms, it is the number of processes present in main memory.
 
 ### 16.2 CPU Utilization
 
-\[
-CPU\ Utilization =
-\frac{CPU\ Busy\ Time}{Total\ Time}\times100
-\]
+**CPU Utilization = (CPU Busy Time / Total Time) × 100**
 
 ### 16.3 Dispatch Latency
 
