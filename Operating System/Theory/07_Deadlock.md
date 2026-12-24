@@ -649,37 +649,27 @@ A cost-based selection or aging technique can help prevent starvation.
 
 ### 1. Need Matrix
 
-\[
 Need = Max - Allocation
-\]
 
 ### 2. Available Resources
 
 For each resource type:
 
-\[
-Available = Total\ Resources - Allocated\ Resources
-\]
+Available = Total Resources - Allocated Resources
 
 ### 3. Work Update in Banker's Algorithm
 
-\[
 Work = Work + Allocation[i]
-\]
 
 When process Pi finishes.
 
 ### 4. Resource Request Condition
 
-\[
-Request[i] \leq Need[i]
-\]
+Request[i] ≤ Need[i]
 
 and
 
-\[
-Request[i] \leq Available
-\]
+Request[i] ≤ Available
 
 Both conditions must be satisfied before temporarily considering the allocation.
 
