@@ -513,9 +513,7 @@ Work = [7, 5, 5] + [3, 0, 2]
 
 Therefore, one safe sequence is:
 
-\[
-P1 \rightarrow P3 \rightarrow P4 \rightarrow P0 \rightarrow P2
-\]
+P1 → P3 → P4 → P0 → P2
 
 **Conclusion:** The system is in a safe state.
 
