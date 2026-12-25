@@ -1073,12 +1073,7 @@ It helps maintain file system consistency after a crash or power failure.
 
 ### 1. Number of Blocks Required
 
-\[
-Number\ of\ Blocks =
-\left\lceil
-\frac{File\ Size}{Block\ Size}
-\right\rceil
-\]
+Number of Blocks = ⌈File Size / Block Size⌉
 
 ### Example
 
@@ -1086,43 +1081,27 @@ File Size = 10 KB
 
 Block Size = 4 KB
 
-\[
-Number\ of\ Blocks =
-\left\lceil\frac{10}{4}\right\rceil
-\]
+Number of Blocks = ⌈10 / 4⌉
 
-\[
-=\lceil2.5\rceil
-\]
+= ⌈2.5⌉
 
-\[
-\boxed{3\ Blocks}
-\]
+= 3 Blocks
 
 ### 2. Internal Fragmentation in Last Block
 
 For a file stored using fixed-size blocks:
 
-\[
-Internal\ Fragmentation =
-(Number\ of\ Blocks\times Block\ Size)-File\ Size
-\]
+Internal Fragmentation = (Number of Blocks × Block Size) − File Size
 
 Using the previous example:
 
-\[
-=(3\times4)-10
-\]
+= (3 × 4) − 10
 
-\[
-\boxed{2\ KB}
-\]
+= 2 KB
 
 ### 3. UNIX Permission Values
 
-\[
-Read=4,\quad Write=2,\quad Execute=1
-\]
+Read = 4, Write = 2, Execute = 1
 
 ### Common Linux Commands
 
