@@ -255,9 +255,7 @@ Demand paging affects system performance because handling a page fault takes muc
 
 The **Page Fault Rate (p)** is the probability that a memory reference causes a page fault.
 
-\[
-0 \leq p \leq 1
-\]
+0 ≤ p ≤ 1
 
 - If p = 0, no page faults occur.
 - If p = 1, every memory reference causes a page fault.
@@ -266,9 +264,7 @@ The **Page Fault Rate (p)** is the probability that a memory reference causes a 
 
 Effective Access Time is the average time required to access memory, considering both normal memory accesses and page faults.
 
-\[
-EAT=(1-p)\times ma+p\times pf
-\]
+EAT = (1 − p) × ma + p × pf
 
 Where:
 
@@ -287,29 +283,19 @@ Given:
 
 Convert milliseconds into nanoseconds:
 
-\[
-10ms=10,000,000ns
-\]
+10 ms = 10,000,000 ns
 
 Formula:
 
-\[
-EAT=(1-p)\times ma+p\times pf
-\]
+EAT = (1 − p) × ma + p × pf
 
 Substitute values:
 
-\[
-EAT=(1-0.001)\times100+0.001\times10,000,000
-\]
+EAT = (1 − 0.001) × 100 + 0.001 × 10,000,000
 
-\[
-EAT=99.9+10,000
-\]
+EAT = 99.9 + 10,000
 
-\[
-\boxed{EAT=10,099.9ns}
-\]
+EAT = 10,099.9 ns
 
 **Conclusion:** Even a small page fault rate can significantly increase effective memory access time because page fault handling is very expensive.
 
@@ -674,9 +660,7 @@ Example:
 
 If 100 frames are available for 5 processes:
 
-\[
-Frames\ per\ Process=\frac{100}{5}=20
-\]
+Frames per Process = 100 / 5 = 20
 
 Each process receives 20 frames.
 
@@ -684,16 +668,14 @@ Each process receives 20 frames.
 
 Frames are allocated according to the size of each process.
 
-\[
-a_i=\frac{s_i}{S}\times m
-\]
+aᵢ = (sᵢ / S) × m
 
 Where:
 
-- \(a_i\) = Frames allocated to process i
-- \(s_i\) = Size of process i
-- \(S\) = Total size of all processes
-- \(m\) = Total available frames
+- aᵢ = Frames allocated to process i
+- sᵢ = Size of process i
+- S = Total size of all processes
+- m = Total available frames
 
 #### 3. Priority Allocation
 
@@ -772,9 +754,7 @@ A working set is the set of pages that a process has referenced during a specifi
 
 It is represented as:
 
-\[
-WSS_i = Working\ Set\ Size\ of\ Process\ i
-\]
+WSSᵢ = Working Set Size of Process i
 
 ### Working Set Window
 
@@ -782,23 +762,17 @@ The working set window is the number of most recent memory references considered
 
 If a process has referenced pages 1, 2, 3 and 2 within the selected window:
 
-\[
-Working\ Set=\{1,2,3\}
-\]
+Working Set = {1, 2, 3}
 
 Therefore:
 
-\[
-WSS=3
-\]
+WSS = 3
 
 Repeated references to the same page are counted only once when calculating the number of distinct pages in the working set.
 
 ### Total Demand for Frames
 
-\[
-D=\sum_{i=1}^{n} WSS_i
-\]
+D = Σ WSSᵢ (i = 1 to n)
 
 Where:
 
@@ -901,9 +875,7 @@ Example: Executing instructions one after another.
 
 ### 1. Effective Access Time
 
-\[
-EAT=(1-p)\times ma+p\times pf
-\]
+EAT = (1 − p) × ma + p × pf
 
 Where:
 
@@ -913,31 +885,21 @@ Where:
 
 ### 2. Total Working Set Demand
 
-\[
-D=\sum_{i=1}^{n}WSS_i
-\]
+D = Σ WSSᵢ (i = 1 to n)
 
 ### 3. Proportional Frame Allocation
 
-\[
-a_i=\frac{s_i}{S}\times m
-\]
+aᵢ = (sᵢ / S) × m
 
 ### 4. Page Fault Rate
 
-\[
-p=\frac{Number\ of\ Page\ Faults}{Total\ Memory\ References}
-\]
+p = Number of Page Faults / Total Memory References
 
 ### 5. Page Hit Rate
 
-\[
-Hit\ Rate=\frac{Number\ of\ Page\ Hits}{Total\ Memory\ References}
-\]
+Hit Rate = Number of Page Hits / Total Memory References
 
-\[
-Hit\ Rate+Page\ Fault\ Rate=1
-\]
+Hit Rate + Page Fault Rate = 1
 
 ---
 
