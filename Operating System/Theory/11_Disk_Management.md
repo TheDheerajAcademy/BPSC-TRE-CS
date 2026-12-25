@@ -209,47 +209,27 @@ Initial Head Position = 53
 
 Head Movement:
 
-\[
 |53-98|=45
-\]
 
-\[
 |98-183|=85
-\]
 
-\[
 |183-37|=146
-\]
 
-\[
 |37-122|=85
-\]
 
-\[
 |122-14|=108
-\]
 
-\[
 |14-124|=110
-\]
 
-\[
 |124-65|=59
-\]
 
-\[
 |65-67|=2
-\]
 
 Total Head Movement:
 
-\[
 45+85+146+85+108+110+59+2
-\]
 
-\[
-\boxed{640\ cylinders}
-\]
+640 cylinders
 
 ### Advantages
 
@@ -297,13 +277,9 @@ One possible service order:
 
 Head Movement:
 
-\[
 12+2+30+23+84+24+2+59
-\]
 
-\[
-\boxed{236\ cylinders}
-\]
+236 cylinders
 
 ### Advantages
 
@@ -358,17 +334,11 @@ Service order:
 
 Total Head Movement:
 
-\[
 (199-53)+(199-14)
-\]
 
-\[
 146+185
-\]
 
-\[
-\boxed{331\ cylinders}
-\]
+331 cylinders
 
 ### Advantages
 
@@ -425,17 +395,11 @@ Service order:
 
 Total Head Movement:
 
-\[
 (199-53)+(199-0)+37
-\]
 
-\[
 146+199+37
-\]
 
-\[
-\boxed{382\ cylinders}
-\]
+382 cylinders
 
 ### Advantages
 
@@ -489,17 +453,11 @@ Service order:
 
 Total Head Movement:
 
-\[
 (183-53)+(183-14)
-\]
 
-\[
 130+169
-\]
 
-\[
-\boxed{299\ cylinders}
-\]
+299 cylinders
 
 ### Advantages
 
@@ -551,17 +509,11 @@ Service order:
 
 Total Head Movement:
 
-\[
 (183-53)+(183-14)+(37-14)
-\]
 
-\[
 130+169+23
-\]
 
-\[
-\boxed{322\ cylinders}
-\]
+322 cylinders
 
 ### Advantages
 
@@ -616,15 +568,11 @@ Total Head Movement:
 
 Total Head Movement is the sum of the absolute differences between consecutive head positions.
 
-\[
-Total\ Head\ Movement =
-\sum_{i=1}^{n}|H_i-H_{i-1}|
-\]
+Total Head Movement = Σ |Hᵢ − Hᵢ₋₁| (i = 1 to n)
 
 Where:
-
-- \(H_i\) = Current head position
-- \(H_{i-1}\) = Previous head position
+- Hᵢ = Current head position
+- Hᵢ₋₁ = Previous head position
 - n = Number of movements
 
 ### Example
@@ -635,17 +583,11 @@ Head Movement:
 50 → 80 → 120 → 90
 ```
 
-\[
 =|80-50|+|120-80|+|90-120|
-\]
 
-\[
 =30+40+30
-\]
 
-\[
-\boxed{100\ cylinders}
-\]
+100 cylinders
 
 **Important:** Always calculate the absolute difference between consecutive head positions.
 
@@ -655,10 +597,7 @@ Head Movement:
 
 Total disk transfer time can include seek time, rotational latency and data transfer time.
 
-\[
-Disk\ Access\ Time =
-Seek\ Time + Rotational\ Latency + Transfer\ Time
-\]
+Disk Access Time = Seek Time + Rotational Latency + Transfer Time
 
 ### Example
 
@@ -668,22 +607,15 @@ Given:
 - Average Rotational Latency = 4 ms
 - Transfer Time = 2 ms
 
-\[
-Disk\ Access\ Time=5+4+2
-\]
+Disk Access Time = 5 + 4 + 2
 
-\[
-\boxed{11\ ms}
-\]
+= 11 ms
 
 ### Transfer Time Calculation
 
 If the disk rotates at R RPM and transfers N sectors per rotation, then the time for transferring S sectors (assuming continuous transfer and no additional overhead) is:
 
-\[
-Transfer\ Time =
-\frac{S}{N}\times\frac{60}{R}
-\]
+Transfer Time = (S / N) × (60 / R)
 
 Where:
 
@@ -823,36 +755,24 @@ SSD stores data using flash memory and has no moving mechanical parts.
 
 ### 1. Disk Access Time
 
-\[
-Disk\ Access\ Time =
-Seek\ Time + Rotational\ Latency + Transfer\ Time
-\]
+Disk Access Time = Seek Time + Rotational Latency + Transfer Time
 
 ### 2. Rotation Time
 
-\[
-Rotation\ Time=\frac{60}{RPM}
-\]
+Rotation Time = 60 / RPM
 
 ### 3. Average Rotational Latency
 
-\[
-Average\ Rotational\ Latency=\frac{30}{RPM}
-\]
+Average Rotational Latency = 30 / RPM
 
 ### 4. Total Head Movement
 
-\[
-Total\ Head\ Movement =
-\sum_{i=1}^{n}|H_i-H_{i-1}|
-\]
+Total Head Movement = Σ |Hᵢ − Hᵢ₋₁| (i = 1 to n)
 
 ### 5. Disk Transfer Time
 
-\[
-Transfer\ Time =
-\frac{S}{N}\times\frac{60}{R}
-\]
+Transfer Time = (S / N) × (60 / R)
+
 
 ### 6. Average Seek Time
 
