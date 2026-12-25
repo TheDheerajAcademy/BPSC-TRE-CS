@@ -954,21 +954,6 @@ Average seek time is the average time required to move the disk head to the requ
 | Bad Block | Defective storage sector |
 | Sector Sparing | Replaces bad sector with spare sector |
 
-### Most Important Exam Points
-
-- **Seek Time:** Time to move the disk head to the required track.
-- **Rotational Latency:** Time to bring the required sector under the head.
-- **Average Rotational Latency:** Half of one complete rotation.
-- **FCFS:** Services requests in arrival order.
-- **SSTF:** Selects the nearest pending request.
-- **SCAN:** Also called the Elevator Algorithm.
-- **C-SCAN:** Services requests in one direction.
-- **LOOK:** Reverses at the last pending request.
-- **C-LOOK:** Circular version of LOOK.
-- **MBR:** Maximum four primary partition entries.
-- **GPT:** Modern partitioning scheme.
-- **SSD:** No mechanical seek time or rotational latency.
-
 ---
 
 **The Dheeraj Academy | Making Complex Concepts Simple!**
