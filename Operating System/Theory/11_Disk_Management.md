@@ -111,17 +111,11 @@ It is the additional time spent by the disk controller processing a request.
 
 ### Disk Access Time Formula
 
-\[
-Disk\ Access\ Time =
-Seek\ Time + Rotational\ Latency + Transfer\ Time
-\]
+Disk Access Time = Seek Time + Rotational Latency + Transfer Time 
 
 If controller overhead is included:
 
-\[
-Total\ Time =
-Seek + Rotational\ Latency + Transfer + Overhead
-\]
+Total Time = Seek + Rotational Latency + Transfer + Overhead 
 
 **Important:** Some exam questions define disk access time without controller overhead. Follow the formula specified in the question.
 
@@ -135,23 +129,15 @@ Rotational latency depends on the rotational speed of the disk, measured in RPM 
 
 For a disk rotating at a constant speed, average rotational latency is approximately half of one complete rotation.
 
-\[
-Average\ Rotational\ Latency =
-\frac{1}{2}\times Rotation\ Time
-\]
+Average Rotational Latency = (1 / 2) × Rotation Time
 
 ### Rotation Time
 
-\[
-Rotation\ Time = \frac{60}{RPM}\ seconds
-\]
+Rotation Time = 60 / RPM seconds
 
 Therefore:
 
-\[
-Average\ Rotational\ Latency =
-\frac{30}{RPM}\ seconds
-\]
+Average Rotational Latency = 30 / RPM seconds
 
 ### Example
 
@@ -161,17 +147,11 @@ Given:
 
 Average rotational latency:
 
-\[
-=\frac{30}{7200}
-\]
+= 30 / 7200
 
-\[
-=0.004167\ seconds
-\]
+= 0.004167 seconds
 
-\[
-=4.167\ ms
-\]
+= 4.167 ms
 
 <badge color="success">Important Formula</badge>
 
