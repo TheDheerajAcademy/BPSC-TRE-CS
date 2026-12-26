@@ -1,163 +1,189 @@
 **The Dheeraj Academy | C++ & OOPs | BPSC TRE 4.0**
 
-# Chapter-1: Introduction to C++
+# Chapter 1: Introduction to C++
 
 ## 1. Introduction to C++
 
 C++ is a general-purpose, high-level programming language developed by **Bjarne Stroustrup** at Bell Laboratories.
 
-It was developed as an extension of the C programming language and was initially called **C with Classes**.
+It was initially developed as an extension of the C programming language and was originally called **C with Classes**.
 
-Later, it was renamed C++ in 1983.
+Later, it was renamed C++.
 
-C++ supports both procedural programming and object-oriented programming.
+The name C++ indicates an improvement over C. In C, the increment operator `++` increases the value by one.
 
 ### Important Facts
 
-- Developer: Bjarne Stroustrup
-- Developed at: Bell Laboratories
-- Initial name: C with Classes
-- Renamed to C++: 1983
-- Programming paradigm: Multi-paradigm
-- Extension of: C language
-- File extension: `.cpp`
-- Standard input stream: `cin`
-- Standard output stream: `cout`
+| Feature | Information |
+|---|---|
+| Language | C++ |
+| Developed By | Bjarne Stroustrup |
+| Development Location | Bell Laboratories |
+| Initially Called | C with Classes |
+| First Appeared | 1980s |
+| Programming Paradigm | Multi-paradigm |
+| Extension | `.cpp` |
+| Standardization | ISO |
+| Based On | C programming language |
 
-### Why is C++ Called C++?
+### Why Is C++ Used?
 
-The `++` operator is an increment operator in C and C++.
+C++ is used in:
 
-Therefore, C++ represents an improved version of C.
+- Operating Systems.
+- Game Development.
+- Embedded Systems.
+- Desktop Applications.
+- Banking Software.
+- Database Systems.
+- Compilers.
+- System Programming.
+- Competitive Programming.
 
 ---
 
 ## 2. Features of C++
 
-C++ provides several features that make it useful for system software, application development and competitive programming.
+C++ provides several features that make it a powerful programming language.
 
-### Important Features
+### 1. Object-Oriented Programming
 
-**1. Object-Oriented Programming**
+C++ supports object-oriented programming concepts such as:
 
-C++ supports classes and objects.
+- Class
+- Object
+- Encapsulation
+- Abstraction
+- Inheritance
+- Polymorphism
 
-**2. Encapsulation**
+### 2. Platform Dependent
 
-It combines data and functions into a single unit called a class.
+A compiled C++ executable is generally platform-dependent. A program may need to be recompiled for a different operating system or processor architecture.
 
-**3. Data Abstraction**
+### 3. High Performance
 
-It hides unnecessary implementation details and exposes essential information.
+C++ provides high performance because it supports compiled code, direct memory manipulation and efficient resource management.
 
-**4. Inheritance**
+### 4. Rich Library Support
 
-It allows one class to acquire the properties and behaviours of another class.
+C++ provides the Standard Template Library (STL), which includes:
 
-**5. Polymorphism**
+- Containers
+- Algorithms
+- Iterators
+- Function objects
 
-It allows the same interface or function name to behave differently in different situations.
+### 5. Function Overloading
 
-**6. Function Overloading**
+C++ allows multiple functions to have the same name with different parameter lists.
 
-Multiple functions can have the same name with different parameter lists.
+Example:
 
-**7. Operator Overloading**
+```cpp
+int add(int a, int b)
+{
+    return a + b;
+}
 
-Operators can be given special meanings for user-defined types.
+float add(float a, float b)
+{
+    return a + b;
+}
+```
 
-**8. Dynamic Memory Allocation**
+### 6. Operator Overloading
 
-Memory can be allocated and released at runtime using `new` and `delete`.
+C++ allows operators to be redefined for user-defined types.
 
-**9. Portability**
+Example:
 
-C++ programs can be compiled on different platforms, subject to platform-specific dependencies.
+```cpp
+class Number
+{
+public:
+    int value;
+};
+```
 
-**10. Reusability**
+The `+` operator can be overloaded to add two objects of this class.
 
-Existing code can be reused through functions, classes, inheritance and templates.
+### 7. Dynamic Memory Allocation
 
-**11. Exception Handling**
+C++ supports dynamic memory allocation using:
 
-C++ supports handling runtime errors using `try`, `catch` and `throw`.
+- `new`
+- `delete`
 
-**12. Standard Template Library (STL)**
+### 8. Exception Handling
 
-STL provides ready-made containers, algorithms and iterators.
+C++ provides exception handling using:
 
-### Other Features
+- `try`
+- `catch`
+- `throw`
 
-- High performance
-- Rich library support
-- Strong type checking
-- Supports pointers
-- Supports references
-- Supports generic programming
-- Supports procedural programming
-- Supports object-oriented programming
+### 9. Reusability
+
+C++ supports code reusability through inheritance, functions, templates and libraries.
+
+### 10. Low-Level and High-Level Programming
+
+C++ supports both high-level programming features and low-level memory operations using pointers.
 
 ---
 
 ## 3. Difference Between C and C++
 
-C and C++ are related programming languages, but they have several differences.
+C is primarily a procedural programming language, whereas C++ supports procedural as well as object-oriented programming.
+
+### C vs C++
 
 | C | C++ |
 |---|---|
-| Procedural programming language | Multi-paradigm programming language |
-| Developed by Dennis Ritchie | Developed by Bjarne Stroustrup |
-| Developed at Bell Labs | Developed at Bell Labs |
+| Procedural-oriented language | Multi-paradigm language |
 | Does not support classes | Supports classes |
+| Does not support objects | Supports objects |
 | Does not support inheritance | Supports inheritance |
+| Does not support polymorphism as an OOP feature | Supports polymorphism |
 | Does not support function overloading | Supports function overloading |
 | Does not support operator overloading | Supports operator overloading |
-| Uses `printf()` and `scanf()` for common I/O | Uses `cout` and `cin` |
-| Does not have references as a language feature | Supports references |
+| Uses `printf()` and `scanf()` for standard I/O | Commonly uses `cout` and `cin` |
+| Uses `malloc()` and `free()` for dynamic memory allocation | Supports `new` and `delete` |
 | Does not have built-in exception handling | Supports exception handling |
-| Does not have templates | Supports templates |
-| Uses `malloc()` and `free()` for dynamic memory | Supports `new` and `delete` |
-| Uses structures mainly for grouping data | Structures can also contain member functions |
-| No namespaces | Supports namespaces |
+| Does not support reference variables | Supports reference variables |
+| Does not have namespaces | Supports namespaces |
+| Uses structures primarily for grouping data | Structures can have member functions and access control |
+| Does not support templates | Supports templates |
 
-### Important Points
-
-1. C is primarily procedural.
-2. C++ supports procedural and object-oriented programming.
-3. C++ supports function overloading.
-4. C++ supports operator overloading.
-5. C++ supports inheritance and polymorphism.
-6. C++ supports both pointers and references.
-
-**Exam Point:** C++ is not purely an object-oriented language because it also supports procedural programming.
+**Important Exam Point:** C++ is not purely an object-oriented language. It supports procedural, object-oriented and generic programming.
 
 ---
 
 ## 4. Structure of a C++ Program
 
-A C++ program generally contains the following parts:
+A C++ program generally consists of the following sections:
 
-1. Documentation section
-2. Preprocessor directives
-3. Namespace declaration
-4. Global declarations
-5. Class declarations (if required)
-6. `main()` function
-7. Program statements
-8. User-defined functions
+1. Documentation Section.
+2. Preprocessor Directive Section.
+3. Namespace Declaration.
+4. Global Declaration Section.
+5. Class Declaration Section.
+6. `main()` Function.
+7. User-Defined Function Section.
 
 ### Example of a C++ Program
 
 ```cpp
 // Documentation Section
 
-#include <iostream>
-using namespace std;
+#include <iostream>       // Header File
 
-// Main Function
-int main()
+using namespace std;      // Namespace Declaration
+
+int main()                // Main Function
 {
-    cout << "Hello, World!";
+    cout << "Hello World";
 
     return 0;
 }
@@ -165,76 +191,52 @@ int main()
 
 ### Explanation
 
-| Statement | Purpose |
+| Statement | Meaning |
 |---|---|
-| `// Documentation Section` | Comment |
-| `#include <iostream>` | Includes input/output stream declarations |
-| `using namespace std;` | Allows names from `std` to be used without prefix |
-| `int main()` | Main function |
-| `{ }` | Defines a block |
+| `// Documentation Section` | Contains comments |
+| `#include <iostream>` | Includes input/output library declarations |
+| `using namespace std;` | Allows names from standard namespace to be used without `std::` |
+| `int main()` | Starting point of program execution |
+| `{ }` | Defines the body of the function |
 | `cout` | Displays output |
-| `return 0;` | Indicates successful program termination |
-
-### Output
-
-```text
-Hello, World!
-```
+| `return 0` | Indicates successful program termination |
 
 ### Important Points
 
-- Execution of a standard hosted C++ program begins at `main()`.
-- `main()` generally returns an integer.
+- Execution of a hosted C++ program begins from `main()`.
+- `main()` returns an integer in the standard hosted C++ program form.
 - `return 0` indicates successful termination.
-- Statements generally end with a semicolon (`;`).
+- Every statement generally ends with a semicolon (`;`).
 - C++ is case-sensitive.
-- `Main`, `MAIN` and `main` are different identifiers.
 
-### Another Example
+Example:
 
 ```cpp
-#include <iostream>
-using namespace std;
-
-int main()
-{
-    int a = 10;
-    int b = 20;
-
-    int sum = a + b;
-
-    cout << "Sum = " << sum;
-
-    return 0;
-}
+int age;
+int Age;
 ```
 
-Output:
-
-```text
-Sum = 30
-```
+Here, `age` and `Age` are two different identifiers.
 
 ---
 
 ## 5. Tokens in C++
 
-A token is the smallest individual unit of a C++ program that has meaning to the compiler.
+A **Token** is the smallest individual unit of a C++ program that has meaning to the compiler.
 
-### Types of Tokens
+C++ tokens are classified into six main categories:
 
-C++ tokens are commonly classified into the following categories:
-
-1. Keywords
-2. Identifiers
-3. Constants / Literals
-4. Operators
-5. Punctuators / Separators
+1. Keywords.
+2. Identifiers.
+3. Constants or Literals.
+4. Strings.
+5. Operators.
+6. Punctuators or Separators.
 
 ### Example
 
 ```cpp
-int a = 10;
+int age = 20;
 ```
 
 Tokens:
@@ -242,94 +244,121 @@ Tokens:
 | Token | Category |
 |---|---|
 | `int` | Keyword |
-| `a` | Identifier |
+| `age` | Identifier |
 | `=` | Operator |
-| `10` | Integer literal |
+| `20` | Integer Literal |
 | `;` | Punctuator |
 
 ---
 
 ## 6. Keywords in C++
 
-Keywords are reserved words that have predefined meanings in the C++ language.
+A **Keyword** is a reserved word that has a predefined meaning in the C++ language.
 
-They cannot be used as ordinary identifiers.
+Keywords cannot be used as ordinary identifiers.
 
-### Examples of C++ Keywords
+Examples:
+
+```cpp
+int
+float
+double
+char
+if
+else
+while
+for
+class
+public
+private
+return
+void
+new
+delete
+try
+catch
+throw
+```
+
+### Important C++ Keywords
 
 | Category | Keywords |
 |---|---|
 | Data Types | `int`, `char`, `float`, `double`, `void`, `bool` |
 | Decision Making | `if`, `else`, `switch`, `case`, `default` |
 | Loops | `for`, `while`, `do`, `break`, `continue` |
-| Class and Objects | `class`, `public`, `private`, `protected`, `this` |
-| Inheritance | `virtual`, `friend`, `public`, `protected`, `private` |
-| Access and Storage | `static`, `extern`, `auto`, `register`, `mutable` |
+| OOP | `class`, `public`, `private`, `protected`, `virtual`, `friend` |
+| Access and Objects | `this`, `new`, `delete`, `sizeof` |
 | Exception Handling | `try`, `catch`, `throw` |
-| Type Conversion | `const_cast`, `static_cast`, `dynamic_cast`, `reinterpret_cast` |
-| Memory Management | `new`, `delete` |
-| Other | `return`, `sizeof`, `namespace`, `using`, `template` |
+| Other | `return`, `const`, `static`, `inline`, `typedef`, `namespace` |
 
-### Important Points
+### Important Facts
 
-- Keywords have predefined meanings.
+- Keywords are reserved words.
 - Keywords cannot be used as variable names.
-- `int`, `class`, `return` and `while` are keywords.
-- `main`, `sum` and `total` are not keywords.
+- C++ is case-sensitive.
+- `int` is a keyword, but `Int` is not the same keyword.
+- Modern C++ standards have more keywords than older versions.
 
-**Exam Point:** The C++ keyword set has expanded across language standards. Avoid memorizing an outdated fixed keyword count unless a question specifies a particular standard.
+**Exam Tip:** `main`, `cout`, `cin` and `endl` are not C++ keywords.
 
 ---
 
-## 7. Identifiers
+## 7. Identifiers in C++
 
-Identifiers are names given to program elements such as variables, functions, classes and objects.
+An **Identifier** is the name given to a variable, function, class, object, array or other user-defined entity.
 
-### Rules for Identifiers
+Example:
+
+```cpp
+int age = 25;
+```
+
+Here, `age` is an identifier.
+
+### Rules for Naming Identifiers
 
 1. An identifier can contain letters, digits and underscores.
 2. It must not begin with a digit.
 3. It cannot contain spaces.
-4. It cannot be a C++ keyword.
-5. C++ identifiers are case-sensitive.
-6. Special characters such as `@`, `#` and `%` are not permitted in ordinary identifiers.
-7. An underscore can be used at the beginning of an identifier, but some underscore naming patterns are reserved for the implementation.
+4. It cannot be a keyword.
+5. It is case-sensitive.
+6. Special characters such as `@`, `#` and `%` are not allowed in ordinary identifiers.
 
-### Valid Identifiers
+### Valid and Invalid Identifiers
 
-```cpp
-int age;
-int total_marks;
-int student1;
-int _value;
-```
+| Identifier | Valid / Invalid | Reason |
+|---|---|---|
+| `age` | Valid | Contains letters |
+| `_value` | Valid | Begins with underscore |
+| `student1` | Valid | Digit is allowed after first character |
+| `total_marks` | Valid | Underscore is allowed |
+| `1student` | Invalid | Begins with digit |
+| `total marks` | Invalid | Contains space |
+| `float` | Invalid | Keyword |
+| `total@` | Invalid | Contains special character |
 
-### Invalid Identifiers
-
-```cpp
-int 1student;     // Starts with a digit
-int total marks;  // Contains a space
-int class;        // Keyword
-int total@marks;  // Contains an invalid character
-```
-
-### Case Sensitivity
-
-```cpp
-int age = 20;
-int Age = 25;
-int AGE = 30;
-```
-
-All three are different identifiers.
-
-**Exam Point:** C++ is a case-sensitive language.
+**Important:** Names beginning with underscores have certain reserved-use restrictions in C++. For ordinary user-defined names, prefer meaningful names that do not begin with underscores.
 
 ---
 
-## 8. Constants in C++
+## 8. Constants and Literals
 
-A constant is a value that does not change during program execution.
+A **Constant** is a value that does not change during program execution.
+
+A **Literal** is a fixed value written directly in the source code.
+
+Example:
+
+```cpp
+const int MAX = 100;
+```
+
+Here:
+
+- `const` makes the variable read-only after initialization.
+- `MAX` is the constant variable.
+- `100` is an integer literal.
 
 ### Types of Constants
 
@@ -346,27 +375,27 @@ A constant is a value that does not change during program execution.
 ```cpp
 10.5
 3.14
--5.75
+-2.75
 ```
 
 **3. Character Constant**
 
-A character constant is written inside single quotation marks.
-
 ```cpp
 'A'
-'B'
-'5'
+'b'
+'9'
 ```
 
-**4. String Literal**
+Character literals are written inside single quotation marks.
 
-A string literal is written inside double quotation marks.
+**4. String Literal**
 
 ```cpp
 "Hello"
 "Computer Science"
 ```
+
+String literals are written inside double quotation marks.
 
 **5. Boolean Constant**
 
@@ -375,176 +404,123 @@ true
 false
 ```
 
-**6. Null Pointer Constant**
+### Constant Variable Using const
 
 ```cpp
-nullptr
+const int age = 25;
 ```
 
-`nullptr` represents a null pointer value in modern C++.
+The value of `age` cannot be modified through ordinary assignment.
 
-### Using const Keyword
+### Constant vs Variable
 
-The `const` keyword is used to declare an object whose value cannot be modified through that object after initialization.
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int main()
-{
-    const int MAX = 100;
-
-    cout << MAX;
-
-    return 0;
-}
-```
-
-Output:
-
-```text
-100
-```
-
-The following statement is invalid:
-
-```cpp
-MAX = 200;
-```
-
-### const vs #define
-
-| const | #define |
+| Constant | Variable |
 |---|---|
-| Used for defining constant objects | Used for defining macros |
-| Handled by compiler | Handled by preprocessor |
-| Has a data type | Does not have a C++ object type |
-| Follows scope rules | Macro replacement is not governed by ordinary block scope |
-| Can be checked by type system | Textual substitution |
-
-Example:
-
-```cpp
-const int x = 10;
-
-#define MAX 100
-```
-
-**Exam Point:** `const` is a C++ keyword, whereas `#define` is a preprocessor directive.
+| Value is fixed | Value can change |
+| `const` can be used to declare a constant variable | Declared without `const` for a modifiable variable |
+| Cannot be modified after initialization | Can be modified |
+| Example: `const int x = 10;` | Example: `int x = 10;` |
 
 ---
 
 ## 9. Variables in C++
 
-A variable is a named memory location used to store data.
+A **Variable** is a named memory location used to store data.
 
-The value of a variable can change during program execution, subject to its type and qualifiers.
-
-### Syntax
-
-```cpp
-data_type variable_name;
-```
-
-### Example
+Example:
 
 ```cpp
 int age = 25;
-float salary = 25000.50;
-char grade = 'A';
 ```
+
+Here:
+
+- `int` = Data type.
+- `age` = Variable name.
+- `25` = Initial value.
 
 ### Variable Declaration
 
+Declaration specifies the variable's name and type.
+
 ```cpp
-int a;
+int age;
 ```
 
 ### Variable Initialization
 
+Initialization assigns an initial value to a variable.
+
 ```cpp
-int a = 10;
+int age = 25;
 ```
 
 ### Multiple Variable Declaration
 
 ```cpp
+int a, b, c;
+```
+
+### Multiple Variable Initialization
+
+```cpp
 int a = 10, b = 20, c = 30;
 ```
 
-### Types of Variables by Scope / Storage
+### Types of Variables Based on Scope
 
 | Type | Description |
 |---|---|
 | Local Variable | Declared inside a function or block |
 | Global Variable | Declared outside all functions |
 | Static Local Variable | Retains its value between function calls |
-| Member Variable | Declared inside a class |
-| Instance Variable | Common informal name for non-static object data member |
+| Instance Member | Belongs to an object |
+| Static Data Member | Shared by all objects of a class |
 
-Example:
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int globalVar = 100;
-
-int main()
-{
-    int localVar = 50;
-
-    cout << globalVar << endl;
-    cout << localVar;
-
-    return 0;
-}
-```
-
-Output:
-
-```text
-100
-50
-```
+Detailed discussion of scope, lifetime and storage duration will be covered in Chapter 2 and Chapter 5.
 
 ---
 
 ## 10. Data Types in C++
 
-A data type specifies the kind of value a variable can store.
+A Data Type specifies the type of data a variable can store.
 
-C++ data types are commonly classified into three categories:
+C++ data types are broadly classified into:
 
-1. Fundamental / Built-in Data Types
-2. Derived Data Types
-3. User-Defined Data Types
+1. Fundamental Data Types.
+2. Derived Data Types.
+3. User-Defined Data Types.
 
 ### 10.1 Fundamental Data Types
 
-| Data Type | Purpose |
-|---|---|
-| `int` | Integer values |
-| `char` | Character values |
-| `float` | Single-precision floating-point values |
-| `double` | Double-precision floating-point values |
-| `bool` | Boolean values |
-| `void` | Represents absence of a value |
-| `wchar_t` | Wide character type |
+Fundamental data types are built into the C++ language.
 
-Modern C++ also provides character types such as `char8_t`, `char16_t` and `char32_t`.
+| Data Type | Description | Example |
+|---|---|---|
+| `int` | Integer values | `int age = 20;` |
+| `char` | Character values | `char ch = 'A';` |
+| `float` | Single-precision floating-point | `float x = 10.5f;` |
+| `double` | Double-precision floating-point | `double y = 20.55;` |
+| `bool` | Boolean values | `bool flag = true;` |
+| `void` | No value / no type | `void display();` |
+| `wchar_t` | Wide character type | `wchar_t ch = L'A';` |
+| `char16_t` | UTF-16 code unit type | `char16_t ch = u'A';` |
+| `char32_t` | UTF-32 code unit type | `char32_t ch = U'A';` |
+
+**Important:** The exact size of fundamental data types is implementation-dependent, except for certain minimum size and representation requirements defined by the C++ standard.
 
 ### 10.2 Derived Data Types
 
-Derived types are created from other types.
+Derived data types are formed from other types.
 
 Examples:
 
-- Array
-- Pointer
-- Reference
-- Function
+- Array.
+- Pointer.
+- Reference.
+- Function.
+
+Example:
 
 ```cpp
 int arr[5];
@@ -554,78 +530,149 @@ int &ref = arr[0];
 
 ### 10.3 User-Defined Data Types
 
-User-defined types are created by programmers.
+User-defined data types are created by programmers.
 
 Examples:
 
-- Class
-- Structure
-- Union
-- Enumeration
-- Type alias
+- Class.
+- Structure.
+- Union.
+- Enumeration.
+
+Example:
 
 ```cpp
 class Student
 {
+public:
+    int roll;
 };
 
 struct Employee
 {
+    int id;
 };
 
-union Data
+enum Day
 {
-    int x;
-    float y;
-};
-
-enum Color
-{
-    RED, GREEN, BLUE
+    MONDAY, TUESDAY, WEDNESDAY
 };
 ```
 
 ### Classification Diagram
 
 ```text
-                 C++ Data Types
+                 C++ DATA TYPES
                        |
-        -------------------------------
-        |              |              |
-    Fundamental     Derived      User-Defined
-        |              |              |
-    int, char       Array          Class
-    float           Pointer        Structure
-    double          Reference      Union
-    bool            Function       Enumeration
-    void
+          +------------+------------+
+          |            |            |
+          v            v            v
+     Fundamental    Derived     User-Defined
+          |            |            |
+      +---+---+    +---+---+    +----+----+
+      |   |   |    |   |   |    |    |    |
+     int char float Array Pointer Class Struct
+     bool double    Reference   Union Enum
+     void
 ```
 
 ---
 
-## 11. Size of Fundamental Data Types
+## 11. Type Modifiers in C++
 
-The size of a data type depends on the compiler, platform and implementation.
+Type Modifiers modify the properties of certain fundamental data types.
 
-The C++ standard specifies minimum ranges and relationships for several types, but it does not require every implementation to use the same size.
+The four commonly used type modifiers are:
 
-Common sizes on many modern systems:
+1. `signed`
+2. `unsigned`
+3. `short`
+4. `long`
 
-| Data Type | Common Size |
-|---|---:|
-| `char` | 1 byte |
-| `bool` | 1 byte |
-| `short int` | 2 bytes |
-| `int` | 4 bytes |
-| `long int` | 4 or 8 bytes |
-| `long long int` | 8 bytes |
-| `float` | 4 bytes |
-| `double` | 8 bytes |
-| `long double` | 8, 12 or 16 bytes |
+### 11.1 signed
 
-### sizeof Operator
+The `signed` modifier allows a type to represent negative and positive values.
 
-The `sizeof` operator returns the size of an object or type in bytes.
+Example:
+
+```cpp
+signed int x = -10;
+```
+
+### 11.2 unsigned
+
+The `unsigned` modifier represents non-negative values.
+
+Example:
+
+```cpp
+unsigned int x = 100;
+```
+
+### 11.3 short
+
+The `short` modifier provides a shorter integer type.
+
+Example:
+
+```cpp
+short int x = 10;
+```
+
+### 11.4 long
+
+The `long` modifier provides a longer integer type or a longer floating-point type when used with `double`.
+
+Example:
+
+```cpp
+long int x = 100000;
+long long int y = 123456789;
+long double z = 12.345;
+```
+
+### Common Combinations
+
+```cpp
+short int
+unsigned int
+signed int
+long int
+long long int
+unsigned long int
+unsigned long long int
+long double
+```
+
+### Type Modifier Summary
+
+| Modifier | Purpose |
+|---|---|
+| `signed` | Allows negative and positive values |
+| `unsigned` | Represents non-negative values |
+| `short` | Short integer type |
+| `long` | Long integer or floating-point type |
+
+### Important Exam Facts
+
+- `unsigned int` cannot represent negative values.
+- `signed int` can represent negative values.
+- `long long int` is an integer type with at least 64 bits.
+- `short int` has at least 16 bits.
+- `sizeof(char)` is always 1 byte.
+- A byte is the size of a C++ byte, which is defined as the size of `char`; it is not necessarily 8 bits on every implementation.
+
+---
+
+## 12. sizeof Operator
+
+The `sizeof` operator returns the size of a type or object in bytes.
+
+Syntax:
+
+```cpp
+sizeof(data_type);
+```
 
 Example:
 
@@ -635,98 +682,47 @@ using namespace std;
 
 int main()
 {
-    cout << sizeof(int) << endl;
-    cout << sizeof(char) << endl;
-    cout << sizeof(double);
-
+    cout << sizeof(int);
     return 0;
 }
 ```
 
-Output on a common implementation:
-
-```text
-4
-1
-8
-```
-
-**Important:** These output values are implementation-dependent.
-
----
-
-## 12. Type Modifiers in C++
-
-Type modifiers change the range or characteristics of certain fundamental data types.
-
-### Main Type Modifiers
-
-1. `signed`
-2. `unsigned`
-3. `short`
-4. `long`
-
 ### Examples
 
 ```cpp
-short int a;
-long int b;
-long long int c;
-unsigned int d;
-signed int e;
-long double f;
+sizeof(char)
+sizeof(int)
+sizeof(float)
+sizeof(double)
 ```
 
-### Type Modifier Table
+### Important Points
 
-| Type | Meaning |
-|---|---|
-| `short int` | Short integer type |
-| `long int` | Long integer type |
-| `long long int` | Extended integer type |
-| `unsigned int` | Non-negative integer type |
-| `signed int` | Signed integer type |
-| `long double` | Extended floating-point type |
-
-### Signed vs Unsigned
-
-| Signed | Unsigned |
-|---|---|
-| Represents negative and positive values | Represents non-negative values |
-| Uses a sign representation | Does not represent negative values |
-| Example: `signed int` | Example: `unsigned int` |
-
-For an n-bit unsigned integer:
-
-Range = 0 to (2^n - 1)
-
-For a typical n-bit signed two's-complement integer:
-
-Range = -2^(n-1) to (2^(n-1) - 1)
-
-Example for an 8-bit type:
-
-- Unsigned range: 0 to 255
-- Signed two's-complement range: -128 to 127
-
-**Exam Point:** `unsigned` increases the positive range compared with a same-width signed integer type.
+- `sizeof` is an operator, not a function.
+- It returns a value of type `size_t`.
+- `sizeof(char)` is always 1.
+- The exact size of `int`, `float` and `double` can vary by implementation.
+- `sizeof` can be applied to data types, variables and expressions.
 
 ---
 
 ## 13. Type Conversion in C++
 
-Type conversion means converting a value from one data type to another.
+Type Conversion means converting a value from one data type to another.
 
-There are two major categories:
+It is mainly classified into:
 
-1. Implicit Type Conversion
-2. Explicit Type Conversion
+1. Implicit Type Conversion.
+2. Explicit Type Conversion.
 
 ### 13.1 Implicit Type Conversion
 
-Implicit conversion is performed automatically by the compiler.
+Implicit Type Conversion is automatically performed by the compiler.
 
-It is also known as automatic type conversion.
+It is also called:
+
+- Automatic Type Conversion.
+- Type Promotion (in applicable cases).
 
 Example:
 
@@ -737,7 +733,7 @@ using namespace std;
 int main()
 {
     int a = 10;
-    double b = a;
+    float b = a;
 
     cout << b;
 
@@ -751,82 +747,129 @@ Output:
 10
 ```
 
-Here, the integer value is converted into a double value.
+Here, the integer value is automatically converted into a floating-point value.
 
-### Example of Implicit Conversion
+### Common Conversion Direction
 
-```cpp
-int a = 10;
-float b = 5.5;
-
-float result = a + b;
+```text
+bool → char → int → long → long long
+                         |
+                         v
+                       float
+                         |
+                         v
+                       double
+                         |
+                         v
+                    long double
 ```
 
-The integer value is converted to floating-point type during the arithmetic operation.
+**Note:** This is a simplified illustration, not a universal conversion ranking. Actual conversion rules depend on the types involved and the C++ standard's conversion rules.
 
 ### 13.2 Explicit Type Conversion
 
-Explicit conversion is performed by the programmer.
+Explicit Type Conversion is performed deliberately by the programmer.
 
-It is also called type casting.
+It is also called Type Casting.
 
-Example using C-style casting:
+Example:
 
 ```cpp
-double x = 10.75;
+#include <iostream>
+using namespace std;
 
-int y = (int)x;
+int main()
+{
+    float x = 10.75;
+
+    int y = (int)x;
+
+    cout << y;
+
+    return 0;
+}
 ```
 
-Output value:
+Output:
 
 ```text
 10
 ```
 
-The fractional part is discarded.
+The fractional part is discarded when converting this floating-point value to an integer.
 
-### C++ Functional-Style Cast
+### C++ Casting Operators
 
-```cpp
-double x = 10.75;
+C++ provides four named casting operators:
 
-int y = int(x);
-```
+**1. static_cast**
 
-### C++ Named Casts
-
-| Cast | Purpose |
-|---|---|
-| `static_cast` | Performs well-defined compile-time conversions |
-| `dynamic_cast` | Performs checked conversions in polymorphic class hierarchies |
-| `const_cast` | Adds or removes cv-qualification |
-| `reinterpret_cast` | Performs low-level reinterpretation of types |
+Used for conversions that are checked according to compile-time type rules.
 
 Example:
 
 ```cpp
-double x = 10.75;
-
+float x = 10.5;
 int y = static_cast<int>(x);
 ```
 
-### Implicit vs Explicit Conversion
+**2. dynamic_cast**
 
-| Implicit Conversion | Explicit Conversion |
+Used mainly for safe runtime conversion within polymorphic class hierarchies.
+
+Example:
+
+```cpp
+Derived* d = dynamic_cast<Derived*>(basePtr);
+```
+
+**3. const_cast**
+
+Used to add or remove `const` or `volatile` qualifiers.
+
+Example:
+
+```cpp
+const int x = 10;
+int* p = const_cast<int*>(&x);
+```
+
+Modifying an object that was originally declared `const` through such a pointer causes undefined behavior.
+
+**4. reinterpret_cast**
+
+Used for low-level reinterpretation between certain types of pointers or pointer-related types.
+
+Example:
+
+```cpp
+long long address = reinterpret_cast<long long>(ptr);
+```
+
+This particular conversion is platform-dependent and may not be valid on every implementation. Use only when the required low-level conversion is supported.
+
+### C-Style Cast vs C++ Cast
+
+| C-Style Cast | C++ Named Cast |
 |---|---|
-| Performed automatically | Performed by programmer |
-| No cast syntax is required | Cast syntax is required |
-| Also called automatic conversion | Also called type casting |
-| Example: `double x = 10;` | Example: `int x = static_cast<int>(10.5);` |
+| `(int)x` | `static_cast<int>(x)` |
+| Traditional casting style | Explicit named casting style |
+| Less descriptive | Clearly indicates the conversion category |
+| Used in C and C++ | Specific to C++ |
 
-**Exam Point:** Converting a floating-point value to an integer discards the fractional part; it does not round to the nearest integer.
+### Type Conversion vs Type Casting
+
+| Type Conversion | Type Casting |
+|---|---|
+| General process of converting one type to another | Explicit conversion requested by programmer |
+| May be implicit or explicit | Explicit |
+| Can be performed automatically | Written by programmer |
 
 ---
 
 ## 14. Operators in C++
 
-An operator is a symbol that performs an operation on one or more operands.
+An **Operator** is a symbol that performs an operation on one or more operands.
 
 Example:
 
@@ -835,53 +878,46 @@ int c = a + b;
 ```
 
 Here:
-- `a` and `b` are operands.
-- `+` is an operator.
+
+- `+` = Operator.
+- `a` and `b` = Operands.
 
 ### Types of Operators in C++
 
-1. Arithmetic Operators
-2. Relational Operators
-3. Logical Operators
-4. Assignment Operators
-5. Increment and Decrement Operators
-6. Bitwise Operators
-7. Conditional Operator
-8. Special Operators
+1. Arithmetic Operators.
+2. Relational Operators.
+3. Logical Operators.
+4. Assignment Operators.
+5. Increment and Decrement Operators.
+6. Bitwise Operators.
+7. Conditional Operator.
+8. Special Operators.
 
 ---
 
 ## 15. Arithmetic Operators
 
-Arithmetic operators are used to perform mathematical operations.
+Arithmetic operators perform mathematical operations.
 
-| Operator | Name | Example |
+| Operator | Meaning | Example |
 |---|---|---|
 | `+` | Addition | `a + b` |
 | `-` | Subtraction | `a - b` |
 | `*` | Multiplication | `a * b` |
 | `/` | Division | `a / b` |
-| `%` | Modulus | `a % b` |
+| `%` | Modulus (remainder) | `a % b` |
 
 ### Example
 
 ```cpp
-#include <iostream>
-using namespace std;
+int a = 10;
+int b = 3;
 
-int main()
-{
-    int a = 10;
-    int b = 3;
-
-    cout << a + b << endl;
-    cout << a - b << endl;
-    cout << a * b << endl;
-    cout << a / b << endl;
-    cout << a % b << endl;
-
-    return 0;
-}
+cout << a + b << endl;
+cout << a - b << endl;
+cout << a * b << endl;
+cout << a / b << endl;
+cout << a % b << endl;
 ```
 
 Output:
@@ -896,16 +932,18 @@ Output:
 
 ### Important Points
 
+- `%` returns the remainder for integral operands.
 - Integer division discards the fractional part.
-- Modulus `%` returns the remainder for integral operands.
-- Division by zero is invalid for integer division.
-- The `%` operator is used with integral operands.
+- Division by zero is invalid for integer arithmetic.
+- The `%` operator cannot be applied to floating-point operands using the built-in arithmetic operator.
 
 ---
 
 ## 16. Relational Operators
 
-Relational operators compare two values and return a Boolean result.
+Relational operators compare two values.
+
+They return a Boolean result: `true` or `false`.
 
 | Operator | Meaning |
 |---|---|
@@ -931,15 +969,20 @@ Output:
 1
 ```
 
-In a normal stream output, `1` represents true and `0` represents false unless Boolean formatting is changed.
+By default, `bool` values are commonly displayed as:
+
+- `true` → `1`
+- `false` → `0`
+
+Using `boolalpha` displays the words `true` and `false`.
 
 ---
 
 ## 17. Logical Operators
 
-Logical operators are used to combine or reverse Boolean conditions.
+Logical operators are used to combine or reverse conditions.
 
-| Operator | Name | Meaning |
+| Operator | Meaning | Description |
 |---|---|---|
 | `&&` | Logical AND | True when both conditions are true |
 | `||` | Logical OR | True when at least one condition is true |
@@ -954,7 +997,7 @@ Logical operators are used to combine or reverse Boolean conditions.
 | 1 | 0 | 0 | 1 |
 | 1 | 1 | 1 | 1 |
 
-### NOT Operator
+### NOT Truth Table
 
 | A | !A |
 |---|---|
@@ -977,7 +1020,7 @@ Output:
 
 ### Short-Circuit Evaluation
 
-C++ supports short-circuit evaluation for built-in logical operators.
+C++ uses short-circuit evaluation for built-in logical AND and OR operators.
 
 **Logical AND (`&&`):**
 
@@ -1004,78 +1047,113 @@ The second condition is not evaluated because the first condition is false.
 
 ## 18. Assignment Operators
 
-Assignment operators are used to assign values to variables.
+Assignment operators assign values to variables.
 
 | Operator | Example | Equivalent Expression |
 |---|---|---|
-| `=` | `a = 5` | Assign 5 to a |
+| `=` | `a = 10` | Assign 10 to a |
 | `+=` | `a += 5` | `a = a + 5` |
 | `-=` | `a -= 5` | `a = a - 5` |
 | `*=` | `a *= 5` | `a = a * 5` |
 | `/=` | `a /= 5` | `a = a / 5` |
 | `%=` | `a %= 5` | `a = a % 5` |
-
-Example:
-
-```cpp
-int a = 10;
-
-a += 5;
-
-cout << a;
-```
-
-Output:
-
-```text
-15
-```
-
-**Exam Point:** The assignment operator `=` and equality operator `==` are different.
+| `&=` | `a &= 5` | `a = a & 5` |
+| `|=` | `a |= 5` | `a = a | 5` |
+| `^=` | `a ^= 5` | `a = a ^ 5` |
+| `<<=` | `a <<= 1` | `a = a << 1` |
+| `>>=` | `a >>= 1` | `a = a >> 1` |
 
 ---
 
 ## 19. Increment and Decrement Operators
 
-Increment and decrement operators increase or decrease the value of a variable by one.
+These operators increase or decrease a variable by one.
 
 ### Increment Operator (++)
 
 ```cpp
-int a = 10;
-
+int a = 5;
 a++;
-
-cout << a;
 ```
 
-Output:
+Now:
 
 ```text
-11
+a = 6
 ```
 
 ### Decrement Operator (--)
 
 ```cpp
-int a = 10;
-
+int a = 5;
 a--;
+```
 
-cout << a;
+Now:
+
+```text
+a = 4
+```
+
+### Types of Increment
+
+**1. Pre-Increment**
+
+```cpp
+++a;
+```
+
+The value is incremented before it is used in the surrounding expression.
+
+**2. Post-Increment**
+
+```cpp
+a++;
+```
+
+The original value is produced by the expression before the increment takes effect.
+
+### Example
+
+```cpp
+int a = 5;
+
+cout << ++a << endl;
 ```
 
 Output:
 
 ```text
-9
+6
+```
+
+Another example:
+
+```cpp
+int a = 5;
+
+cout << a++ << endl;
+cout << a << endl;
+```
+
+Output:
+
+```text
+5
+6
 ```
 
 ### Pre-Increment vs Post-Increment
 
-**Pre-Increment:**
+| Pre-Increment | Post-Increment |
+|---|---|
+| `++a` | `a++` |
+| Increments before producing the expression value | Produces the old value before incrementing |
+| Expression result is the new value | Expression result is the old value |
 
-The variable is incremented before its value is used.
+### Important Exam Point
+
+For a simple variable:
 
 ```cpp
 int a = 5;
@@ -1089,9 +1167,7 @@ a = 6
 b = 6
 ```
 
-**Post-Increment:**
-
-The old value is used first, then the variable is incremented.
+But:
 
 ```cpp
 int a = 5;
@@ -1105,41 +1181,31 @@ a = 6
 b = 5
 ```
 
-### Comparison
-
-| Pre-Increment | Post-Increment |
-|---|---|
-| `++a` | `a++` |
-| Increments before producing the value | Produces the old value before incrementing |
-| Example: `b = ++a` | Example: `b = a++` |
-
-The same distinction applies to pre-decrement and post-decrement.
-
 ---
 
 ## 20. Bitwise Operators
 
 Bitwise operators perform operations on individual bits of integral operands.
 
-| Operator | Name | Purpose |
-|---|---|---|
-| `&` | Bitwise AND | AND operation on bits |
-| `\|` | Bitwise OR | OR operation on bits |
-| `^` | Bitwise XOR | XOR operation on bits |
-| `~` | Bitwise NOT | Inverts bits |
-| `<<` | Left Shift | Shifts bits to the left |
-| `>>` | Right Shift | Shifts bits to the right |
+| Operator | Meaning |
+|---|---|
+| `&` | Bitwise AND |
+| `|` | Bitwise OR |
+| `^` | Bitwise XOR |
+| `~` | Bitwise NOT |
+| `<<` | Left Shift |
+| `>>` | Right Shift |
 
 ### Example
 
-Consider:
+Suppose:
 
 ```text
 A = 5 = 0101
 B = 3 = 0011
 ```
 
-**Bitwise AND**
+**1. Bitwise AND**
 
 ```text
   0101
@@ -1148,9 +1214,9 @@ B = 3 = 0011
   0001
 ```
 
-Result = 1
+Result = 1.
 
-**Bitwise OR**
+**2. Bitwise OR**
 
 ```text
   0101
@@ -1159,9 +1225,9 @@ Result = 1
   0111
 ```
 
-Result = 7
+Result = 7.
 
-**Bitwise XOR**
+**3. Bitwise XOR**
 
 ```text
   0101
@@ -1170,27 +1236,58 @@ Result = 7
   0110
 ```
 
-Result = 6
+Result = 6.
 
-### Shift Operators
+### Bitwise Truth Table
 
-For a non-negative integer in a suitable range, a left shift by one position commonly corresponds to multiplication by 2.
+| A | B | A & B | A \| B | A ^ B |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 | 1 |
+| 1 | 0 | 0 | 1 | 1 |
+| 1 | 1 | 1 | 1 | 0 |
 
-Example:
+### Left Shift
+
+```cpp
+int a = 5;
+cout << (a << 1);
+```
+
+For this example, the result is 10.
+
+Binary:
 
 ```text
 5 = 0101
-
-5 << 1 = 1010 = 10
+Left shift by 1 = 1010
 ```
 
-**Important:** Shift operations have rules and limitations involving operand types and bit widths. Do not assume that every shift is equivalent to ordinary multiplication or division in all cases.
+### Right Shift
+
+```cpp
+int a = 8;
+cout << (a >> 1);
+```
+
+Result = 4.
+
+Binary:
+
+```text
+8 = 1000
+Right shift by 1 = 0100
+```
+
+**Important:** Avoid assuming that all shift operations behave like simple multiplication or division in every situation. C++ has specific rules for signed and unsigned operands, and invalid shift counts or certain signed shifts can produce undefined behavior.
 
 ---
 
-## 21. Conditional Operator (Ternary Operator)
+## 21. Conditional Operator
 
-The conditional operator is also known as the ternary operator because it uses three operands.
+The conditional operator `?:` is also called the Ternary Operator.
+
+It is used as a short form of an if-else expression.
 
 Syntax:
 
@@ -1198,9 +1295,9 @@ Syntax:
 condition ? expression1 : expression2;
 ```
 
-If the condition is true, `expression1` is selected. Otherwise, `expression2` is selected.
+If the condition is true, `expression1` is selected; otherwise, `expression2` is selected.
 
-### Example
+Example:
 
 ```cpp
 int a = 10;
@@ -1217,61 +1314,30 @@ Output:
 20
 ```
 
-### if-else vs Conditional Operator
-
-| if-else | Conditional Operator |
-|---|---|
-| Control statement | Operator |
-| Supports multiple statements in branches | Produces a selected expression |
-| Uses `if` and `else` | Uses `?` and `:` |
-| Suitable for complex decisions | Suitable for simple conditional expressions |
+**Important:** The conditional operator is the only built-in C++ operator that takes three operands.
 
 ---
 
-## 22. Special Operators in C++
+## 22. Special Operators
 
-Some operators have special purposes in C++.
+Some other important C++ operators include:
 
 | Operator | Purpose |
 |---|---|
 | `sizeof` | Returns size in bytes |
 | `&` | Address-of operator |
-| `*` | Pointer dereference operator |
-| `::` | Scope resolution operator |
-| `.` | Accesses a member through an object |
+| `*` | Pointer indirection operator |
+| `.` | Accesses an object member |
 | `->` | Accesses a member through a pointer |
-| `[]` | Array subscript |
-| `()` | Function call |
-| `new` | Allocates dynamic memory |
-| `delete` | Releases dynamically allocated memory |
+| `::` | Scope resolution operator |
 | `,` | Comma operator |
-| `typeid` | Provides runtime type information |
+| `?:` | Conditional operator |
+| `[]` | Array subscript operator |
+| `()` | Function call operator |
+| `new` | Dynamic memory allocation |
+| `delete` | Releases dynamically allocated memory |
 
-### Example of sizeof
-
-```cpp
-int a = 10;
-
-cout << sizeof(a);
-```
-
-Output on a common implementation:
-
-```text
-4
-```
-
-### Example of Address-of (&)
-
-```cpp
-int a = 10;
-
-cout << &a;
-```
-
-It displays the memory address of `a`.
-
-### Example of Dereference (*)
+Example:
 
 ```cpp
 int a = 10;
@@ -1286,9 +1352,98 @@ Output:
 10
 ```
 
-### Scope Resolution Operator (::)
+---
 
-The scope resolution operator is used to identify a name belonging to a particular scope.
+## 23. Operator Precedence and Associativity
+
+Operator Precedence determines the order in which operators are evaluated in an expression.
+
+Associativity determines the grouping direction when operators have the same precedence.
+
+### Example
+
+```cpp
+int result = 10 + 5 * 2;
+```
+
+Multiplication has higher precedence than addition.
+
+Therefore:
+
+```text
+10 + (5 * 2)
+= 10 + 10
+= 20
+```
+
+### Common Operator Precedence Table
+
+The following table lists common operators from higher to lower precedence.
+
+| Priority | Operators | Description | Associativity |
+|---|---|---|---|
+| 1 | `::` | Scope resolution | Left to right is not applicable; scope resolution groups left to right |
+| 2 | `()`, `[]`, `.`, `->`, `++`, `--` | Postfix operators | Left to right |
+| 3 | `++`, `--`, `!`, `~`, `+`, `-`, `*`, `&`, `sizeof`, `new`, `delete` | Unary operators | Right to left |
+| 4 | `.*`, `->*` | Pointer-to-member | Left to right |
+| 5 | `*`, `/`, `%` | Multiplicative | Left to right |
+| 6 | `+`, `-` | Additive | Left to right |
+| 7 | `<<`, `>>` | Shift | Left to right |
+| 8 | `<`, `<=`, `>`, `>=` | Relational | Left to right |
+| 9 | `==`, `!=` | Equality | Left to right |
+| 10 | `&` | Bitwise AND | Left to right |
+| 11 | `^` | Bitwise XOR | Left to right |
+| 12 | `|` | Bitwise OR | Left to right |
+| 13 | `&&` | Logical AND | Left to right |
+| 14 | `||` | Logical OR | Left to right |
+| 15 | `?:` | Conditional | Right to left |
+| 16 | `=`, `+=`, `-=`, `*=`, `/=`, `%=` etc. | Assignment | Right to left |
+| 17 | `,` | Comma | Left to right |
+
+**Note:** The table is a compact revision reference. Operators in the same precedence group follow the stated associativity. Parentheses can be used to make evaluation order clear.
+
+### Associativity Example
+
+```cpp
+int a = 10, b = 20, c = 30;
+
+a = b = c;
+```
+
+Assignment operators have right-to-left associativity.
+
+Therefore:
+
+```text
+a = (b = c)
+```
+
+Final values:
+
+```text
+a = 30
+b = 30
+c = 30
+```
+
+---
+
+## 24. Input and Output Statements in C++
+
+C++ uses stream-based input and output operations.
+
+The main standard input/output objects are:
+
+- `cin`
+- `cout`
+- `cerr`
+- `clog`
+
+They are declared in the `<iostream>` header.
+
+### 24.1 cout
+
+`cout` is used to display output on the standard output stream.
 
 Example:
 
@@ -1296,14 +1451,9 @@ Example:
 #include <iostream>
 using namespace std;
 
-int x = 100;
-
 int main()
 {
-    int x = 50;
-
-    cout << x << endl;
-    cout << ::x;
+    cout << "Hello World";
 
     return 0;
 }
@@ -1312,120 +1462,14 @@ int main()
 Output:
 
 ```text
-50
-100
+Hello World
 ```
 
-Here, `::x` refers to the global variable.
+The `<<` operator is called the **stream insertion operator** when used with output streams.
 
----
-
-## 23. Operator Precedence and Associativity
-
-Operator precedence determines the order in which operators are grouped in an expression.
-
-Associativity determines the grouping direction when operators have the same precedence.
-
-### Important Operator Precedence Table
-
-The following table lists commonly used operators from higher to lower precedence.
-
-| Precedence | Operators | Associativity |
-|---:|---|---|
-| 1 | `::` | Left to right (scope qualification rules) |
-| 2 | `()`, `[]`, `.`, `->`, postfix `++`, postfix `--` | Left to right |
-| 3 | Prefix `++`, prefix `--`, `!`, `~`, unary `+`, unary `-`, `*`, `&`, `sizeof`, `new`, `delete` | Right to left |
-| 4 | `.*`, `->*` | Left to right |
-| 5 | `*`, `/`, `%` | Left to right |
-| 6 | `+`, `-` | Left to right |
-| 7 | `<<`, `>>` | Left to right |
-| 8 | `<`, `<=`, `>`, `>=` | Left to right |
-| 9 | `==`, `!=` | Left to right |
-| 10 | `&` | Left to right |
-| 11 | `^` | Left to right |
-| 12 | `\|` | Left to right |
-| 13 | `&&` | Left to right |
-| 14 | `\|\|` | Left to right |
-| 15 | `?:` | Right to left |
-| 16 | `=`, `+=`, `-=`, `*=`, `/=`, `%=` and other assignment operators | Right to left |
-| 17 | `,` | Left to right |
-
-### Example 1
-
-```cpp
-int result = 10 + 5 * 2;
-```
-
-Multiplication has higher precedence than addition.
-
-Calculation:
-
-```text
-= 10 + (5 * 2)
-= 10 + 10
-= 20
-```
-
-### Example 2
-
-```cpp
-int result = (10 + 5) * 2;
-```
-
-Calculation:
-
-```text
-= 15 * 2
-= 30
-```
-
-### Example 3: Associativity
-
-```cpp
-int a = 10, b = 20, c = 30;
-
-int result = a - b - c;
-```
-
-Subtraction has left-to-right associativity.
-
-```text
-= (a - b) - c
-= (10 - 20) - 30
-= -40
-```
-
-### Important Exam Points
-
-- `*`, `/` and `%` have higher precedence than `+` and `-`.
-- Relational operators have higher precedence than logical AND.
-- Logical AND (`&&`) has higher precedence than logical OR (`||`).
-- Assignment operators have right-to-left associativity.
-- Parentheses can be used to control grouping.
-- Operator precedence does not necessarily determine the order in which operands are evaluated.
-
----
-
-## 24. Input and Output Statements in C++
-
-C++ provides input and output operations through the standard input/output stream library.
-
-The header file `<iostream>` provides declarations for common stream objects.
-
-### Important Stream Objects
-
-| Stream Object | Purpose |
-|---|---|
-| `cin` | Standard input |
-| `cout` | Standard output |
-| `cerr` | Standard error output, generally unbuffered |
-| `clog` | Standard logging/error output, generally buffered |
-
-### 24.1 cin
+### 24.2 cin
 
 `cin` is used to take input from the standard input stream.
-
-It uses the extraction operator `>>`.
 
 Example:
 
@@ -1437,7 +1481,7 @@ int main()
 {
     int age;
 
-    cout << "Enter your age: ";
+    cout << "Enter age: ";
     cin >> age;
 
     cout << "Age = " << age;
@@ -1446,40 +1490,49 @@ int main()
 }
 ```
 
-Sample Input:
+The `>>` operator is called the **stream extraction operator** when used with input streams.
 
-```text
-25
-```
+### 24.3 cerr
 
-Output:
-
-```text
-Enter your age: 25
-Age = 25
-```
-
-### 24.2 cout
-
-`cout` is used to display output on the standard output stream.
-
-It uses the insertion operator `<<`.
+`cerr` is used to display error messages.
 
 Example:
 
 ```cpp
-cout << "Hello C++";
+cerr << "Error occurred!";
 ```
 
-Output:
+It is commonly associated with the standard error stream and is not buffered in the same way as `clog` in the standard stream setup.
 
-```text
-Hello C++
+### 24.4 clog
+
+`clog` is used to display diagnostic or log messages.
+
+Example:
+
+```cpp
+clog << "Program is running";
 ```
 
-### 24.3 endl
+### cin vs cout vs cerr vs clog
 
-`endl` is a stream manipulator that inserts a newline and flushes the output stream.
+| Object | Purpose | Standard Stream |
+|---|---|---|
+| `cin` | Input | Standard Input |
+| `cout` | Normal Output | Standard Output |
+| `cerr` | Error Output | Standard Error |
+| `clog` | Logging / Diagnostic Output | Standard Error |
+
+---
+
+## 25. endl in C++
+
+`endl` is a manipulator used with output streams.
+
+It performs two operations:
+
+1. Inserts a newline character.
+2. Flushes the output stream.
 
 Example:
 
@@ -1497,54 +1550,27 @@ World
 
 ### endl vs '\n'
 
-| endl | '\n' |
+| endl | `\n` |
 |---|---|
 | Inserts a newline | Inserts a newline |
-| Flushes the stream | Does not itself flush the stream |
-| May have additional performance cost due to flushing | Often preferred when flushing is unnecessary |
+| Flushes the stream | Does not necessarily flush the stream |
+| May have additional performance cost due to flushing | Usually more efficient when flushing is unnecessary |
 
-### 24.4 cerr
-
-`cerr` is used to display error messages.
-
-Example:
-
-```cpp
-cerr << "Error occurred!";
-```
-
-### 24.5 clog
-
-`clog` is used for logging and error messages.
-
-Example:
-
-```cpp
-clog << "Program execution started.";
-```
-
-### Input and Output Operators
-
-| Operator | Name | Purpose |
-|---|---|---|
-| `>>` | Extraction Operator | Takes input |
-| `<<` | Insertion Operator | Displays output |
-
-**Exam Point:** `cin` uses `>>`, whereas `cout` uses `<<`.
+**Exam Point:** `endl` inserts a newline and flushes the stream.
 
 ---
 
-## 25. Comments in C++
+## 26. Comments in C++
 
-Comments are non-executable statements used to explain the code.
+Comments are statements written in a program for explanation. They are ignored by the compiler during normal program execution.
 
-The compiler ignores comments during normal program execution.
+C++ supports two main types of comments.
 
-### Types of Comments
+### 26.1 Single-Line Comment
 
-**1. Single-Line Comment**
+A single-line comment begins with `//`.
 
-Uses `//`.
+Example:
 
 ```cpp
 // This is a single-line comment
@@ -1552,9 +1578,11 @@ Uses `//`.
 int a = 10;
 ```
 
-**2. Multi-Line Comment**
+### 26.2 Multi-Line Comment
 
-Uses `/* */`.
+A multi-line comment begins with `/*` and ends with `*/`.
+
+Example:
 
 ```cpp
 /*
@@ -1565,69 +1593,24 @@ multi-line comment
 int a = 10;
 ```
 
-### Difference
+### Single-Line vs Multi-Line Comments
 
 | Single-Line Comment | Multi-Line Comment |
 |---|---|
-| Starts with `//` | Starts with `/*` |
-| Continues to the end of the line | Ends with `*/` |
-| Used for short explanations | Used for longer explanations |
+| Begins with `//` | Begins with `/*` |
+| Continues until the end of the line | Continues until `*/` |
+| Used for short explanations | Used for multiple lines |
+| Cannot continue automatically to the next line | Can span multiple lines |
 
-**Exam Point:** Standard C++ comments do not nest. A `/* ... */` comment ends at the first matching `*/`.
-
----
-
-## 26. Important C++ Header Files
-
-Header files provide declarations for library features.
-
-| Header File | Purpose |
-|---|---|
-| `<iostream>` | Input and output streams |
-| `<iomanip>` | Input/output formatting |
-| `<string>` | String class |
-| `<cmath>` | Mathematical functions |
-| `<cstdlib>` | General utilities |
-| `<cstring>` | C-style string functions |
-| `<cstdio>` | C-style input/output |
-| `<fstream>` | File handling |
-| `<vector>` | Dynamic array container |
-| `<algorithm>` | Common algorithms |
-| `<map>` | Map container |
-| `<set>` | Set container |
-| `<stack>` | Stack container |
-| `<queue>` | Queue and priority queue containers |
-
-Example:
-
-```cpp
-#include <iostream>
-#include <cmath>
-#include <string>
-
-using namespace std;
-
-int main()
-{
-    cout << sqrt(25);
-
-    return 0;
-}
-```
-
-Output:
-
-```text
-5
-```
+**Important:** Traditional C-style block comments do not nest. A `/* ... */` comment cannot contain another active `/* ... */` block comment.
 
 ---
 
 ## 27. Namespace in C++
 
-A namespace is a declarative region that provides a scope for identifiers.
+A Namespace is a declarative region that provides a scope for identifiers such as variables, functions and classes.
 
-It helps prevent naming conflicts.
+It helps avoid naming conflicts.
 
 ### Example
 
@@ -1647,7 +1630,7 @@ namespace Second
 int main()
 {
     std::cout << First::value << std::endl;
-    std::cout << Second::value;
+    std::cout << Second::value << std::endl;
 
     return 0;
 }
@@ -1660,22 +1643,260 @@ Output:
 20
 ```
 
-### std Namespace
+### using namespace std
 
-The C++ Standard Library places many of its names inside the `std` namespace.
+```cpp
+using namespace std;
+```
+
+This statement allows names from the standard namespace to be used without writing `std::` every time.
+
+Without it:
+
+```cpp
+std::cout << "Hello";
+```
+
+With it:
+
+```cpp
+cout << "Hello";
+```
+
+**Important Exam Point:** `std` is the standard namespace in C++.
+
+---
+
+## 28. Header Files in C++
+
+A Header File contains declarations that can be included in a program.
+
+The `#include` directive is used to include header files.
 
 Examples:
 
-- `std::cout`
-- `std::cin`
-- `std::string`
-- `std::vector`
-
-### using namespace std;
-
-This directive allows names from the `std` namespace to be used without writing `std::` repeatedly.
+| Header File | Purpose |
+|---|---|
+| `<iostream>` | Input and output streams |
+| `<iomanip>` | Input/output formatting |
+| `<cmath>` | Mathematical functions |
+| `<cstring>` | C-style string functions |
+| `<string>` | C++ string class |
+| `<fstream>` | File handling |
+| `<vector>` | Vector container |
+| `<algorithm>` | Common algorithms |
+| `<cstdlib>` | General utility functions |
+| `<ctime>` | Date and time functions |
 
 Example:
+
+```cpp
+#include <iostream>
+#include <string>
+#include <cmath>
+```
+
+**Important:** Standard C++ headers generally use angle brackets, such as `<iostream>`. User-created headers are commonly included using double quotation marks, such as `"myheader.h"`.
+
+---
+
+## 29. Preprocessor Directives
+
+Preprocessor directives are instructions processed before the actual compilation stage.
+
+They begin with the `#` symbol.
+
+### Common Preprocessor Directives
+
+| Directive | Purpose |
+|---|---|
+| `#include` | Includes a header file |
+| `#define` | Defines a macro |
+| `#undef` | Removes a macro definition |
+| `#ifdef` | Checks whether a macro is defined |
+| `#ifndef` | Checks whether a macro is not defined |
+| `#if` | Conditional preprocessing |
+| `#else` | Alternative preprocessing branch |
+| `#elif` | Additional conditional branch |
+| `#endif` | Ends a conditional preprocessing block |
+| `#pragma` | Provides implementation-specific instructions |
+
+### Example of #define
+
+```cpp
+#include <iostream>
+#define PI 3.14159
+
+using namespace std;
+
+int main()
+{
+    cout << PI;
+
+    return 0;
+}
+```
+
+Output:
+
+```text
+3.14159
+```
+
+**Important:** A macro created using `#define` is handled by the preprocessor and is not the same as a typed constant variable declared using `const`.
+
+---
+
+## 30. Difference Between Compiler, Interpreter and Assembler
+
+### Compiler
+
+A Compiler translates source code into another form, commonly machine code or an intermediate representation.
+
+Examples of C++ compilers:
+
+- GCC (g++).
+- Clang.
+- Microsoft Visual C++ Compiler.
+
+### Interpreter
+
+An Interpreter executes a program by interpreting its instructions, often without producing a separate native executable in the traditional compiled-language workflow.
+
+### Assembler
+
+An Assembler translates assembly language into machine code or object code.
+
+### Comparison
+
+| Compiler | Interpreter | Assembler |
+|---|---|---|
+| Translates high-level source code | Executes or interprets program instructions | Translates assembly language |
+| Commonly generates object code or executable code | May execute instructions directly | Generates machine/object code |
+| Used by C++ | Common in interpreted-language implementations | Used for assembly language |
+
+**Exam Point:** C++ is generally classified as a compiled language.
+
+---
+
+## 31. Compilation and Execution Process
+
+A C++ program generally passes through the following stages:
+
+1. Preprocessing.
+2. Compilation.
+3. Assembly.
+4. Linking.
+5. Execution.
+
+### Compilation Process Diagram
+
+```text
+       Source Code
+         (.cpp)
+            |
+            v
+      Preprocessor
+            |
+            v
+   Expanded Source Code
+            |
+            v
+        Compiler
+            |
+            v
+      Assembly Code
+            |
+            v
+        Assembler
+            |
+            v
+       Object Code
+            |
+            v
+         Linker
+            |
+            v
+      Executable File
+            |
+            v
+        Execution
+```
+
+### Explanation
+
+**1. Preprocessing**
+
+Processes directives such as:
+
+- `#include`
+- `#define`
+- Conditional compilation directives.
+
+**2. Compilation**
+
+Checks syntax and semantics and translates the source code into an intermediate or assembly representation.
+
+**3. Assembly**
+
+Converts assembly instructions into machine/object code.
+
+**4. Linking**
+
+Combines object files and required libraries to produce an executable program.
+
+**5. Execution**
+
+The operating system loads and runs the executable.
+
+### Important Terms
+
+| Term | Meaning |
+|---|---|
+| Source Code | Program written by programmer |
+| Preprocessing | Handles preprocessor directives |
+| Compiler | Translates source code |
+| Assembler | Converts assembly to machine/object code |
+| Object Code | Relocatable machine code |
+| Linker | Combines object files and libraries |
+| Executable | Program ready to run |
+
+---
+
+## 32. Important C++ Escape Sequences
+
+Escape sequences are special character combinations beginning with a backslash (`\`).
+
+| Escape Sequence | Meaning |
+|---|---|
+| `\n` | New Line |
+| `\t` | Horizontal Tab |
+| `\b` | Backspace |
+| `\r` | Carriage Return |
+| `\a` | Alert |
+| `\\` | Backslash |
+| `\'` | Single Quote |
+| `\"` | Double Quote |
+| `\0` | Null Character |
+
+Example:
+
+```cpp
+cout << "Hello\nWorld";
+```
+
+Output:
+
+```text
+Hello
+World
+```
+
+---
+
+## 33. Important C++ Program Examples
+
+### Example 1: Addition of Two Numbers
 
 ```cpp
 #include <iostream>
@@ -1683,56 +1904,21 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello";
+    int a, b, sum;
+
+    cout << "Enter two numbers: ";
+
+    cin >> a >> b;
+
+    sum = a + b;
+
+    cout << "Sum = " << sum;
+
     return 0;
 }
 ```
 
-**Exam Point:** `std` is a namespace, not a header file.
-
----
-
-## 28. Important Differences and Concepts
-
-### Keyword vs Identifier
-
-| Keyword | Identifier |
-|---|---|
-| Reserved word | User-defined name |
-| Has predefined meaning | Names a program element |
-| Cannot be used as an ordinary identifier | Must follow identifier rules |
-| Example: `int` | Example: `total` |
-
-### Variable vs Constant
-
-| Variable | Constant |
-|---|---|
-| Value can change | Value cannot be modified through the constant object |
-| Declared normally | Commonly declared using `const` |
-| Example: `int a = 10;` | Example: `const int a = 10;` |
-
-### Declaration vs Initialization
-
-| Declaration | Initialization |
-|---|---|
-| Introduces a variable and its type | Gives an initial value to a variable |
-| Example: `int a;` | Example: `int a = 10;` |
-
-### Compiler vs Interpreter
-
-| Compiler | Interpreter |
-|---|---|
-| Translates source code into another form, commonly machine code or object code | Executes or processes program instructions through an interpreter |
-| Commonly produces an executable or object file | May execute without producing a separate native executable |
-| C++ is commonly compiled | Some languages commonly use interpreters |
-
-**Important:** Modern programming language implementations may combine compilation, interpretation and just-in-time compilation.
-
----
-
-## 29. Important Output-Based Examples
-
-### Example 1: Integer Division
+### Example 2: Swap Two Numbers Using a Third Variable
 
 ```cpp
 #include <iostream>
@@ -1741,9 +1927,14 @@ using namespace std;
 int main()
 {
     int a = 10;
-    int b = 3;
+    int b = 20;
+    int temp;
 
-    cout << a / b;
+    temp = a;
+    a = b;
+    b = temp;
+
+    cout << a << " " << b;
 
     return 0;
 }
@@ -1752,12 +1943,10 @@ int main()
 Output:
 
 ```text
-3
+20 10
 ```
 
-Explanation: Both operands are integers, so the fractional part is discarded.
-
-### Example 2: Type Conversion
+### Example 3: Find the Area of a Circle
 
 ```cpp
 #include <iostream>
@@ -1765,10 +1954,12 @@ using namespace std;
 
 int main()
 {
-    int a = 5;
-    double b = 2;
+    const float PI = 3.14;
+    float radius = 5;
 
-    cout << a / b;
+    float area = PI * radius * radius;
+
+    cout << "Area = " << area;
 
     return 0;
 }
@@ -1777,250 +1968,181 @@ int main()
 Output:
 
 ```text
-2.5
+Area = 78.5
 ```
 
-Explanation: The integer operand is converted to double for the division.
-
-### Example 3: Pre-Increment
-
-```cpp
-int a = 5;
-
-cout << ++a;
-```
-
-Output:
-
-```text
-6
-```
-
-### Example 4: Post-Increment
-
-```cpp
-int a = 5;
-
-cout << a++;
-```
-
-Output:
-
-```text
-5
-```
-
-After the statement, `a` becomes 6.
-
-### Example 5: Logical Operators
-
-```cpp
-int a = 10;
-int b = 20;
-
-cout << (a < b && b > 15);
-```
-
-Output:
-
-```text
-1
-```
-
-### Example 6: Scope Resolution
+### Example 4: Demonstration of Data Types
 
 ```cpp
 #include <iostream>
 using namespace std;
 
-int a = 100;
-
 int main()
 {
-    int a = 50;
+    int age = 25;
+    float marks = 85.5f;
+    double salary = 45000.75;
+    char grade = 'A';
+    bool result = true;
 
-    cout << a << endl;
-    cout << ::a;
+    cout << age << endl;
+    cout << marks << endl;
+    cout << salary << endl;
+    cout << grade << endl;
+    cout << result << endl;
 
     return 0;
 }
-```
-
-Output:
-
-```text
-50
-100
-```
-
-### Example 7: Modulus Operator
-
-```cpp
-int a = 17;
-int b = 5;
-
-cout << a % b;
-```
-
-Output:
-
-```text
-2
-```
-
-### Example 8: Conditional Operator
-
-```cpp
-int a = 15;
-int b = 10;
-
-int result = (a > b) ? a : b;
-
-cout << result;
-```
-
-Output:
-
-```text
-15
 ```
 
 ---
 
-## 30. Important One-Liners for BPSC TRE 4.0
+## 34. Important One-Liners for BPSC TRE 4.0
 
 1. C++ was developed by Bjarne Stroustrup.
-2. C++ was developed at Bell Laboratories.
-3. The initial name of C++ was C with Classes.
-4. C++ was renamed in 1983.
-5. C++ is an extension of C.
-6. C++ is a multi-paradigm programming language.
-7. C++ supports procedural programming.
-8. C++ supports object-oriented programming.
-9. C++ is a case-sensitive language.
-10. The standard entry point of a hosted C++ program is `main()`.
-11. The extension commonly used for C++ source files is `.cpp`.
-12. The `#include` directive is a preprocessor directive.
-13. `<iostream>` is used for input and output streams.
-14. `cin` is the standard input stream object.
-15. `cout` is the standard output stream object.
-16. `cerr` is commonly used for error output.
-17. `clog` is commonly used for logging.
-18. `>>` is called the extraction operator.
-19. `<<` is called the insertion operator.
-20. `endl` inserts a newline and flushes the stream.
-21. `//` represents a single-line comment.
-22. `/* */` represents a multi-line comment.
-23. A token is the smallest meaningful unit of a program.
-24. Keywords are reserved words.
-25. Identifiers are user-defined names.
-26. C++ identifiers are case-sensitive.
-27. An identifier cannot begin with a digit.
-28. `int`, `float` and `char` are fundamental data types.
-29. Array and pointer are derived types.
-30. Class, structure and union are user-defined types.
-31. `bool` represents Boolean values.
-32. `void` represents the absence of a value or type.
-33. `sizeof` returns size in bytes.
-34. `signed` and `unsigned` are type modifiers.
-35. `short` and `long` are type modifiers.
-36. Implicit conversion is performed automatically.
-37. Explicit conversion is performed by the programmer.
-38. Type casting is a form of explicit type conversion.
-39. `static_cast` is a C++ named cast.
-40. `dynamic_cast` is used for checked conversions in polymorphic class hierarchies.
-41. `const_cast` changes cv-qualification.
-42. `reinterpret_cast` performs low-level type reinterpretation.
-43. `+`, `-`, `*`, `/` and `%` are arithmetic operators.
-44. `==` is the equality operator.
-45. `=` is the assignment operator.
-46. `&&` represents logical AND.
-47. `||` represents logical OR.
-48. `!` represents logical NOT.
-49. `&` represents bitwise AND when used as a binary operator.
-50. `^` represents bitwise XOR.
-51. `<<` and `>>` are bitwise shift operators for integral operands.
-52. `++` is the increment operator.
-53. `--` is the decrement operator.
-54. The conditional operator is `?:`.
-55. The conditional operator is also called the ternary operator.
-56. `::` is the scope resolution operator.
-57. `new` allocates dynamic memory.
-58. `delete` releases dynamically allocated memory.
-59. `endl` flushes the output stream.
-60. C++ supports namespaces.
-61. `std` is the standard library namespace.
-62. `const` is a keyword.
-63. `#define` is a preprocessor directive.
-64. Integer division discards the fractional part.
-65. Modulus returns the remainder for integral operands.
-66. Assignment operators have right-to-left associativity.
-67. Multiplication has higher precedence than addition.
-68. `main()` generally returns an integer.
-69. `return 0` indicates successful program termination.
-70. C++ supports both pointers and references.
+2. C++ was initially called C with Classes.
+3. C++ was developed at Bell Laboratories.
+4. C++ is a multi-paradigm programming language.
+5. C++ supports procedural and object-oriented programming.
+6. C++ is generally a compiled language.
+7. C++ is case-sensitive.
+8. Execution of a hosted C++ program begins from `main()`.
+9. The standard hosted form of `main()` returns an integer.
+10. `return 0` indicates successful program termination.
+11. A token is the smallest meaningful unit of a program.
+12. Keywords are reserved words.
+13. Identifiers are names given to program entities.
+14. Keywords cannot be used as ordinary identifiers.
+15. C++ supports single-line and multi-line comments.
+16. `//` is used for single-line comments.
+17. `/* ... */` is used for block comments.
+18. `int` is a fundamental data type.
+19. `char` stores character values.
+20. `bool` stores Boolean values.
+21. `void` represents the absence of a value or type.
+22. Arrays are derived data types.
+23. Pointers are derived data types.
+24. Classes are user-defined data types.
+25. Structures are user-defined types.
+26. `signed` allows negative and positive values.
+27. `unsigned` represents non-negative values.
+28. `short` and `long` are type modifiers.
+29. `sizeof` returns size in bytes.
+30. `sizeof(char)` is always 1.
+31. Type conversion can be implicit or explicit.
+32. Explicit type conversion is called type casting.
+33. `static_cast` is a C++ named casting operator.
+34. `dynamic_cast` is used in suitable polymorphic class hierarchies.
+35. `const_cast` changes const or volatile qualification.
+36. `reinterpret_cast` performs certain low-level conversions.
+37. Arithmetic operators perform mathematical operations.
+38. `%` returns the remainder for integral operands.
+39. Relational operators return Boolean results.
+40. `&&` represents logical AND.
+41. `||` represents logical OR.
+42. `!` represents logical NOT.
+43. `++` is the increment operator.
+44. `--` is the decrement operator.
+45. `&` is the bitwise AND operator in the appropriate context.
+46. `|` is the bitwise OR operator in the appropriate context.
+47. `^` is the bitwise XOR operator.
+48. `<<` and `>>` are shift operators in the appropriate context.
+49. `?:` is the conditional or ternary operator.
+50. The conditional operator takes three operands.
+51. `cin` is used for standard input.
+52. `cout` is used for standard output.
+53. `cerr` is used for standard error output.
+54. `clog` is used for diagnostic output.
+55. `<<` is the stream insertion operator.
+56. `>>` is the stream extraction operator.
+57. `endl` inserts a newline and flushes the stream.
+58. `\n` inserts a newline character.
+59. `std` is the standard namespace.
+60. `#include` is a preprocessor directive.
+61. `#define` is used to define a macro.
+62. `<iostream>` provides standard input/output stream declarations.
+63. `<fstream>` provides file stream declarations.
+64. `<cmath>` provides common mathematical functions.
+65. The compiler translates source code.
+66. The assembler translates assembly language.
+67. The linker combines object files and libraries.
+68. Preprocessing occurs before compilation.
+69. Object code is commonly produced during the compilation and assembly process.
+70. C++ supports dynamic memory allocation through `new` and `delete`.
 
 ---
 
-## 31. Quick Revision Table
+## 35. Quick Revision Table
 
-| Topic | Important Fact |
+| Topic | Key Point |
 |---|---|
-| Developer of C++ | Bjarne Stroustrup |
-| Initial Name | C with Classes |
-| Year Renamed | 1983 |
+| Developed By | Bjarne Stroustrup |
+| Original Name | C with Classes |
+| Development Location | Bell Laboratories |
 | Programming Paradigm | Multi-paradigm |
-| Main Function | `main()` |
-| Header File for I/O | `<iostream>` |
-| Standard Input | `cin` |
-| Standard Output | `cout` |
-| Extraction Operator | `>>` |
-| Insertion Operator | `<<` |
-| Newline and Flush | `endl` |
-| Single-Line Comment | `//` |
-| Multi-Line Comment | `/* */` |
-| Reserved Words | Keywords |
-| User-Defined Names | Identifiers |
-| Size Operator | `sizeof` |
-| Scope Resolution | `::` |
-| Dynamic Allocation | `new` |
-| Dynamic Deallocation | `delete` |
-| Logical AND | `&&` |
-| Logical OR | `||` |
-| Logical NOT | `!` |
-| Bitwise AND | `&` |
-| Bitwise OR | `\|` |
-| Bitwise XOR | `^` |
-| Conditional Operator | `?:` |
-| Explicit Cast | `static_cast`, etc. |
-| Standard Namespace | `std` |
+| Main Function | Entry point of hosted program |
+| Token | Smallest meaningful unit |
+| Keyword | Reserved word |
+| Identifier | Name of program entity |
+| Constant | Fixed value |
+| Variable | Named memory location |
+| Fundamental Types | int, char, float, double, bool, void |
+| Derived Types | Array, Pointer, Reference, Function |
+| User-Defined Types | Class, Structure, Union, Enum |
+| Type Modifiers | signed, unsigned, short, long |
+| sizeof | Returns size in bytes |
+| Implicit Conversion | Automatic conversion |
+| Explicit Conversion | Programmer-requested conversion |
+| Arithmetic | +, -, *, /, % |
+| Relational | ==, !=, <, >, <=, >= |
+| Logical | &&, \|\|, ! |
+| Bitwise | &, \|, ^, ~ |
+| Increment | ++ |
+| Decrement | -- |
+| Conditional | ?: |
+| Input | cin |
+| Output | cout |
+| Error Output | cerr |
+| Logging | clog |
+| Newline + Flush | endl |
+| Newline Only | \n |
+| Namespace | Avoids naming conflicts |
+| Preprocessor | Processes directives |
+| Compiler | Translates source code |
+| Assembler | Translates assembly |
+| Linker | Combines object files and libraries |
 
 ---
 
-## 32. Most Important Topics for BPSC TRE 4.0
+## 36. Most Important Topics for BPSC TRE 4.0
 
-Give special attention to the following topics:
+Focus especially on these topics:
 
-1. Features of C++.
-2. Difference between C and C++.
-3. Structure of a C++ program.
-4. Tokens and their types.
-5. Keywords and identifiers.
-6. Constants and variables.
-7. Fundamental, derived and user-defined data types.
-8. Type modifiers.
-9. Implicit and explicit type conversion.
-10. C++ named casts.
-11. Arithmetic, relational and logical operators.
-12. Bitwise operators and truth tables.
-13. Pre-increment and post-increment.
-14. Operator precedence and associativity.
-15. `cin`, `cout`, `cerr`, `clog` and `endl`.
-16. Scope resolution operator.
-17. `sizeof` operator.
-18. Namespace and `std`.
-19. Output-based questions on operators and type conversion.
+1. Introduction and Features of C++.
+2. Difference Between C and C++.
+3. Structure of a C++ Program.
+4. Tokens and Types of Tokens.
+5. Keywords and Identifiers.
+6. Constants and Variables.
+7. Fundamental, Derived and User-Defined Data Types.
+8. Type Modifiers.
+9. sizeof Operator.
+10. Implicit and Explicit Type Conversion.
+11. Four C++ Casting Operators.
+12. Types of Operators.
+13. Operator Precedence and Associativity.
+14. Pre-Increment and Post-Increment.
+15. Bitwise Operators and Truth Tables.
+16. cin, cout, cerr and clog.
+17. endl vs `\n`.
+18. Comments and Escape Sequences.
+19. Namespace and Header Files.
+20. Preprocessor Directives.
+21. Compilation and Execution Process.
+
+**Exam Tip:** Pay special attention to data types, type conversion, operator precedence, pre-increment vs post-increment, bitwise operators and the compilation process. These topics are suitable for conceptual as well as output-based MCQs.
 
 ---
+
 
 **The Dheeraj Academy | Learn Concepts. Build Confidence. Achieve Excellence.**
